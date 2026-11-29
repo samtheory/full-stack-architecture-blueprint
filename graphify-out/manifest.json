@@ -1,14 +1,14 @@
 {
   "Docs/.brain/CONCEPTS.md": {
-    "mtime": 1795878153.500161,
-    "seen": 1795878164.964898,
-    "ast_hash": "0ced1ad6aeb05801ba378dabe6b27364",
+    "mtime": 1795943734.1317477,
+    "seen": 1795943738.9133492,
+    "ast_hash": "d3405acb4b77dc2b2d99ba0510dc59d4",
     "semantic_hash": ""
   },
   "Docs/.brain/GLOSSARY.md": {
-    "mtime": 1795878158.3878162,
-    "seen": 1795878164.9648993,
-    "ast_hash": "b86ba70716bf889f03c86ddf7875fd78",
+    "mtime": 1795943384.4459174,
+    "seen": 1795943388.659463,
+    "ast_hash": "7057fcf09cabfddef38eb626d9911a3a",
     "semantic_hash": ""
   },
   "Docs/.brain/GRAPHIFY-SETUP.md": {
@@ -24,9 +24,9 @@
     "semantic_hash": ""
   },
   "Docs/.brain/LINKS.md": {
-    "mtime": 1795878155.795307,
-    "seen": 1795878164.9649022,
-    "ast_hash": "a0a34c38ff952af2e64c7fae4c3b9f76",
+    "mtime": 1795943227.6219156,
+    "seen": 1795943299.4001467,
+    "ast_hash": "8c979d16d6064e56be56fb6ec5f33500",
     "semantic_hash": ""
   },
   "Docs/.brain/QUERY-GUIDE.md": {
@@ -816,15 +816,15 @@
     "semantic_hash": ""
   },
   "Docs/course/00-foundations/README.md": {
-    "mtime": 1795618593.2852528,
-    "seen": 1795618613.9660275,
-    "ast_hash": "0786131b75a45aebd2e3f0d74694c35c",
+    "mtime": 1795943083.5800326,
+    "seen": 1795943097.386841,
+    "ast_hash": "7afebe5b388bcaa224d2a3c05eba29fa",
     "semantic_hash": ""
   },
   "Docs/course/01-system-architecture/README.md": {
-    "mtime": 1795875627.6430361,
-    "seen": 1795875660.9979506,
-    "ast_hash": "4d05159ed47b5d0aec89e07ce2f36db9",
+    "mtime": 1795943200.7994764,
+    "seen": 1795943299.400165,
+    "ast_hash": "a931809d9cd768e05abe50f79a7b935a",
     "semantic_hash": ""
   },
   "Docs/course/02-backend-hono-bun/README.md": {
@@ -834,63 +834,63 @@
     "semantic_hash": ""
   },
   "Docs/course/03-frontend-react-next/README.md": {
-    "mtime": 1795877336.9317868,
-    "seen": 1795877358.4220324,
-    "ast_hash": "0c8ee538424b80482ca086f1cefaf766",
+    "mtime": 1795943203.7260656,
+    "seen": 1795943299.4001977,
+    "ast_hash": "1d92a68cb07c804e3d48e39a17232d35",
     "semantic_hash": ""
   },
   "Docs/course/04-data-stores/README.md": {
-    "mtime": 1795878142.6270156,
-    "seen": 1795878164.9649532,
-    "ast_hash": "3904e9aa7d700eb34f294592e9d843a1",
+    "mtime": 1795934138.482725,
+    "seen": 1795934155.5821087,
+    "ast_hash": "49e5e6cce268320ba4f049986dd4b04d",
     "semantic_hash": ""
   },
   "Docs/course/05-platform-infra/README.md": {
-    "mtime": 1795618253.726957,
-    "seen": 1795618313.4461005,
-    "ast_hash": "bd2f391aa1d148ac5445bdcd1aeed49e",
+    "mtime": 1795935336.629392,
+    "seen": 1795935352.3502634,
+    "ast_hash": "07a99cb5e76df9060d97303d5ce0328c",
     "semantic_hash": ""
   },
   "Docs/course/06-cicd/README.md": {
-    "mtime": 1795618260.0336509,
-    "seen": 1795618313.4461012,
-    "ast_hash": "34157b884252075fab0715c0483b7bf1",
+    "mtime": 1795937474.4942718,
+    "seen": 1795937495.7937305,
+    "ast_hash": "6cd2f057924535efcf6ced0e64521b22",
     "semantic_hash": ""
   },
   "Docs/course/07-security/README.md": {
-    "mtime": 1795618265.3336234,
-    "seen": 1795618313.446102,
-    "ast_hash": "a0a2e55dbdaed4fec3695eb322d5aa4f",
+    "mtime": 1795943374.854414,
+    "seen": 1795943388.6595476,
+    "ast_hash": "b96c2d3299b32cb917972bb29d3e6e92",
     "semantic_hash": ""
   },
   "Docs/course/08-observability/README.md": {
-    "mtime": 1795618269.3725114,
-    "seen": 1795618313.4461026,
-    "ast_hash": "00c7ebea1c601eaa3dd23a1d089026ad",
+    "mtime": 1795943465.117555,
+    "seen": 1795943477.7880497,
+    "ast_hash": "f691bd8cbcfadda5a00572c1d816746e",
     "semantic_hash": ""
   },
   "Docs/course/09-quality-testing/README.md": {
-    "mtime": 1795618273.3438578,
-    "seen": 1795618313.4461033,
-    "ast_hash": "72972653810d9af345a789e30c4a690c",
+    "mtime": 1795943551.2108626,
+    "seen": 1795943562.83276,
+    "ast_hash": "1b9e729537ec0711451e7da6111ca96a",
     "semantic_hash": ""
   },
   "Docs/course/10-product-delivery/README.md": {
-    "mtime": 1795618278.0141997,
-    "seen": 1795618313.446104,
-    "ast_hash": "c0d65a110578cd720f29d1b0ab61d214",
+    "mtime": 1795943627.9682734,
+    "seen": 1795943738.913476,
+    "ast_hash": "1155b2c9d0329906de901e778ece3cac",
     "semantic_hash": ""
   },
   "Docs/course/11-soft-skills-leadership/README.md": {
-    "mtime": 1795618283.0940368,
-    "seen": 1795618313.4461045,
-    "ast_hash": "4fe81f4ba342bdcb0193724e035f23c8",
+    "mtime": 1795943717.5561929,
+    "seen": 1795943738.913477,
+    "ast_hash": "ab6b51aae1c244a8aae345ab468f9547",
     "semantic_hash": ""
   },
   "Docs/course/12-cto-executive/README.md": {
-    "mtime": 1795618288.0518117,
-    "seen": 1795618313.4461052,
-    "ast_hash": "ca4ad93cb62520b4d4dbb5de5cb5dd8e",
+    "mtime": 1795943721.167276,
+    "seen": 1795943738.9134986,
+    "ast_hash": "1ef800404bd6ef1dcde872f73791677d",
     "semantic_hash": ""
   },
   "Docs/course/LADDER.md": {
@@ -900,9 +900,9 @@
     "semantic_hash": ""
   },
   "Docs/course/PLAN.md": {
-    "mtime": 1795878145.1913967,
-    "seen": 1795878164.964962,
-    "ast_hash": "7773312c091e730bc84dc2f3342da467",
+    "mtime": 1795943734.784225,
+    "seen": 1795943738.9135013,
+    "ast_hash": "dca68cf90099e4dbe65bca7ab9169c2b",
     "semantic_hash": ""
   },
   "Docs/course/README.md": {
@@ -912,9 +912,9 @@
     "semantic_hash": ""
   },
   "Docs/course/TRACKS.md": {
-    "mtime": 1795878147.010867,
-    "seen": 1795878164.964964,
-    "ast_hash": "87bb25d9cd3eb42c75f1ca6a6d0ff238",
+    "mtime": 1795943205.1972177,
+    "seen": 1795943299.4002707,
+    "ast_hash": "b29578a44767f78d5564fc57ba9a138c",
     "semantic_hash": ""
   },
   "Docs/course/_TOPIC-TEMPLATE.md": {
@@ -972,9 +972,9 @@
     "semantic_hash": ""
   },
   "Docs/course/01-system-architecture/knowledge-tracks.md": {
-    "mtime": 1795875637.760438,
-    "seen": 1795875660.997956,
-    "ast_hash": "e5cdda38563ad4b2a8547c41bad93816",
+    "mtime": 1795943202.2469754,
+    "seen": 1795943299.4001722,
+    "ast_hash": "dbb4893f474caf116bc5531b362793f1",
     "semantic_hash": ""
   },
   "Docs/course/01-system-architecture/SA-14-capstone-c4-adr.md": {
@@ -984,9 +984,9 @@
     "semantic_hash": ""
   },
   "resume-architect.md": {
-    "mtime": 1795878151.071916,
-    "seen": 1795878164.9650607,
-    "ast_hash": "3c6c513d507eafdcab666af047cef1d4",
+    "mtime": 1795943730.6899621,
+    "seen": 1795943738.913597,
+    "ast_hash": "b2dce7f101168ce47bdb06a443832279",
     "semantic_hash": ""
   },
   "Docs/course/02-backend-hono-bun/BE-01-bun-runtime.md": {
@@ -1056,15 +1056,15 @@
     "semantic_hash": ""
   },
   "Docs/course/02-backend-hono-bun/BE-12-testing-hono.md": {
-    "mtime": 1795876491.6815858,
-    "seen": 1795876571.2208302,
-    "ast_hash": "ee2f66305eaae299c3c07f03143345e1",
+    "mtime": 1795938428.2395191,
+    "seen": 1795938432.9930828,
+    "ast_hash": "d2978f02f8f4eda4f72a84a2f1f40bae",
     "semantic_hash": ""
   },
   "Docs/course/02-backend-hono-bun/BE-13-observability.md": {
-    "mtime": 1795876512.44584,
-    "seen": 1795876571.220831,
-    "ast_hash": "65f6f83661cfa224c3e2b995d5a8d85b",
+    "mtime": 1795938074.6393857,
+    "seen": 1795938082.0625405,
+    "ast_hash": "c9a2d47b98f905e83d9c682c3ddf0df4",
     "semantic_hash": ""
   },
   "Docs/course/02-backend-hono-bun/BE-14-bun-cto.md": {
@@ -1182,9 +1182,603 @@
     "semantic_hash": ""
   },
   "Docs/course/04-data-stores/DB-08-port-adapters.md": {
-    "mtime": 1795878135.4687698,
-    "seen": 1795878164.964952,
-    "ast_hash": "f953b9863d82980f803d86761ea9228e",
+    "mtime": 1795934146.276879,
+    "seen": 1795934155.5821054,
+    "ast_hash": "84c71b2f6082c89994f7cbdb1b64f3ed",
+    "semantic_hash": ""
+  },
+  "Docs/course/04-data-stores/DB-09-backups-ha.md": {
+    "mtime": 1795934109.570225,
+    "seen": 1795934155.5821066,
+    "ast_hash": "16b967779341671ad94d0d1ac2b79214",
+    "semantic_hash": ""
+  },
+  "Docs/course/04-data-stores/DB-10-cto-engine-pick.md": {
+    "mtime": 1795934133.1349115,
+    "seen": 1795934155.5821075,
+    "ast_hash": "dc9d473af276fcbedfa8e3a68d23b9b9",
+    "semantic_hash": ""
+  },
+  "Docs/course/05-platform-infra/PL-01-containers.md": {
+    "mtime": 1795934312.439572,
+    "seen": 1795934379.1183329,
+    "ast_hash": "b312350cc8a55ab7a6dbefe727c01b31",
+    "semantic_hash": ""
+  },
+  "Docs/course/05-platform-infra/PL-02-dockerfile.md": {
+    "mtime": 1795934334.942878,
+    "seen": 1795934379.118334,
+    "ast_hash": "1cbf84693f321cdabe7e93e8b030c6db",
+    "semantic_hash": ""
+  },
+  "Docs/course/05-platform-infra/PL-03-compose-local.md": {
+    "mtime": 1795934574.111254,
+    "seen": 1795934583.742329,
+    "ast_hash": "8c20813a09d6aa02b38f40ef0a27c5ee",
+    "semantic_hash": ""
+  },
+  "Docs/course/05-platform-infra/PL-04-networks-volumes-healthchecks.md": {
+    "mtime": 1795934458.77914,
+    "seen": 1795934583.74233,
+    "ast_hash": "3bd82e36c365ae41bd168b187af750fa",
+    "semantic_hash": ""
+  },
+  "Docs/course/05-platform-infra/PL-05-k8s-mental-model.md": {
+    "mtime": 1795934503.4118814,
+    "seen": 1795934583.7423308,
+    "ast_hash": "eecbd0b3028314179b4de5359a997244",
+    "semantic_hash": ""
+  },
+  "Docs/course/05-platform-infra/PL-06-deployments-services.md": {
+    "mtime": 1795935194.2576027,
+    "seen": 1795935202.3764544,
+    "ast_hash": "18f1456e6e6f2ce7282da5830bfb5f20",
+    "semantic_hash": ""
+  },
+  "Docs/course/05-platform-infra/PL-07-ingress-config-secrets.md": {
+    "mtime": 1795935130.4212868,
+    "seen": 1795935202.3764558,
+    "ast_hash": "b751a6caa1ca299f3b3d1e57b2e799b3",
+    "semantic_hash": ""
+  },
+  "Docs/course/05-platform-infra/PL-08-terraform-basics.md": {
+    "mtime": 1795935155.3852513,
+    "seen": 1795935202.3764567,
+    "ast_hash": "7fd14fd6d491295232f84b343341a1ac",
+    "semantic_hash": ""
+  },
+  "Docs/course/05-platform-infra/PL-09-terraform-modules.md": {
+    "mtime": 1795935344.2532055,
+    "seen": 1795935352.3502603,
+    "ast_hash": "9ad92d17b90b71fb42cb061ad3e8192a",
+    "semantic_hash": ""
+  },
+  "Docs/course/05-platform-infra/PL-10-gitops.md": {
+    "mtime": 1795935306.1293619,
+    "seen": 1795935352.3502614,
+    "ast_hash": "3572ad4db2aadec331396b9ff603ed76",
+    "semantic_hash": ""
+  },
+  "Docs/course/05-platform-infra/PL-11-cto-compose-k8s-paas.md": {
+    "mtime": 1795937479.6783366,
+    "seen": 1795937495.79372,
+    "ast_hash": "307b37805a75d53f6119df81e7425731",
+    "semantic_hash": ""
+  },
+  "Docs/course/06-cicd/CI-01-pipeline-anatomy.md": {
+    "mtime": 1795935424.0001373,
+    "seen": 1795935478.5735562,
+    "ast_hash": "37079e55525e90acafbdec83d7b6eed0",
+    "semantic_hash": ""
+  },
+  "Docs/course/06-cicd/CI-02-lint-type-test.md": {
+    "mtime": 1795936462.2581978,
+    "seen": 1795936487.0136495,
+    "ast_hash": "44d6ac0bb562570a70450f4ebd63cc4f",
+    "semantic_hash": ""
+  },
+  "Docs/course/06-cicd/CI-03-build-artifacts.md": {
+    "mtime": 1795935934.0554256,
+    "seen": 1795935942.1869152,
+    "ast_hash": "9099db263dcf7a6007c7febc700f9716",
+    "semantic_hash": ""
+  },
+  "Docs/course/06-cicd/CI-04-environments-secrets.md": {
+    "mtime": 1795935879.32006,
+    "seen": 1795935942.186916,
+    "ast_hash": "ce236a4744973d65754e3bf4b23fc53b",
+    "semantic_hash": ""
+  },
+  "Docs/course/06-cicd/CI-05-preview-envs.md": {
+    "mtime": 1795935898.009885,
+    "seen": 1795935942.186917,
+    "ast_hash": "bd4fc1fb3e3a559f18847b49cfd39746",
+    "semantic_hash": ""
+  },
+  "Docs/course/06-cicd/CI-06-release-strategies.md": {
+    "mtime": 1795937478.0978699,
+    "seen": 1795937495.7937267,
+    "ast_hash": "cf19211a3e34f734a4b4b2ffb2696f6a",
+    "semantic_hash": ""
+  },
+  "Docs/course/06-cicd/CI-07-monorepo-turborepo.md": {
+    "mtime": 1795936387.8193047,
+    "seen": 1795936487.013654,
+    "ast_hash": "2ce77f87a1b3b62482a7b83711aca973",
+    "semantic_hash": ""
+  },
+  "Docs/course/06-cicd/CI-08-supply-chain.md": {
+    "mtime": 1795937828.0730166,
+    "seen": 1795937832.2091126,
+    "ast_hash": "75800b8943d205bb3997426ab44f3edf",
+    "semantic_hash": ""
+  },
+  "Docs/course/06-cicd/CI-09-dora-metrics.md": {
+    "mtime": 1795937468.648733,
+    "seen": 1795937495.7937295,
+    "ast_hash": "fdd6731cbe43c0064f16ce267a56b89d",
+    "semantic_hash": ""
+  },
+  "Docs/course/07-security/SEC-01-threat-modeling.md": {
+    "mtime": 1795937722.6105647,
+    "seen": 1795937832.2091167,
+    "ast_hash": "4275953dde374f5f0a1a7ae4c9eed2b3",
+    "semantic_hash": ""
+  },
+  "Docs/course/07-security/SEC-02-authn-authz.md": {
+    "mtime": 1795943288.522007,
+    "seen": 1795943299.4002285,
+    "ast_hash": "0dd4faec362ce35fdcfb7cee007826ac",
+    "semantic_hash": ""
+  },
+  "Docs/course/07-security/SEC-03-secrets.md": {
+    "mtime": 1795937778.186275,
+    "seen": 1795937832.2091181,
+    "ast_hash": "00ee19c5a5edc24d9b098f2dabb62a0e",
+    "semantic_hash": ""
+  },
+  "Docs/course/07-security/SEC-04-owasp-hono-next.md": {
+    "mtime": 1795943287.9720037,
+    "seen": 1795943299.4002304,
+    "ast_hash": "05d34e331eef822963ce9fdee3fe4fdc",
+    "semantic_hash": ""
+  },
+  "Docs/course/08-observability/OBS-01-logs-metrics-traces.md": {
+    "mtime": 1795937946.7014647,
+    "seen": 1795938082.0625882,
+    "ast_hash": "7f4ec4f38108bb9a1fdf303e05e64673",
+    "semantic_hash": ""
+  },
+  "Docs/course/08-observability/OBS-02-structured-logging.md": {
+    "mtime": 1795938098.1848013,
+    "seen": 1795938432.9931326,
+    "ast_hash": "a9dcedef5424f55bc27b89173a23c712",
+    "semantic_hash": ""
+  },
+  "Docs/course/08-observability/OBS-03-red-use-metrics.md": {
+    "mtime": 1795937993.685202,
+    "seen": 1795938082.0625896,
+    "ast_hash": "9876cc1534afb8fcc80ca0702c1cef8d",
+    "semantic_hash": ""
+  },
+  "Docs/course/08-observability/OBS-04-distributed-tracing.md": {
+    "mtime": 1795938015.720003,
+    "seen": 1795938082.0625908,
+    "ast_hash": "99f91f38332753e2e799b5d1b28eef36",
+    "semantic_hash": ""
+  },
+  "Docs/course/08-observability/OBS-05-slos-error-budgets.md": {
+    "mtime": 1795943466.5790656,
+    "seen": 1795943477.7880442,
+    "ast_hash": "394fd0b49111f46cddf5df0d675108ac",
+    "semantic_hash": ""
+  },
+  "Docs/course/09-quality-testing/QA-01-testing-pyramid.md": {
+    "mtime": 1795938311.6698425,
+    "seen": 1795938432.9931371,
+    "ast_hash": "c21fa9e4666a710a5d09e5e638982a72",
+    "semantic_hash": ""
+  },
+  "Docs/course/09-quality-testing/QA-02-unit-seams.md": {
+    "mtime": 1795938329.784924,
+    "seen": 1795938432.9931378,
+    "ast_hash": "f40a2dd815adfb5060148a5cfdaae319",
+    "semantic_hash": ""
+  },
+  "Docs/course/09-quality-testing/QA-03-integration.md": {
+    "mtime": 1795938347.325956,
+    "seen": 1795938432.9931388,
+    "ast_hash": "14d66bea97fe1b196ce23763241d867f",
+    "semantic_hash": ""
+  },
+  "Docs/course/09-quality-testing/QA-04-contract-tests.md": {
+    "mtime": 1795938367.0231645,
+    "seen": 1795938432.9931395,
+    "ast_hash": "ce97f95666a6f5e3a59f046ff6a2de06",
+    "semantic_hash": ""
+  },
+  "Docs/course/09-quality-testing/QA-08-load-soak.md": {
+    "mtime": 1795938392.2243373,
+    "seen": 1795938432.9931402,
+    "ast_hash": "fd7dc575fe9963a8372b57279f0ae62c",
+    "semantic_hash": ""
+  },
+  "Docs/course/10-product-delivery/PD-01-tech-spec.md": {
+    "mtime": 1795939404.83545,
+    "seen": 1795939514.0834253,
+    "ast_hash": "c01580e9d04cd88f83c3ea48aac17f3a",
+    "semantic_hash": ""
+  },
+  "Docs/course/10-product-delivery/PD-02-adrs.md": {
+    "mtime": 1795939423.8257747,
+    "seen": 1795939514.0834262,
+    "ast_hash": "ee8d8862f4d21a709d21831c64c44b9e",
+    "semantic_hash": ""
+  },
+  "Docs/course/10-product-delivery/PD-03-rfcs.md": {
+    "mtime": 1795939441.6364164,
+    "seen": 1795939514.0834274,
+    "ast_hash": "dfab4e60478ed868c8a06f18373b2b6c",
+    "semantic_hash": ""
+  },
+  "Docs/course/10-product-delivery/PD-05-estimation.md": {
+    "mtime": 1795939510.400801,
+    "seen": 1795939514.083428,
+    "ast_hash": "67f1c12b8315b637b89b36a750950261",
+    "semantic_hash": ""
+  },
+  "Docs/course/10-product-delivery/PD-07-incident-command.md": {
+    "mtime": 1795939488.2232854,
+    "seen": 1795939514.0834286,
+    "ast_hash": "bfadf6de30b1eaaeddaf4de2b5e228df",
+    "semantic_hash": ""
+  },
+  "Docs/course/11-soft-skills-leadership/SS-01-written-comms.md": {
+    "mtime": 1795939581.9027803,
+    "seen": 1795939666.6823976,
+    "ast_hash": "bd5079de7301a4cd58eee74aa0400495",
+    "semantic_hash": ""
+  },
+  "Docs/course/11-soft-skills-leadership/SS-03-feedback.md": {
+    "mtime": 1795939603.222542,
+    "seen": 1795939666.6823986,
+    "ast_hash": "e7471b448b54e4ab358bf7c72701aff6",
+    "semantic_hash": ""
+  },
+  "Docs/course/11-soft-skills-leadership/SS-04-mentoring.md": {
+    "mtime": 1795939621.6793804,
+    "seen": 1795939666.6823993,
+    "ast_hash": "8a560308e19a659b9b6cd931192f7f46",
+    "semantic_hash": ""
+  },
+  "Docs/course/11-soft-skills-leadership/SS-05-conflict.md": {
+    "mtime": 1795939642.1342678,
+    "seen": 1795939666.6824,
+    "ast_hash": "ab246de194b9664f58ee5caa401561ae",
+    "semantic_hash": ""
+  },
+  "Docs/course/11-soft-skills-leadership/SS-08-cross-team.md": {
+    "mtime": 1795940008.745139,
+    "seen": 1795940039.6704028,
+    "ast_hash": "a853a44c0d6e72505551a7c4ecc6355c",
+    "semantic_hash": ""
+  },
+  "Docs/course/11-soft-skills-leadership/SS-09-interviewing.md": {
+    "mtime": 1795939963.225114,
+    "seen": 1795940039.6704035,
+    "ast_hash": "9928dcc003e1001fec8e0df97b0e86e0",
+    "semantic_hash": ""
+  },
+  "Docs/course/11-soft-skills-leadership/SS-10-psych-safety.md": {
+    "mtime": 1795939987.7171197,
+    "seen": 1795940039.6704047,
+    "ast_hash": "2d3d4808db1f390864c177c3d3fb03f6",
+    "semantic_hash": ""
+  },
+  "Docs/course/12-cto-executive/CTO-01-cto-owns.md": {
+    "mtime": 1795940449.8343222,
+    "seen": 1795940454.5454109,
+    "ast_hash": "9148a1b8c2cc2d9907d27c809ff94bea",
+    "semantic_hash": ""
+  },
+  "Docs/course/12-cto-executive/CTO-02-tech-strategy.md": {
+    "mtime": 1795940214.781896,
+    "seen": 1795940267.3986197,
+    "ast_hash": "99d50afa5d34158fb239bc91fca37f99",
+    "semantic_hash": ""
+  },
+  "Docs/course/12-cto-executive/CTO-03-build-vs-buy.md": {
+    "mtime": 1795940450.648464,
+    "seen": 1795940454.5454125,
+    "ast_hash": "5bd8bf7dd4b5a731b474a36b41cc882a",
+    "semantic_hash": ""
+  },
+  "Docs/course/12-cto-executive/CTO-04-org-design.md": {
+    "mtime": 1795940378.984365,
+    "seen": 1795940454.5454137,
+    "ast_hash": "d0b0e5e7446502904bae2aca37f8251e",
+    "semantic_hash": ""
+  },
+  "Docs/course/12-cto-executive/CTO-05-hiring-leveling.md": {
+    "mtime": 1795940906.8863747,
+    "seen": 1795940912.7094305,
+    "ast_hash": "a07362ed05b75c864b7e8e854fd5a8c7",
+    "semantic_hash": ""
+  },
+  "Docs/course/12-cto-executive/CTO-06-vendors-cloud.md": {
+    "mtime": 1795940908.6249838,
+    "seen": 1795940912.7094316,
+    "ast_hash": "ef6a5eb59ab96e4bef8b30abdd4e8b8b",
+    "semantic_hash": ""
+  },
+  "Docs/course/12-cto-executive/CTO-07-finops.md": {
+    "mtime": 1795940838.097919,
+    "seen": 1795940912.7094326,
+    "ast_hash": "f3ed92ef6112e1b5b8c902271b5981e2",
+    "semantic_hash": ""
+  },
+  "Docs/course/12-cto-executive/CTO-08-risk-compliance.md": {
+    "mtime": 1795940861.5742285,
+    "seen": 1795940912.7094336,
+    "ast_hash": "9e5a385a221f06336a99922dc9f72f24",
+    "semantic_hash": ""
+  },
+  "Docs/course/12-cto-executive/CTO-09-board-ceo.md": {
+    "mtime": 1795941445.5133934,
+    "seen": 1795941449.4045079,
+    "ast_hash": "abfdc631697370ebb2eee0afafc15b4f",
+    "semantic_hash": ""
+  },
+  "Docs/course/12-cto-executive/CTO-12-capstone-marketplace.md": {
+    "mtime": 1795941409.4401312,
+    "seen": 1795941449.4045088,
+    "ast_hash": "8e49c52112451f18263181237bbfb7a0",
+    "semantic_hash": ""
+  },
+  "Docs/course/00-foundations/FD-01-how-computers-run-code.md": {
+    "mtime": 1795943011.0815756,
+    "seen": 1795943097.3868313,
+    "ast_hash": "a68d8da4a41b39651c9f5a8679c3f5b2",
+    "semantic_hash": ""
+  },
+  "Docs/course/00-foundations/FD-04-async.md": {
+    "mtime": 1795943026.752079,
+    "seen": 1795943097.3868349,
+    "ast_hash": "1bce7361560939da3d5be4befcdbcb41",
+    "semantic_hash": ""
+  },
+  "Docs/course/00-foundations/FD-07-reading-codebases-graphify.md": {
+    "mtime": 1795943039.8445654,
+    "seen": 1795943097.3868375,
+    "ast_hash": "ba9e3f6cd7ceff29c63f57997b6243c0",
+    "semantic_hash": ""
+  },
+  "Docs/course/00-foundations/FD-08-complexity.md": {
+    "mtime": 1795943051.9867687,
+    "seen": 1795943097.3868384,
+    "ast_hash": "09df4649d0bdcf058540413f890eaa77",
+    "semantic_hash": ""
+  },
+  "Docs/course/00-foundations/FD-09-docs-as-product.md": {
+    "mtime": 1795943061.9610276,
+    "seen": 1795943097.3868394,
+    "ast_hash": "16cf02edf42c459d385ec971e26ac136",
+    "semantic_hash": ""
+  },
+  "Docs/course/00-foundations/FD-10-personal-learning.md": {
+    "mtime": 1795943075.2677975,
+    "seen": 1795943097.38684,
+    "ast_hash": "9160c2823f16b38cc7694fb009765ef7",
+    "semantic_hash": ""
+  },
+  "Docs/course/BACKLOG.md": {
+    "mtime": 1795943726.1780436,
+    "seen": 1795943738.9134994,
+    "ast_hash": "b76e0728f008a7539f301533da8434ee",
+    "semantic_hash": ""
+  },
+  "Docs/course/01-system-architecture/SA-09-integration-patterns.md": {
+    "mtime": 1795943220.2281165,
+    "seen": 1795943299.400169,
+    "ast_hash": "e188c2aabc35195773a6cf709aa1c522",
+    "semantic_hash": ""
+  },
+  "Docs/course/01-system-architecture/SA-11-evolutionary-fitness.md": {
+    "mtime": 1795943193.2064745,
+    "seen": 1795943299.4001708,
+    "ast_hash": "58df3b7c331b24b75ec8e682e8473447",
+    "semantic_hash": ""
+  },
+  "Docs/course/03-frontend-react-next/FE-12-design-systems-ui.md": {
+    "mtime": 1795943154.7089677,
+    "seen": 1795943299.4001958,
+    "ast_hash": "4c143caf75d5b52ea17c31b1081edc0c",
+    "semantic_hash": ""
+  },
+  "Docs/course/03-frontend-react-next/FE-13-capacitor-mobile.md": {
+    "mtime": 1795943167.066027,
+    "seen": 1795943299.4001968,
+    "ast_hash": "e7d4ee126a4acff00dde542a56cdc7ed",
+    "semantic_hash": ""
+  },
+  "Docs/course/07-security/SEC-05-sql-injection.md": {
+    "mtime": 1795943239.605086,
+    "seen": 1795943299.4002311,
+    "ast_hash": "89980b9af6a3590b3d753a97a2278db6",
+    "semantic_hash": ""
+  },
+  "Docs/course/07-security/SEC-06-xss-csrf.md": {
+    "mtime": 1795943255.156871,
+    "seen": 1795943299.4002318,
+    "ast_hash": "4ae2ed0ce3f36dc3bc638f46f6e63bb9",
+    "semantic_hash": ""
+  },
+  "Docs/course/07-security/SEC-07-supply-chain-deps.md": {
+    "mtime": 1795943269.6773345,
+    "seen": 1795943299.4002328,
+    "ast_hash": "31d99bfdd005a01cfb4f8f9cac50f9af",
+    "semantic_hash": ""
+  },
+  "Docs/course/07-security/SEC-08-multi-tenant-isolation.md": {
+    "mtime": 1795943375.702094,
+    "seen": 1795943388.659555,
+    "ast_hash": "d5c5482c16b91024ccf83948dfdf065c",
+    "semantic_hash": ""
+  },
+  "Docs/course/07-security/SEC-09-privacy-basics.md": {
+    "mtime": 1795943326.905377,
+    "seen": 1795943388.6595562,
+    "ast_hash": "70b5e1685da5763c28cb8b7c040daa86",
+    "semantic_hash": ""
+  },
+  "Docs/course/07-security/SEC-10-security-reviews.md": {
+    "mtime": 1795943340.3881073,
+    "seen": 1795943388.659557,
+    "ast_hash": "feeabe530dbb82f4f0bf3d14ca8aef7c",
+    "semantic_hash": ""
+  },
+  "Docs/course/07-security/SEC-11-breach-checklist.md": {
+    "mtime": 1795943354.5427866,
+    "seen": 1795943388.6595578,
+    "ast_hash": "0f157932b50194e6309fecf907867a63",
+    "semantic_hash": ""
+  },
+  "Docs/course/07-security/SEC-12-cto-risk-acceptance.md": {
+    "mtime": 1795943368.7907813,
+    "seen": 1795943388.6595583,
+    "ast_hash": "fdb2e68d7e3f67031261833ce9c7485d",
+    "semantic_hash": ""
+  },
+  "Docs/course/08-observability/OBS-06-alerting.md": {
+    "mtime": 1795943412.4060636,
+    "seen": 1795943477.7880456,
+    "ast_hash": "511351efbd2669afaec37c3c04a72b79",
+    "semantic_hash": ""
+  },
+  "Docs/course/08-observability/OBS-07-on-call-incident.md": {
+    "mtime": 1795943423.1472726,
+    "seen": 1795943477.7880464,
+    "ast_hash": "ca17773b7e0f7c950b137033ec80179d",
+    "semantic_hash": ""
+  },
+  "Docs/course/08-observability/OBS-08-chaos-lite.md": {
+    "mtime": 1795943434.6606538,
+    "seen": 1795943477.7880473,
+    "ast_hash": "9c0c0d7973639329cbd1de775290c6a2",
+    "semantic_hash": ""
+  },
+  "Docs/course/08-observability/OBS-09-profiling-loop.md": {
+    "mtime": 1795943445.1066418,
+    "seen": 1795943477.788048,
+    "ast_hash": "2cc4e7e75bdd3c7a24d68236c1563d54",
+    "semantic_hash": ""
+  },
+  "Docs/course/08-observability/OBS-10-cto-reliability-product.md": {
+    "mtime": 1795943459.40852,
+    "seen": 1795943477.788049,
+    "ast_hash": "d51d2de784d6c97495ca696ce293d2fd",
+    "semantic_hash": ""
+  },
+  "Docs/course/09-quality-testing/QA-05-e2e-playwright.md": {
+    "mtime": 1795943502.427698,
+    "seen": 1795943562.8327546,
+    "ast_hash": "3a28c34fde19103ed709e70db9b0edae",
+    "semantic_hash": ""
+  },
+  "Docs/course/09-quality-testing/QA-06-test-data.md": {
+    "mtime": 1795943514.1791487,
+    "seen": 1795943562.8327556,
+    "ast_hash": "44199a4376bcafd2a2b6615915e22427",
+    "semantic_hash": ""
+  },
+  "Docs/course/09-quality-testing/QA-07-flaky-policy.md": {
+    "mtime": 1795943524.5744267,
+    "seen": 1795943562.8327565,
+    "ast_hash": "cf5ff9d92d52c29c12c40ff67ae4cf1c",
+    "semantic_hash": ""
+  },
+  "Docs/course/09-quality-testing/QA-09-mutation-property.md": {
+    "mtime": 1795943534.891043,
+    "seen": 1795943562.8327582,
+    "ast_hash": "ae8907f07b7b699f3eb9075f928e5386",
+    "semantic_hash": ""
+  },
+  "Docs/course/09-quality-testing/QA-10-cto-quality-gates.md": {
+    "mtime": 1795943544.4148934,
+    "seen": 1795943562.8327591,
+    "ast_hash": "4698a6d4d7192d39191b296042d6e8f1",
+    "semantic_hash": ""
+  },
+  "Docs/course/10-product-delivery/PD-04-vertical-slices.md": {
+    "mtime": 1795943586.3827143,
+    "seen": 1795943738.913469,
+    "ast_hash": "5cf814850231120a635c2d7b7c834e2f",
+    "semantic_hash": ""
+  },
+  "Docs/course/10-product-delivery/PD-06-roadmaps-commitments.md": {
+    "mtime": 1795943594.7245064,
+    "seen": 1795943738.9134715,
+    "ast_hash": "1104a795dd4d507344b45b4682676fa3",
+    "semantic_hash": ""
+  },
+  "Docs/course/10-product-delivery/PD-08-postmortems.md": {
+    "mtime": 1795943603.7379684,
+    "seen": 1795943738.9134734,
+    "ast_hash": "793c7b4364f7ad417167e49bd605a864",
+    "semantic_hash": ""
+  },
+  "Docs/course/10-product-delivery/PD-09-stakeholder-updates.md": {
+    "mtime": 1795943613.6295276,
+    "seen": 1795943738.9134743,
+    "ast_hash": "9156fb183c62c2d5f5eab85f8d2c2743",
+    "semantic_hash": ""
+  },
+  "Docs/course/10-product-delivery/PD-10-cto-portfolio.md": {
+    "mtime": 1795943622.6372495,
+    "seen": 1795943738.913475,
+    "ast_hash": "b30f40c04c6a6ead1ab5d368dbeb5b28",
+    "semantic_hash": ""
+  },
+  "Docs/course/11-soft-skills-leadership/SS-02-diagrams-persuade.md": {
+    "mtime": 1795943648.1397476,
+    "seen": 1795943738.9134789,
+    "ast_hash": "2dafefc877be50c9cb14c34387538e20",
+    "semantic_hash": ""
+  },
+  "Docs/course/11-soft-skills-leadership/SS-06-saying-no.md": {
+    "mtime": 1795943659.566516,
+    "seen": 1795943738.9134822,
+    "ast_hash": "87aa4f9c272414de115e1d7aa83ac975",
+    "semantic_hash": ""
+  },
+  "Docs/course/11-soft-skills-leadership/SS-07-design-reviews.md": {
+    "mtime": 1795943668.084629,
+    "seen": 1795943738.913483,
+    "ast_hash": "48672b4c4eac14d8d7fa58fbfd393b4f",
+    "semantic_hash": ""
+  },
+  "Docs/course/11-soft-skills-leadership/SS-11-time-makers-managers.md": {
+    "mtime": 1795943677.3540857,
+    "seen": 1795943738.9134865,
+    "ast_hash": "8c1ee5022c44a53b5a836259ff75af88",
+    "semantic_hash": ""
+  },
+  "Docs/course/11-soft-skills-leadership/SS-12-personal-brand-teaching.md": {
+    "mtime": 1795943687.858052,
+    "seen": 1795943738.9134877,
+    "ast_hash": "5a3a6a03381fab2f358b28860b884d64",
+    "semantic_hash": ""
+  },
+  "Docs/course/12-cto-executive/CTO-10-innovation-exploitation.md": {
+    "mtime": 1795943697.39018,
+    "seen": 1795943738.913496,
+    "ast_hash": "1560789b400e490b96e22bc1a51dbee4",
+    "semantic_hash": ""
+  },
+  "Docs/course/12-cto-executive/CTO-11-multi-product-region.md": {
+    "mtime": 1795943709.6397476,
+    "seen": 1795943738.9134967,
+    "ast_hash": "ddce66406185b4a8fa2d77b0b77c9047",
     "semantic_hash": ""
   },
   "pnpm-lock.yaml": {

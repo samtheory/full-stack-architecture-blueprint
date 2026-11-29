@@ -222,5 +222,5 @@ Persistence is an **driven adapter**. Hono is a **driving adapter**. Domain/appl
 
 ## Related
 
-- [DB-07 Transactions](DB-07-transactions-isolation.md) · [DB-09 Backups/HA](README.md) (wave 4.4) · [DB-10 CTO engine pick](README.md)
+- [DB-07 Transactions](DB-07-transactions-isolation.md) · [DB-09 Backups/HA](DB-09-backups-ha.md) · [DB-10 CTO engine pick](DB-10-cto-engine-pick.md)
 - [ADR 0002](../../tech-space/decisions/0002-database-adapters.md) · [Database abstraction](../../tech-space/database-abstraction.md) · [BE-07 Composition root](../02-backend-hono-bun/BE-07-composition-root-di.md)

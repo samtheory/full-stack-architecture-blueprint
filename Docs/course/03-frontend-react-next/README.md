@@ -17,8 +17,8 @@ Topic IDs follow [`../PLAN.md`](../PLAN.md) Phase 3 waves.
 | FE-09 | Accessibility & i18n basics | complete | [FE-09-a11y-i18n.md](FE-09-a11y-i18n.md) |
 | FE-10 | Auth UX & BFF role of Next | complete | [FE-10-auth-ux-bff.md](FE-10-auth-ux-bff.md) |
 | FE-11 | CTO: SPA vs Next vs mobile shell | complete | [FE-11-cto-spa-next-mobile.md](FE-11-cto-spa-next-mobile.md) |
-| FE-12 | Design systems / `packages/ui` | planned | Extra |
-| FE-13 | Capacitor mobile overview | planned | Extra |
+| FE-12 | Design systems / `packages/ui` | complete | [FE-12-design-systems-ui.md](FE-12-design-systems-ui.md) |
+| FE-13 | Capacitor mobile overview | complete | [FE-13-capacitor-mobile.md](FE-13-capacitor-mobile.md) |
 
 ## Study order
 
@@ -31,4 +31,4 @@ Topic IDs follow [`../PLAN.md`](../PLAN.md) Phase 3 waves.
 **Wave 3.4:** [FE-10](FE-10-auth-ux-bff.md) → [FE-11](FE-11-cto-spa-next-mobile.md)
 
 **Phase:** 3 ✅ (FE-01–FE-11) · **Next:** Phase 4.1 — DB-01 · DB-02 · DB-03  
-**Extra (optional):** FE-12 · FE-13  
+**Backlog B2:** [FE-12](FE-12-design-systems-ui.md) → [FE-13](FE-13-capacitor-mobile.md)  

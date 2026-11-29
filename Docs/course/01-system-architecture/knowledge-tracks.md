@@ -6,7 +6,7 @@ Wave **1.2** wiring page: study **judgment** lessons in this folder, then dive i
 
 1. Complete [SA-01](SA-01-what-architecture-is.md) → [SA-02](SA-02-nfrs.md) → [SA-03](SA-03-c4.md) → [SA-10](SA-10-capacity.md).
 2. Walk knowledge tracks below (Dummy→CTO already on most pages).
-3. Return here for SA-09/11/14 when those lessons are implemented.
+3. Return here for [SA-09](SA-09-integration-patterns.md) / [SA-11](SA-11-evolutionary-fitness.md) / [SA-14](SA-14-capstone-c4-adr.md).
 
 ---
 
@@ -52,8 +52,8 @@ flowchart LR
 | NFRs / quality attributes | SA-02 |
 | C4 diagramming | SA-03 |
 | Capacity / bottlenecks | SA-10 |
-| Integration patterns | SA-09 — planned |
-| Evolutionary architecture | SA-11 — planned |
+| Integration patterns | [SA-09](SA-09-integration-patterns.md) — **complete** |
+| Evolutionary architecture | [SA-11](SA-11-evolutionary-fitness.md) — **complete** |
 | Capstone C4 + ADRs | [SA-14](SA-14-capstone-c4-adr.md) — **complete** (Phase 1.3) |
 
 ## Related

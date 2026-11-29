@@ -3,9 +3,9 @@
 **Purpose:** continue this work on **another PC** without losing context.  
 **Repo:** `https://github.com/samtheory/full-stack-architecture-blueprint.git`  
 **Branch:** `main`  
-**Last synced:** 2026-11-28 — Phase 4.3 complete (DB-07 · DB-08)
+**Last synced:** 2026-11-29 — Backlog B1–B8 **complete** (40/40 leftovers)
 
-**Next action:** `implement Phase 4 wave 4.4` (DB-09 backups/HA · DB-10 CTO engine pick)
+**Next action:** study tracks / knowledge pages — status: [`Docs/course/BACKLOG.md`](Docs/course/BACKLOG.md) (0 planned)
 
 Update the **Progress** section whenever you finish a wave (before you push).
 
@@ -29,9 +29,34 @@ Update the **Progress** section whenever you finish a wave (before you push).
 | Phase 3.4 — BFF / auth UX / CTO SPA | done | FE-10 · FE-11 — Phase 3 ✅ [`Docs/course/03-frontend-react-next/`](Docs/course/03-frontend-react-next/README.md) |
 | Phase 4.1 — SQL / Postgres / MariaDB | done | DB-01 · DB-02 · DB-03 |
 | Phase 4.2 — libSQL / migrations / indexes | done | DB-04 · DB-05 · DB-06 |
-| Phase 4.3 — transactions / port+adapters | done | DB-07 · DB-08 — Phase 4.1–4.3 ✅ [`Docs/course/04-data-stores/`](Docs/course/04-data-stores/README.md) |
-| **Phase 4.4 — backups/HA / CTO engine pick** | **next** | Say: `implement Phase 4 wave 4.4` (DB-09 · DB-10) |
-| Phase 5+ | pending | See [`Docs/course/PLAN.md`](Docs/course/PLAN.md) |
+| Phase 4.3 — transactions / port+adapters | done | DB-07 · DB-08 |
+| Phase 4.4 — backups/HA / CTO engine pick | done | DB-09 · DB-10 — Phase 4 ✅ [`Docs/course/04-data-stores/`](Docs/course/04-data-stores/README.md) |
+| Phase 5.1 — containers / Dockerfile / Compose | done | PL-01 · PL-02 · PL-03 |
+| Phase 5.2 — networks / K8s / Deployments | done | PL-04 · PL-05 · PL-06 |
+| Phase 5.3 — Ingress / Terraform | done | PL-07 · PL-08 · PL-09 |
+| Phase 5.4 — GitOps / CTO platform pick | done | PL-10 · PL-11 — Phase 5 ✅ [`Docs/course/05-platform-infra/`](Docs/course/05-platform-infra/README.md) |
+| Phase 6.1 — pipeline / lint-test / artifacts | done | CI-01 · CI-02 · CI-03 |
+| Phase 6.2 — environments / preview / release | done | CI-04 · CI-05 · CI-06 |
+| Phase 6.3 — monorepo CI / supply chain | done | CI-07 · CI-08 |
+| Phase 6.4 — CTO DORA / change fail rate | done | CI-09 — Phase 6 ✅ [`Docs/course/06-cicd/`](Docs/course/06-cicd/README.md) |
+| Phase 7.1 — Security track | done | SEC-01 · SEC-02 · SEC-03 · SEC-04 — [`Docs/course/07-security/`](Docs/course/07-security/README.md) |
+| Phase 7.2 — Observability | done | OBS-01 · OBS-02 · OBS-03 · OBS-04 · OBS-05 — [`Docs/course/08-observability/`](Docs/course/08-observability/README.md) |
+| Phase 7.3 — Quality & testing | done | QA-01 · QA-02 · QA-03 · QA-04 · QA-08 — Phase 7 ✅ [`Docs/course/09-quality-testing/`](Docs/course/09-quality-testing/README.md) |
+| Phase 8.1 — Product delivery | done | PD-01 · PD-02 · PD-03 · PD-05 · PD-07 — [`Docs/course/10-product-delivery/`](Docs/course/10-product-delivery/README.md) |
+| Phase 8.2 — Soft skills | done | SS-01 · SS-03 · SS-04 · SS-05 |
+| Phase 8.3 — Hiring & culture | done | SS-08 · SS-09 · SS-10 — Phase 8 ✅ [`Docs/course/11-soft-skills-leadership/`](Docs/course/11-soft-skills-leadership/README.md) |
+| Phase 9.1 — CTO strategy | done | CTO-01 · CTO-02 · CTO-03 |
+| Phase 9.2 — Org / staffing / vendors | done | CTO-04 · CTO-05 · CTO-06 |
+| Phase 9.3 — FinOps / risk / board | done | CTO-07 · CTO-08 · CTO-09 |
+| Phase 9.4 — Capstone | done | CTO-12 — Phase 9 ✅ [`Docs/course/12-cto-executive/CTO-12-capstone-marketplace.md`](Docs/course/12-cto-executive/CTO-12-capstone-marketplace.md) |
+| Backlog B1 — Foundations leftovers | done | FD-01 · FD-04 · FD-07–FD-10 |
+| Backlog B2 — SA + FE extras | done | SA-09 · SA-11 · FE-12 · FE-13 |
+| Backlog B3 — Security deep | done | SEC-05 · SEC-06 · SEC-07 · SEC-08 |
+| Backlog B4 — Security privacy/IR/CTO | done | SEC-09 · SEC-10 · SEC-11 · SEC-12 |
+| Backlog B5 — Observability extras | done | OBS-06 · OBS-07 · OBS-08 · OBS-09 · OBS-10 |
+| Backlog B6 — Quality extras | done | QA-05 · QA-06 · QA-07 · QA-09 · QA-10 |
+| Backlog B7 — Product delivery extras | done | PD-04 · PD-06 · PD-08 · PD-09 · PD-10 |
+| Backlog B8 — Soft skills + CTO-10/11 | done | SS-02 · SS-06 · SS-07 · SS-11 · SS-12 · CTO-10 · CTO-11 |
 
 **Knowledge (architecture styles/patterns):** largely upgraded Dummy→CTO under `Docs/knowledge/` — study via [`Docs/knowledge/COURSE.md`](Docs/knowledge/COURSE.md) and [`Docs/course/01-system-architecture/knowledge-tracks.md`](Docs/course/01-system-architecture/knowledge-tracks.md).
 
@@ -102,13 +127,13 @@ Paste one of these:
 
 ```text
 Act as software architect. Read resume-architect.md and Docs/course/PLAN.md.
-Implement Phase 4 wave 4.4.
+Help me complete CTO-12 deliverables A–G (or implement optional CTO-10 / CTO-11).
 ```
 
 Optional study:
 
 ```text
-Read Docs/course/04-data-stores/DB-07 and DB-08 (transactions, port+adapters / ADR 0002).
+Read Docs/course/12-cto-executive/CTO-12-capstone-marketplace.md and produce the board packet.
 ```
 
 ---

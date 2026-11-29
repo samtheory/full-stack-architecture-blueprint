@@ -128,4 +128,4 @@ Keep instrumentation in middleware/adapters — not domain entities
 
 ## Related
 
-- [BE-12 Testing](BE-12-testing-hono.md) · [`../08-observability/README.md`](../08-observability/README.md)
+- [BE-12 Testing](BE-12-testing-hono.md) · [OBS-01 Triad](../08-observability/OBS-01-logs-metrics-traces.md) · [OBS-02 Structured logging](../08-observability/OBS-02-structured-logging.md)

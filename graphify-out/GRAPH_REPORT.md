@@ -1,24 +1,24 @@
-# Graph Report - full-stack-architecture-blueprint  (2026-11-28)
+# Graph Report - full-stack-architecture-blueprint  (2026-11-29)
 
 ## Corpus Check
-- 198 files · ~125,035 words
+- 297 files · ~196,620 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 10 file(s) not represented in the graph (top: (none) 6, .mdc 2, .example 2)
 
 ## Summary
-- 2232 nodes · 2719 edges · 139 communities (115 shown, 24 thin omitted)
-- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 53 edges (avg confidence: 0.9)
+- 3826 nodes · 5104 edges · 242 communities (216 shown, 26 thin omitted)
+- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 53 edges (avg confidence: 0.9)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `9b8759ba`
+- Built from commit: `d6e6a1f2`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - SA-10 — Capacity, back-of-envelope, bottlenecks
 - Blueprint backend and DB
-- Architecture concepts registry
+- Adapter
 - react-next-hono-recommendations.md
 - SA-01 — What architecture is (and is not)
 - Combination Deep Dives
@@ -67,7 +67,7 @@
 - Composite pattern
 - Decorator pattern
 - Facade pattern
-- Factory Method pattern
+- QA-09 — Mutation / property testing overview
 - FE-02 — Hooks & state
 - Iterator pattern
 - Mediator pattern
@@ -92,14 +92,14 @@
 - 03 — Drizzle + Postgres
 - 01 — Folder structure + composition root
 - compilerOptions
-- 04 — Listing vertical slice
+- QA-08 — Load & soak basics
 - Software Architect Agent
-- COURSE.md
+- QA-03 — Integration tests (DB, HTTP)
 - Software Architect — skill pack reference
 - Software Architect — example prompts
 - SA-02 — Quality attributes / NFRs
 - Course implementation plan
-- SOLID principles
+- .brain — documentation index
 - FD-02 — Networks & HTTP
 - SA-03 — C4 model (context → code)
 - createApp
@@ -127,7 +127,7 @@
 - FE-01 — React mental model (modern)
 - DB-01 — Relational model & SQL core
 - BE-03 — Routing, groups & middleware pipeline
-- {Topic title}
+- DB-09 — Backups, PITR & HA
 - FE-08 — Performance (bundle, waterfalls, CWV)
 - FE-07 — Feature folders / FSD
 - Design patterns
@@ -142,29 +142,132 @@
 - 3. Working
 - BE-05 — Error model & HTTP mapping
 - FE-11 — CTO: SPA vs Next vs mobile shell
-- Page template (dummy → CTO)
+- PL-06 — Deployments & Services
 - 3. Working
 - DB-07 — Transactions & isolation
+- DB-10 — CTO: pick engine per environment
+- PL-08 — Terraform fundamentals & state
+- PL-04 — Networks, volumes & healthchecks
+- PL-05 — Kubernetes mental model
+- PL-03 — Docker Compose for local monorepo
+- PL-01 — Why containers
+- PL-09 — Terraform modules & state workflows
+- PL-07 — Ingress, ConfigMaps & Secrets
+- PL-02 — Dockerfile best practices (multi-stage)
+- PL-10 — GitOps overview
+- PL-11 — CTO: Compose vs K8s vs managed PaaS
+- CI-02 — Lint, typecheck & tests on PR
+- CI-06 — Release strategies (rolling, canary, feature flags)
+- CI-03 — Build artifacts & container images
+- CI-01 — Pipeline anatomy (trigger → artifact → deploy)
+- {Topic title}
 - 3. Working
-- Tech space documentation
-- Project blueprint
-- Optimistic UI sync example
-- Graphify setup status
-- Auth Session Example
+- CI-09 — CTO: DORA metrics & change fail rate
+- CI-07 — Monorepo pipelines (Turborepo)
+- CI-05 — Preview / ephemeral environments
+- CI-04 — Environments & secrets
+- SEC-02 — Authn vs authz; session hardening & RLS
+- SEC-03 — Secrets management
+- OBS-05 — SLIs, SLOs, and error budgets
+- SEC-04 — OWASP Top 10 mapped to Hono / Next
+- SEC-01 — Threat modeling lite (STRIDE for a feature)
+- PD-07 — Incident management roles
+- Study tracks
+- OBS-02 — Structured logging in Hono
+- OBS-03 — RED / USE metrics basics
+- QA-04 — Contract tests (web ↔ API)
+- COURSE.md
+- OBS-04 — Distributed tracing (web → API → DB)
+- OBS-01 — Logs / metrics / traces triad
+- QA-02 — Unit tests at domain / use-case seams
+- QA-01 — Testing pyramid for monorepos
+- PD-02 — ADRs that stick
+- PD-03 — RFCs & design reviews
+- PD-05 — Estimation & uncertainty
+- PD-01 — From problem → tech spec
+- SS-05 — Conflict & disagreement (tech fights)
+- SS-01 — Clear written communication (stakeholders)
+- SS-09 — Interviewing engineers (hiring loops)
+- SS-08 — Cross-team collaboration (culture in practice)
+- SS-10 — Building psychological safety (eng culture)
+- SS-03 — Giving & receiving feedback
+- SS-04 — Mentoring & pairing
+- CTO-03 — Build vs buy vs partner
+- 3. Working — scenario & reference plan
+- CTO-01 — What a CTO owns (by company stage)
+- CTO-02 — Tech strategy, principles & portfolio
+- CTO-06 — Vendor & cloud management
+- SEC-09 — Privacy basics (PII, retention, access)
+- Infra
+- CTO-05 — Hiring plan & leveling
+- CTO-04 — Org design (teams, platforms, embedding)
+- SA-09 — Integration patterns (sync, async, ACL)
+- FE-13 — Capacitor mobile overview
+- CTO-09 — Board / CEO communication
+- FD-04 — Async: promises, concurrency mental model
+- CTO-07 — FinOps / cost narratives
+- CTO-08 — Risk, compliance & insurance of decisions
+- FD-07 — Reading codebases & Graphify queries
+- SA-11 — Evolutionary architecture & fitness functions
+- FD-10 — Personal learning system (spaced practice)
+- FD-01 — How computers run your code (process, memory, I/O)
+- FD-08 — Complexity: essential vs accidental
+- FD-09 — Documentation as a product (ADRs lite)
+- FE-12 — Design systems / `packages/ui`
+- SEC-05 — SQL injection & parameterized queries
+- SEC-06 — XSS / CSRF in React / Next
+- SEC-08 — Multi-tenant data isolation patterns
+- SEC-07 — Dependency & supply-chain risk
+- SEC-10 — Security reviews in PR / ADR
+- SEC-12 — CTO: risk acceptance & compliance narrative
+- SEC-11 — Incident: suspected breach checklist
+- Course — Senior Engineer → Architect → CTO
+- Optional backlog (after Phases 0–9)
+- OBS-06 — Alerting that humans can survive
+- OBS-07 — On-call & incident command intro
+- OBS-10 — CTO: reliability as a product feature
+- OBS-08 — Chaos / failure injection lite
+- OBS-09 — Performance profiling loop
 - 3. Working
-- index.ts
+- Factory Method pattern
+- architecture-rules.md
+- 04 — Listing vertical slice
+- QA-06 — Test data & fixtures
+- PD-04 — Breaking work into slices
+- QA-05 — E2E Playwright strategy
+- QA-07 — Flaky test policy
+- QA-10 — CTO: quality gates vs speed
+- PD-09 — Stakeholder updates (eng → non-eng)
+- PD-10 — CTO: portfolio prioritization
+- CTO-10 — Innovation vs exploitation balance
+- CTO-11 — Multi-product / multi-region complexity
+- PD-06 — Roadmaps vs delivery commitments
+- PD-08 — Postmortems (blameless)
+- SS-02 — Diagrams that persuade
+- SS-06 — Saying no / defer with data
+- SS-07 — Facilitating design reviews
+- SS-11 — Time management for makers / managers
+- SS-12 — Personal brand & teaching (this course!)
+- Architecture course — dummy → CTO
+- knowledge-tracks.md
+- market-place-server — build guide
+- Knowledge tracks index (architecture depth)
+- 3. Working
+- 3. Working — decision record sketch
+- Page template (dummy → CTO)
+- Modular Monolith
 
 ## God Nodes (most connected - your core abstractions)
-1. `Design patterns` - 25 edges
-2. `Vertical Slice Architecture` - 23 edges
-3. `Architecture styles` - 22 edges
-4. `Combination Deep Dives` - 21 edges
-5. `Project blueprint` - 17 edges
+1. `Project blueprint` - 35 edges
+2. `Design patterns` - 25 edges
+3. `Vertical Slice Architecture` - 23 edges
+4. `Architecture styles` - 22 edges
+5. `Combination Deep Dives` - 21 edges
 6. `createApp()` - 16 edges
-7. `Package setup — shared `packages/*`` - 15 edges
-8. `Architecture Rules` - 14 edges
-9. `Hono server setup — `clouds/market-place-server` (Bun or Node.js)` - 14 edges
-10. `Course implementation plan` - 13 edges
+7. `Walkthrough construction manual` - 16 edges
+8. `Package setup — shared `packages/*`` - 15 edges
+9. `Course implementation plan` - 14 edges
+10. `Architecture Rules` - 14 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `Test seams` --references--> `listListings()`  [INFERRED]
@@ -192,7 +295,7 @@
 - **SOLID five principles** — docs_knowledge_solid_01_s_single_responsibility_principle, docs_knowledge_solid_02_o_open_closed_principle, docs_knowledge_solid_03_l_liskov_substitution_principle, docs_knowledge_solid_04_i_interface_segregation_principle, docs_knowledge_solid_05_d_dependency_inversion_principle [EXTRACTED 1.00]
 - **Core hexagonal packages** — docs_tech_space_project_blueprint_packages_domain, docs_tech_space_project_blueprint_packages_application, docs_walkthrough_05_config_and_contracts_readme_zod_contracts, docs_tech_space_project_blueprint_packages_db, docs_walkthrough_06_hono_api_readme_create_app [INFERRED 0.85]
 
-## Communities (139 total, 24 thin omitted)
+## Communities (242 total, 26 thin omitted)
 
 ### Community 0 - "SA-10 — Capacity, back-of-envelope, bottlenecks"
 Cohesion: 0.11
@@ -202,7 +305,7 @@ Nodes (19): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Profess
 Cohesion: 0.08
 Nodes (23): apps/api Hono, Manual DI createApp(deps), packages/application, packages/db, packages/domain, Todo vertical slice feature, pnpm package manager, Turborepo task graph (+15 more)
 
-### Community 2 - "Architecture concepts registry"
+### Community 2 - "Adapter"
 Cohesion: 0.08
 Nodes (29): Adapter, API Validation, Clean Architecture, Database Adapter Package, Dependency Injection, Dependency Inversion, Error Handling, Factory (+21 more)
 
@@ -322,9 +425,9 @@ Nodes (20): 1. Dummy — Mermaid diagram + one sentence why, 2. When / when not 
 Cohesion: 0.10
 Nodes (20): 1. Dummy — Mermaid diagram + one sentence why, 2. When / when not · Good · Bad, 3. Working — Hono worst/best + React worst/best TypeScript examples, 4. Rich — edge cases · testing seams, 5. CTO — overuse signals · monorepo placement, Alternatives, Backend (Hono) — best practice, Backend (Hono) — worst practice (+12 more)
 
-### Community 52 - "Factory Method pattern"
-Cohesion: 0.10
-Nodes (20): 1. Dummy — Mermaid diagram + one sentence why, 2. When / when not · Good · Bad, 3. Working — Hono worst/best + React worst/best TypeScript examples, 4. Rich — edge cases · testing seams, 5. CTO — overuse signals · monorepo placement, Alternatives, Backend (Hono) — best practice, Backend (Hono) — worst practice (+12 more)
+### Community 52 - "QA-09 — Mutation / property testing overview"
+Cohesion: 0.17
+Nodes (12): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Exercises, Learning outcomes, Mutation sketch (+4 more)
 
 ### Community 53 - "FE-02 — Hooks & state"
 Cohesion: 0.12
@@ -367,8 +470,8 @@ Cohesion: 0.10
 Nodes (20): 1. Dummy — Mermaid diagram + one sentence why, 2. When / when not · Good · Bad, 3. Working — Hono worst/best + React worst/best TypeScript examples, 4. Rich — edge cases · testing seams, 5. CTO — overuse signals · monorepo placement, Alternatives, Backend (Hono), Bad / worst practice (+12 more)
 
 ### Community 63 - "COURSE.md"
-Cohesion: 0.08
-Nodes (28): 00 — Foundations, Study order (wave 1.1), 01 — System architecture, Study order, 02 — Backend: Hono / Bun, Study order, 03 — Frontend: React / Next.js, Study order (+20 more)
+Cohesion: 0.06
+Nodes (37): 00 — Foundations, Study order, 02 — Backend: Hono / Bun, Study order, 03 — Frontend: React / Next.js, Study order, 04 — Data: Postgres / MariaDB / SQLite, Study order (+29 more)
 
 ### Community 64 - "Marketplace (FA + EN) — React + Hono Monorepo Suggestion"
 Cohesion: 0.09
@@ -387,8 +490,8 @@ Cohesion: 0.11
 Nodes (19): 1. Clear the placeholder (optional), 2. Scaffold with Vite (recommended), 3. Set the package name, 4. Install workspace deps, 5. Run the app, 6. Smoke check against the future API, Acceptance criteria, Agent prompt (+11 more)
 
 ### Community 68 - "tasks"
-Cohesion: 0.13
-Nodes (14): dependsOn, outputs, cache, persistent, $schema, tasks, build, dev (+6 more)
+Cohesion: 0.17
+Nodes (12): dependsOn, outputs, cache, persistent, tasks, build, dev, lint (+4 more)
 
 ### Community 69 - "package.json"
 Cohesion: 0.17
@@ -399,8 +502,8 @@ Cohesion: 0.13
 Nodes (15): 02 — Postgres with Docker (`infra/`), 1. Prerequisites, 2. Create local env, 3. Start Postgres, 4. Point the Hono server at Postgres, 5. Optional connectivity smoke test, Acceptance, Bad practice (+7 more)
 
 ### Community 72 - "postgres"
-Cohesion: 0.11
-Nodes (18): POSTGRES_DB, POSTGRES_PASSWORD, POSTGRES_USER, interval, retries, test, timeout, container_name (+10 more)
+Cohesion: 0.12
+Nodes (16): POSTGRES_DB, POSTGRES_PASSWORD, POSTGRES_USER, interval, retries, test, timeout, container_name (+8 more)
 
 ### Community 73 - "market-place-server/package.json"
 Cohesion: 0.16
@@ -418,17 +521,17 @@ Nodes (20): 01 — Folder structure + composition root, 1. Create folders, 2. Li
 Cohesion: 0.20
 Nodes (9): compilerOptions, module, moduleResolution, noEmit, skipLibCheck, strict, target, types (+1 more)
 
-### Community 77 - "04 — Listing vertical slice"
-Cohesion: 0.18
-Nodes (11): 04 — Listing vertical slice, Acceptance, After this, Bad practice, Do this (outline), Example curl, Goal, Good practice (+3 more)
+### Community 77 - "QA-08 — Load & soak basics"
+Cohesion: 0.11
+Nodes (19): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, CI placement, Environment rules, Exercises (+11 more)
 
 ### Community 78 - "Software Architect Agent"
 Cohesion: 0.20
 Nodes (9): Anti-patterns, Before you write anything, Companion skills (load when relevant), Doc quality bar, Modes (pick one per request), Response shape for architecture work, Software Architect Agent, Stack defaults (do not silently replace) (+1 more)
 
-### Community 79 - "COURSE.md"
-Cohesion: 0.07
-Nodes (30): Microservices, Modular Monolith, How to use, Map to code, market-place-server — build guide, Path, Status legend, Why Postgres lives in `infra/`, not under `clouds/` (+22 more)
+### Community 79 - "QA-03 — Integration tests (DB, HTTP)"
+Cohesion: 0.12
+Nodes (17): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, CI placement, Environment, Exercises (+9 more)
 
 ### Community 80 - "Software Architect — skill pack reference"
 Cohesion: 0.29
@@ -443,12 +546,12 @@ Cohesion: 0.12
 Nodes (17): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Core attribute set (architect’s short list), Exercises, Failure modes (+9 more)
 
 ### Community 84 - "Course implementation plan"
-Cohesion: 0.15
-Nodes (13): Course implementation plan, Phase 0 — Scaffold (done when this folder exists), Phase 1 — Foundations + System architecture wiring, Phase 2 — Backend (Hono / Bun), Phase 3 — Frontend (React / Next.js), Phase 4 — Data stores, Phase 5 — Platform (Docker → K8s → Terraform), Phase 6 — CI/CD (+5 more)
+Cohesion: 0.14
+Nodes (14): Course implementation plan, Optional backlog (category-map leftovers), Phase 0 — Scaffold (done when this folder exists), Phase 1 — Foundations + System architecture wiring, Phase 2 — Backend (Hono / Bun), Phase 3 — Frontend (React / Next.js), Phase 4 — Data stores, Phase 5 — Platform (Docker → K8s → Terraform) (+6 more)
 
-### Community 85 - "SOLID principles"
-Cohesion: 0.19
-Nodes (18): Adapter pattern, Repository pattern, Strategy pattern, Single Responsibility Principle (SRP), TodoRepository (SRP teaching port), Open-Closed Principle (OCP), TodoRepository port (OCP), Liskov Substitution Principle (LSP) (+10 more)
+### Community 85 - ".brain — documentation index"
+Cohesion: 0.06
+Nodes (53): Auth Session Example, Concept registry, Legacy Class Lifecycle, Observer, Open-Closed, Optimistic UI Sync Example, React Modern Rendering Model, Security & observability (+45 more)
 
 ### Community 86 - "FD-02 — Networks & HTTP"
 Cohesion: 0.11
@@ -459,12 +562,12 @@ Cohesion: 0.12
 Nodes (17): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Exercises, Failure modes, L1 — Context (this blueprint) (+9 more)
 
 ### Community 88 - "createApp"
-Cohesion: 0.13
-Nodes (19): createApp(), 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, BE-01 — Bun runtime, Entrypoint pattern (runtime-specific) (+11 more)
+Cohesion: 0.11
+Nodes (21): createApp(), app, port, 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO (+13 more)
 
 ### Community 89 - "BE-02 — Hono hello & project layout"
-Cohesion: 0.11
-Nodes (18): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, BE-02 — Hono hello & project layout, Exercises, Failure modes (+10 more)
+Cohesion: 0.15
+Nodes (13): 1. Dummy, 2. When to use / when not, 4. Rich, 5. Professional / CTO, BE-02 — Hono hello & project layout, Exercises, Failure modes, Folder rule of thumb (+5 more)
 
 ### Community 90 - "SA-14 — Capstone: C4 + ADR set for this blueprint"
 Cohesion: 0.10
@@ -515,8 +618,8 @@ Cohesion: 0.11
 Nodes (19): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Checklist (ship bar for FE forms), Color & motion, Exercises (+11 more)
 
 ### Community 102 - "BE-14 — CTO: Bun adoption risks & lock-in"
-Cohesion: 0.12
-Nodes (16): 1. Dummy, 2. When to use / when not, 3. Working — decision record sketch, 4. Rich, 5. Professional / CTO, BE-14 — CTO: Bun adoption risks & lock-in, Current facts (this repo), Exercises (+8 more)
+Cohesion: 0.18
+Nodes (11): 1. Dummy, 2. When to use / when not, 4. Rich, 5. Professional / CTO, BE-14 — CTO: Bun adoption risks & lock-in, Exercises, Failure modes, Fitness checks (+3 more)
 
 ### Community 103 - "Flyweight pattern"
 Cohesion: 0.10
@@ -555,12 +658,12 @@ Cohesion: 0.17
 Nodes (12): 1. Dummy, 2. When to use / when not, 4. Rich, 5. Professional / CTO, DB-01 — Relational model & SQL core, Exercises, Failure modes, Learning outcomes (+4 more)
 
 ### Community 112 - "BE-03 — Routing, groups & middleware pipeline"
-Cohesion: 0.17
-Nodes (12): createListingModule(), 1. Dummy, 2. When to use / when not, 4. Rich, 5. Professional / CTO, BE-03 — Routing, groups & middleware pipeline, Exercises, Failure modes (+4 more)
+Cohesion: 0.12
+Nodes (17): createListingModule(), 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Add request id (pattern for later code), BE-03 — Routing, groups & middleware pipeline (+9 more)
 
-### Community 113 - "{Topic title}"
-Cohesion: 0.20
-Nodes (9): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Exercises, Learning outcomes, Related (+1 more)
+### Community 113 - "DB-09 — Backups, PITR & HA"
+Cohesion: 0.10
+Nodes (20): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Backup types (Postgres-shaped), DB-09 — Backups, PITR & HA, Exercises (+12 more)
 
 ### Community 114 - "FE-08 — Performance (bundle, waterfalls, CWV)"
 Cohesion: 0.11
@@ -614,9 +717,9 @@ Nodes (16): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Profess
 Cohesion: 0.11
 Nodes (19): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Blueprint default (do not silently replace), C4-ish containers, Cost sketch (order-of-magnitude thinking) (+11 more)
 
-### Community 128 - "Page template (dummy → CTO)"
-Cohesion: 0.25
-Nodes (6): Lesson ladder — Dummy → CTO, Rules, Architecture style pages, Depth ladder, Design pattern / SOLID pages, Page template (dummy → CTO)
+### Community 128 - "PL-06 — Deployments & Services"
+Cohesion: 0.11
+Nodes (18): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Deployment (Hono API sketch), Exercises, External Postgres (+10 more)
 
 ### Community 129 - "3. Working"
 Cohesion: 0.10
@@ -626,53 +729,457 @@ Nodes (20): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Profess
 Cohesion: 0.11
 Nodes (19): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, DB-07 — Transactions & isolation, Engine notes, Exercises (+11 more)
 
-### Community 131 - "3. Working"
+### Community 131 - "DB-10 — CTO: pick engine per environment"
+Cohesion: 0.11
+Nodes (19): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Alternatives considered, Blueprint defaults (do not silently replace), Config shape (+11 more)
+
+### Community 132 - "PL-08 — Terraform fundamentals & state"
+Cohesion: 0.11
+Nodes (18): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Core commands, Exercises, Failure modes (+10 more)
+
+### Community 133 - "PL-04 — Networks, volumes & healthchecks"
+Cohesion: 0.12
+Nodes (17): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, App health (when API is containerized), Exercises, Failure modes (+9 more)
+
+### Community 134 - "PL-05 — Kubernetes mental model"
+Cohesion: 0.12
+Nodes (17): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, C4 mapping, Compose → K8s dictionary, Control plane vs data plane (+9 more)
+
+### Community 135 - "PL-03 — Docker Compose for local monorepo"
+Cohesion: 0.11
+Nodes (18): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Commands (from repo root), Exercises, Failure modes (+10 more)
+
+### Community 136 - "PL-01 — Why containers"
+Cohesion: 0.12
+Nodes (17): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Containers vs VMs (architect enough), Exercises, Failure modes (+9 more)
+
+### Community 137 - "PL-09 — Terraform modules & state workflows"
+Cohesion: 0.11
+Nodes (18): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, App vs infra boundary, Exercises, Failure modes (+10 more)
+
+### Community 138 - "PL-07 — Ingress, ConfigMaps & Secrets"
+Cohesion: 0.12
+Nodes (17): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Config vs image, ConfigMap, Exercises (+9 more)
+
+### Community 139 - "PL-02 — Dockerfile best practices (multi-stage)"
+Cohesion: 0.12
+Nodes (17): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, `.dockerignore` (minimum), Exercises, Failure modes (+9 more)
+
+### Community 140 - "PL-10 — GitOps overview"
+Cohesion: 0.11
+Nodes (19): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, CI vs GitOps CD, Env promotion, Exercises (+11 more)
+
+### Community 141 - "PL-11 — CTO: Compose vs K8s vs managed PaaS"
+Cohesion: 0.11
+Nodes (19): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Blueprint defaults (do not silently replace), Cost sketch, Decision matrix (marketplace) (+11 more)
+
+### Community 142 - "CI-02 — Lint, typecheck & tests on PR"
+Cohesion: 0.11
+Nodes (18): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Caching (enough for 6.1), CI-02 — Lint, typecheck & tests on PR, Exercises (+10 more)
+
+### Community 143 - "CI-06 — Release strategies (rolling, canary, feature flags)"
+Cohesion: 0.11
+Nodes (19): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Blue / green, Canary, CI-06 — Release strategies (rolling, canary, feature flags) (+11 more)
+
+### Community 144 - "CI-03 — Build artifacts & container images"
+Cohesion: 0.11
+Nodes (18): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, CI-03 — Build artifacts & container images, Container image (API), Exercises (+10 more)
+
+### Community 145 - "CI-01 — Pipeline anatomy (trigger → artifact → deploy)"
+Cohesion: 0.12
+Nodes (16): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Anatomy, Branch policy (preview), CI-01 — Pipeline anatomy (trigger → artifact → deploy) (+8 more)
+
+### Community 146 - "{Topic title}"
+Cohesion: 0.20
+Nodes (9): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Exercises, Learning outcomes, Related (+1 more)
+
+### Community 147 - "3. Working"
+Cohesion: 0.10
+Nodes (20): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, CI-08 — Supply chain security, Dependency audit, Dockerfile / base images (+12 more)
+
+### Community 148 - "CI-09 — CTO: DORA metrics & change fail rate"
+Cohesion: 0.09
+Nodes (22): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Change fail rate — nail the definition, CI-09 — CTO: DORA metrics & change fail rate, Cost sketch (+14 more)
+
+### Community 149 - "CI-07 — Monorepo pipelines (Turborepo)"
+Cohesion: 0.11
+Nodes (19): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, CI-07 — Monorepo pipelines (Turborepo), CI shape, Exercises (+11 more)
+
+### Community 150 - "CI-05 — Preview / ephemeral environments"
+Cohesion: 0.11
+Nodes (18): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, CI-05 — Preview / ephemeral environments, Data rules, Exercises (+10 more)
+
+### Community 151 - "CI-04 — Environments & secrets"
+Cohesion: 0.12
+Nodes (17): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, CI-04 — Environments & secrets, Config vs secret, Environment matrix (marketplace) (+9 more)
+
+### Community 152 - "SEC-02 — Authn vs authz; session hardening & RLS"
+Cohesion: 0.11
+Nodes (19): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Authn vs authz checklist, Exercises, Fail closed (+11 more)
+
+### Community 153 - "SEC-03 — Secrets management"
+Cohesion: 0.11
+Nodes (18): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Cost sketch, Exercises, Failure modes (+10 more)
+
+### Community 154 - "OBS-05 — SLIs, SLOs, and error budgets"
+Cohesion: 0.10
+Nodes (20): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Cost / capacity, Definitions, Error budget policy (lightweight) (+12 more)
+
+### Community 155 - "SEC-04 — OWASP Top 10 mapped to Hono / Next"
+Cohesion: 0.11
+Nodes (18): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Exercises, Failure modes, Hono-focused defaults (+10 more)
+
+### Community 156 - "SEC-01 — Threat modeling lite (STRIDE for a feature)"
+Cohesion: 0.12
+Nodes (17): 1. Dummy, 2. When to use / when not, 30-minute recipe, 3. Working, 4. Rich, 5. Professional / CTO, Example: `PATCH /v1/listings/:id`, Exercises (+9 more)
+
+### Community 157 - "PD-07 — Incident management roles"
+Cohesion: 0.11
+Nodes (19): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Comms cadence, Drills, Exercises (+11 more)
+
+### Community 158 - "Study tracks"
 Cohesion: 0.40
-Nodes (5): 3. Working, Add request id (pattern for later code), Middleware registration, Mounting a module (this repo), Worst vs best
+Nodes (5): Study tracks, Track A — Software architect (add after S), Track C — CTO-ready (add after A), Track K — Knowledge-only architecture sprint, Track S — Senior full-stack engineer (6–10 weeks of focused study)
 
-### Community 132 - "Tech space documentation"
-Cohesion: 0.19
-Nodes (15): Observer pattern, Optimistic UI Sync Example, Legacy class lifecycle, Client Components, React modern rendering model, Separation of UI and Domain, Server Components, React rendering model (+7 more)
+### Community 159 - "OBS-02 — Structured logging in Hono"
+Cohesion: 0.11
+Nodes (18): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Composition-root logger, Cost, Exercises (+10 more)
 
-### Community 133 - "Project blueprint"
-Cohesion: 0.37
-Nodes (12): Concept registry, Glossary, God node, .brain — documentation index, Explicit concept links, Graphify query guide, Examples, Knowledge (+4 more)
+### Community 160 - "OBS-03 — RED / USE metrics basics"
+Cohesion: 0.11
+Nodes (18): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Cardinality rules, Exercises, Failure modes (+10 more)
 
-### Community 134 - "Optimistic UI sync example"
-Cohesion: 0.47
-Nodes (5): Legacy Class Lifecycle, Observer, Optimistic UI Sync Example, React Modern Rendering Model, Separation of UI and Domain
+### Community 161 - "QA-04 — Contract tests (web ↔ API)"
+Cohesion: 0.12
+Nodes (17): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Adapter contracts vs HTTP contracts, Breaking change discipline, Consumer tests (web) (+9 more)
 
-### Community 135 - "Graphify setup status"
-Cohesion: 0.33
-Nodes (6): Commands (from repo root), Graphify setup status, Optional: git hooks, Optional: hosted Graphify MCP, Outputs, What is configured
+### Community 163 - "OBS-04 — Distributed tracing (web → API → DB)"
+Cohesion: 0.11
+Nodes (18): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Core vocabulary, Exercises, Failure modes (+10 more)
 
-### Community 136 - "Auth Session Example"
+### Community 164 - "OBS-01 — Logs / metrics / traces triad"
+Cohesion: 0.12
+Nodes (16): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Correlation, Cost sketch, Exercises (+8 more)
+
+### Community 165 - "QA-02 — Unit tests at domain / use-case seams"
+Cohesion: 0.12
+Nodes (16): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Coverage guidance, Determinism, Exercises (+8 more)
+
+### Community 166 - "QA-01 — Testing pyramid for monorepos"
+Cohesion: 0.13
+Nodes (15): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, CI shape, Confidence vs cost, Exercises (+7 more)
+
+### Community 167 - "PD-02 — ADRs that stick"
+Cohesion: 0.12
+Nodes (17): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Enforcement, Exercises, Failure modes (+9 more)
+
+### Community 168 - "PD-03 — RFCs & design reviews"
+Cohesion: 0.12
+Nodes (16): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Design review meeting (optional), Exercises, Failure modes (+8 more)
+
+### Community 169 - "PD-05 — Estimation & uncertainty"
+Cohesion: 0.12
+Nodes (16): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Communication, Exercises, Failure modes (+8 more)
+
+### Community 170 - "PD-01 — From problem → tech spec"
+Cohesion: 0.13
+Nodes (15): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Exercises, Failure modes, Learning outcomes (+7 more)
+
+### Community 171 - "SS-05 — Conflict & disagreement (tech fights)"
+Cohesion: 0.12
+Nodes (17): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Disagree and commit, Exercises, Facilitator moves (architect as DRI or host) (+9 more)
+
+### Community 172 - "SS-01 — Clear written communication (stakeholders)"
+Cohesion: 0.12
+Nodes (16): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Audience matrix (marketplace), BLUF templates, Channels (+8 more)
+
+### Community 173 - "SS-09 — Interviewing engineers (hiring loops)"
+Cohesion: 0.11
+Nodes (19): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Bias reducers (practical), Cost, Debrief rules (+11 more)
+
+### Community 174 - "SS-08 — Cross-team collaboration (culture in practice)"
+Cohesion: 0.11
+Nodes (18): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Culture notes at the boundary, Exercises, Failure modes (+10 more)
+
+### Community 175 - "SS-10 — Building psychological safety (eng culture)"
+Cohesion: 0.11
+Nodes (18): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Engineering culture notes (this blueprint), Exercises, Failure modes (+10 more)
+
+### Community 176 - "SS-03 — Giving & receiving feedback"
+Cohesion: 0.12
+Nodes (16): 1:1 cadence, 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Behavior → impact → ask, Exercises (+8 more)
+
+### Community 177 - "SS-04 — Mentoring & pairing"
+Cohesion: 0.12
+Nodes (16): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Exercises, Failure modes, Learning outcomes (+8 more)
+
+### Community 178 - "CTO-03 — Build vs buy vs partner"
+Cohesion: 0.11
+Nodes (18): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, CTO-03 — Build vs buy vs partner, Decision matrix, Exercises (+10 more)
+
+### Community 179 - "3. Working — scenario & reference plan"
+Cohesion: 0.07
+Nodes (28): 1. Dummy, 2. When to use / when not, 3. Working — scenario & reference plan, 4. Rich — your deliverables, 5. Professional / CTO, 6-month timeline (milestones), Build / buy (locked sketch), CTO-12 — Capstone: 6-month marketplace eng strategy (+20 more)
+
+### Community 180 - "CTO-01 — What a CTO owns (by company stage)"
+Cohesion: 0.12
+Nodes (16): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Anti-patterns, CEO partnership, CTO-01 — What a CTO owns (by company stage) (+8 more)
+
+### Community 181 - "CTO-02 — Tech strategy, principles & portfolio"
+Cohesion: 0.12
+Nodes (16): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, CTO-02 — Tech strategy, principles & portfolio, Engineering principles (example set), Exercises (+8 more)
+
+### Community 182 - "CTO-06 — Vendor & cloud management"
+Cohesion: 0.11
+Nodes (19): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Cloud account shape (year-1), Concentration risk, CTO-06 — Vendor & cloud management (+11 more)
+
+### Community 183 - "SEC-09 — Privacy basics (PII, retention, access)"
+Cohesion: 0.18
+Nodes (11): 1. Dummy, 2. When to use / when not, 3. Working — marketplace sketch, 4. Rich, 5. Professional / CTO, Exercises, Learning outcomes, Logging rule (+3 more)
+
+### Community 184 - "Infra"
+Cohesion: 0.67
+Nodes (3): Infra, Postgres quick start, Why here
+
+### Community 185 - "CTO-05 — Hiring plan & leveling"
+Cohesion: 0.11
+Nodes (18): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Cost / planning, CTO-05 — Hiring plan & leveling, Exercises (+10 more)
+
+### Community 186 - "CTO-04 — Org design (teams, platforms, embedding)"
+Cohesion: 0.12
+Nodes (17): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Conway ↔ monorepo, CTO-04 — Org design (teams, platforms, embedding), Embedding vs centralizing (+9 more)
+
+### Community 187 - "SA-09 — Integration patterns (sync, async, ACL)"
+Cohesion: 0.14
+Nodes (14): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, ACL sketch, Async checklist, Exercises (+6 more)
+
+### Community 188 - "FE-13 — Capacitor mobile overview"
+Cohesion: 0.15
+Nodes (13): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Architecture rules, Auth note, Exercises (+5 more)
+
+### Community 189 - "CTO-09 — Board / CEO communication"
+Cohesion: 0.11
+Nodes (19): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Cadence, CTO-09 — Board / CEO communication, Decision request pattern (+11 more)
+
+### Community 190 - "FD-04 — Async: promises, concurrency mental model"
+Cohesion: 0.15
+Nodes (13): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Concurrency vs parallelism, Exercises, FD-04 — Async: promises, concurrency mental model (+5 more)
+
+### Community 191 - "CTO-07 — FinOps / cost narratives"
+Cohesion: 0.11
+Nodes (18): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Cadence, Cost of delay, Cost stack (marketplace) (+10 more)
+
+### Community 192 - "CTO-08 — Risk, compliance & insurance of decisions"
+Cohesion: 0.11
+Nodes (18): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, ADRs as insurance, Compliance lite (not legal advice), CTO-08 — Risk, compliance & insurance of decisions (+10 more)
+
+### Community 193 - "FD-07 — Reading codebases & Graphify queries"
+Cohesion: 0.15
+Nodes (13): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Commands, Entry ritual, Exercises (+5 more)
+
+### Community 194 - "SA-11 — Evolutionary architecture & fitness functions"
+Cohesion: 0.17
+Nodes (12): 1. Dummy, 2. When to use / when not, 3. Working — blueprint fitness set, 4. Rich, 5. Professional / CTO, Evolutionary loop, Exercises, Failure modes (+4 more)
+
+### Community 195 - "FD-10 — Personal learning system (spaced practice)"
+Cohesion: 0.15
+Nodes (13): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Anti-binge rules, Exercises, FD-10 — Personal learning system (spaced practice) (+5 more)
+
+### Community 196 - "FD-01 — How computers run your code (process, memory, I/O)"
+Cohesion: 0.17
+Nodes (12): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Exercises, FD-01 — How computers run your code (process, memory, I/O), Learning outcomes (+4 more)
+
+### Community 197 - "FD-08 — Complexity: essential vs accidental"
+Cohesion: 0.17
+Nodes (12): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Exercises, FD-08 — Complexity: essential vs accidental, Learning outcomes (+4 more)
+
+### Community 198 - "FD-09 — Documentation as a product (ADRs lite)"
+Cohesion: 0.17
+Nodes (12): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, ADR lite (minimum), Artifact cheat sheet, Exercises (+4 more)
+
+### Community 199 - "FE-12 — Design systems / `packages/ui`"
+Cohesion: 0.17
+Nodes (12): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Exercises, FE-12 — Design systems / `packages/ui`, Learning outcomes (+4 more)
+
+### Community 200 - "SEC-05 — SQL injection & parameterized queries"
+Cohesion: 0.17
+Nodes (12): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Adapter rule, Dynamic sort (safe pattern), Exercises (+4 more)
+
+### Community 201 - "SEC-06 — XSS / CSRF in React / Next"
+Cohesion: 0.17
+Nodes (12): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, CSRF checklist (cookie session), Exercises, Learning outcomes (+4 more)
+
+### Community 202 - "SEC-08 — Multi-tenant data isolation patterns"
+Cohesion: 0.17
+Nodes (12): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, App-layer rule (always), Exercises, Learning outcomes (+4 more)
+
+### Community 203 - "SEC-07 — Dependency & supply-chain risk"
+Cohesion: 0.20
+Nodes (10): 1. Dummy, 2. When to use / when not, 3. Working — blueprint defaults, 4. Rich, 5. Professional / CTO, Exercises, Learning outcomes, Related (+2 more)
+
+### Community 204 - "SEC-10 — Security reviews in PR / ADR"
+Cohesion: 0.18
+Nodes (11): 1. Dummy, 2. When to use / when not, 3. Working — PR checklist (blueprint), 4. Rich, 5. Professional / CTO, ADR security stub, Exercises, Learning outcomes (+3 more)
+
+### Community 205 - "SEC-12 — CTO: risk acceptance & compliance narrative"
+Cohesion: 0.18
+Nodes (11): 1. Dummy, 2. When to use / when not, 3. Working — template, 4. Rich, 5. Professional / CTO, Exercises, Learning outcomes, Narrative for board (one paragraph) (+3 more)
+
+### Community 206 - "SEC-11 — Incident: suspected breach checklist"
+Cohesion: 0.20
+Nodes (10): 1. Dummy, 2. When to use / when not, 3. Working — first hour, 4. Rich, 5. Professional / CTO, Do not, Exercises, Learning outcomes (+2 more)
+
+### Community 207 - "Course — Senior Engineer → Architect → CTO"
 Cohesion: 0.50
-Nodes (4): Auth Session Example, Open-Closed, Security & observability, Strategy
+Nodes (4): Categories, Course — Senior Engineer → Architect → CTO, How we implement (steps), Status legend
 
-### Community 137 - "3. Working"
+### Community 208 - "Optional backlog (after Phases 0–9)"
+Cohesion: 0.67
+Nodes (3): Master status, Optional backlog (after Phases 0–9), Waves
+
+### Community 209 - "OBS-06 — Alerting that humans can survive"
+Cohesion: 0.18
+Nodes (11): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Alert design, Exercises, Learning outcomes (+3 more)
+
+### Community 210 - "OBS-07 — On-call & incident command intro"
+Cohesion: 0.18
+Nodes (11): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Exercises, Learning outcomes, OBS-07 — On-call & incident command intro (+3 more)
+
+### Community 211 - "OBS-10 — CTO: reliability as a product feature"
+Cohesion: 0.18
+Nodes (11): 1. Dummy, 2. When to use / when not, 3. Working — productize reliability, 4. Rich, 5. Professional / CTO, Exercises, Learning outcomes, Narrative (+3 more)
+
+### Community 212 - "OBS-08 — Chaos / failure injection lite"
+Cohesion: 0.20
+Nodes (10): 1. Dummy, 2. When to use / when not, 3. Working — year-1 menu, 4. Rich, 5. Professional / CTO, Exercises, Learning outcomes, OBS-08 — Chaos / failure injection lite (+2 more)
+
+### Community 213 - "OBS-09 — Performance profiling loop"
+Cohesion: 0.20
+Nodes (10): 1. Dummy, 2. When to use / when not, 3. Working — layer map, 4. Rich, 5. Professional / CTO, Exercises, Learning outcomes, OBS-09 — Performance profiling loop (+2 more)
+
+### Community 214 - "3. Working"
+Cohesion: 0.40
+Nodes (5): 3. Working, Hello: health + createApp, Layout (this repo today), Try it, Worst vs best
+
+### Community 215 - "Factory Method pattern"
+Cohesion: 0.10
+Nodes (20): 1. Dummy — Mermaid diagram + one sentence why, 2. When / when not · Good · Bad, 3. Working — Hono worst/best + React worst/best TypeScript examples, 4. Rich — edge cases · testing seams, 5. CTO — overuse signals · monorepo placement, Alternatives, Backend (Hono) — best practice, Backend (Hono) — worst practice (+12 more)
+
+### Community 216 - "architecture-rules.md"
+Cohesion: 0.25
+Nodes (3): Clouds docs, Thinking, Walkthrough construction manual
+
+### Community 217 - "04 — Listing vertical slice"
+Cohesion: 0.18
+Nodes (11): 04 — Listing vertical slice, Acceptance, After this, Bad practice, Do this (outline), Example curl, Goal, Good practice (+3 more)
+
+### Community 218 - "QA-06 — Test data & fixtures"
+Cohesion: 0.18
+Nodes (11): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Exercises, Learning outcomes, QA-06 — Test data & fixtures (+3 more)
+
+### Community 219 - "PD-04 — Breaking work into slices"
+Cohesion: 0.18
+Nodes (11): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Exercises, Learning outcomes, PD-04 — Breaking work into slices (+3 more)
+
+### Community 220 - "QA-05 — E2E Playwright strategy"
+Cohesion: 0.20
+Nodes (10): 1. Dummy, 2. When to use / when not, 3. Working — marketplace smoke, 4. Rich, 5. Professional / CTO, Exercises, Learning outcomes, QA-05 — E2E Playwright strategy (+2 more)
+
+### Community 221 - "QA-07 — Flaky test policy"
+Cohesion: 0.20
+Nodes (10): 1. Dummy, 2. When to use / when not, 3. Working — policy sketch, 4. Rich, 5. Professional / CTO, Exercises, Learning outcomes, QA-07 — Flaky test policy (+2 more)
+
+### Community 222 - "QA-10 — CTO: quality gates vs speed"
+Cohesion: 0.20
+Nodes (10): 1. Dummy, 2. When to use / when not, 3. Working — year-1 gate set, 4. Rich, 5. Professional / CTO, Exercises, Learning outcomes, Narrative (+2 more)
+
+### Community 223 - "PD-09 — Stakeholder updates (eng → non-eng)"
+Cohesion: 0.18
+Nodes (11): 1. Dummy, 2. When to use / when not, 3. Working — template, 4. Rich, 5. Professional / CTO, Exercises, Learning outcomes, PD-09 — Stakeholder updates (eng → non-eng) (+3 more)
+
+### Community 224 - "PD-10 — CTO: portfolio prioritization"
+Cohesion: 0.18
+Nodes (11): 1. Dummy, 2. When to use / when not, 3. Working — year-1 sketch, 4. Rich, 5. Professional / CTO, Exercises, Kill criteria, Learning outcomes (+3 more)
+
+### Community 225 - "CTO-10 — Innovation vs exploitation balance"
+Cohesion: 0.18
+Nodes (11): 1. Dummy, 2. When to use / when not, 3. Working — year-1 split sketch, 4. Rich, 5. Professional / CTO, CTO-10 — Innovation vs exploitation balance, Exercises, Kill criteria required for explore (+3 more)
+
+### Community 226 - "CTO-11 — Multi-product / multi-region complexity"
+Cohesion: 0.18
+Nodes (11): 1. Dummy, 2. When to use / when not, 3. Working — decision order, 4. Rich, 5. Professional / CTO, Complexity tax, CTO-11 — Multi-product / multi-region complexity, Exercises (+3 more)
+
+### Community 227 - "PD-06 — Roadmaps vs delivery commitments"
+Cohesion: 0.20
+Nodes (10): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Exercises, Learning outcomes, PD-06 — Roadmaps vs delivery commitments (+2 more)
+
+### Community 228 - "PD-08 — Postmortems (blameless)"
+Cohesion: 0.20
+Nodes (10): 1. Dummy, 2. When to use / when not, 3. Working — template, 4. Rich, 5. Professional / CTO, Blameless language, Exercises, Learning outcomes (+2 more)
+
+### Community 229 - "SS-02 — Diagrams that persuade"
+Cohesion: 0.20
+Nodes (10): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Exercises, Learning outcomes, Related (+2 more)
+
+### Community 230 - "SS-06 — Saying no / defer with data"
+Cohesion: 0.20
+Nodes (10): 1. Dummy, 2. When to use / when not, 3. Working — script, 4. Rich, 5. Professional / CTO, Exercises, Learning outcomes, Related (+2 more)
+
+### Community 231 - "SS-07 — Facilitating design reviews"
+Cohesion: 0.20
+Nodes (10): 1. Dummy, 2. When to use / when not, 3. Working — agenda (45 min), 4. Rich, 5. Professional / CTO, Exercises, Facilitator moves, Learning outcomes (+2 more)
+
+### Community 232 - "SS-11 — Time management for makers / managers"
+Cohesion: 0.20
+Nodes (10): 1. Dummy, 2. When to use / when not, 3. Working — tactics, 4. Rich, 5. Professional / CTO, Exercises, Learning outcomes, Related (+2 more)
+
+### Community 233 - "SS-12 — Personal brand & teaching (this course!)"
+Cohesion: 0.20
+Nodes (10): 1. Dummy, 2. When to use / when not, 3. Working — this repo as brand, 4. Rich, 5. Professional / CTO, Exercises, Learning outcomes, Related (+2 more)
+
+### Community 234 - "Architecture course — dummy → CTO"
+Cohesion: 0.20
+Nodes (10): Architecture course — dummy → CTO, Capstone exercises, How to study each page, Track A — Foundations (start here), Track B — Core architecture styles, Track C — Domain & communication, Track D — Frontend organization, Track E — Edges, scale, migration (+2 more)
+
+### Community 236 - "market-place-server — build guide"
+Cohesion: 0.33
+Nodes (6): How to use, Map to code, market-place-server — build guide, Path, Status legend, Why Postgres lives in `infra/`, not under `clouds/`
+
+### Community 237 - "Knowledge tracks index (architecture depth)"
+Cohesion: 0.33
+Nodes (6): Gaps filled by this category (not only knowledge), How to use, Knowledge tracks index (architecture depth), Map: course SA-* ↔ knowledge COURSE, Recommended study sprint (1–2 weeks), Related
+
+### Community 238 - "3. Working"
 Cohesion: 0.40
 Nodes (5): 3. Working, Grown shape (target), Test without Bun listen, Today in this repo, Worst vs best
 
+### Community 239 - "3. Working — decision record sketch"
+Cohesion: 0.40
+Nodes (5): 3. Working — decision record sketch, Current facts (this repo), Recommendation template, Risk register, Worst vs best
+
+### Community 240 - "Page template (dummy → CTO)"
+Cohesion: 0.40
+Nodes (4): Architecture style pages, Depth ladder, Design pattern / SOLID pages, Page template (dummy → CTO)
+
 ## Knowledge Gaps
 - **63 isolated node(s):** `apps/api Hono`, `Manual DI createApp(deps)`, `packages/application`, `packages/db`, `packages/domain` (+58 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1618 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **24 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 2843 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **26 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Design patterns` connect `Design patterns` to `Singleton pattern`, `Project blueprint`, `COURSE.md`?**
-  _High betweenness centrality (0.293) - this node is a cross-community bridge._
+- **Why does `Design patterns` connect `Design patterns` to `COURSE.md`, `knowledge-tracks.md`, `.brain — documentation index`, `Singleton pattern`, `COURSE.md`?**
+  _High betweenness centrality (0.163) - this node is a cross-community bridge._
 - **What connects `apps/api Hono`, `Manual DI createApp(deps)`, `packages/application` to the rest of the system?**
   _63 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `SA-10 — Capacity, back-of-envelope, bottlenecks` be split into smaller, more focused modules?**
   _Cohesion score 0.10526315789473684 - nodes in this community are weakly interconnected._
-- **Why does `Project blueprint` connect `Project blueprint` to `Tech space documentation`, `COURSE.md`, `Design patterns`, `SOLID principles`, `COURSE.md`?**
-  _High betweenness centrality (0.055) - this node is a cross-community bridge._
+- **Why does `Project blueprint` connect `COURSE.md` to `COURSE.md`, `knowledge-tracks.md`, `Design patterns`, `.brain — documentation index`, `architecture-rules.md`?**
+  _High betweenness centrality (0.089) - this node is a cross-community bridge._
 - **Should `Blueprint backend and DB` be split into smaller, more focused modules?**
   _Cohesion score 0.07671957671957672 - nodes in this community are weakly interconnected._
-- **Why does `Self-Contained Systems (SCS)` connect `Self-Contained Systems (SCS)` to `COURSE.md`?**
-  _High betweenness centrality (0.050) - this node is a cross-community bridge._
-- **Should `Architecture concepts registry` be split into smaller, more focused modules?**
+- **Why does `API Gateway Architecture` connect `API Gateway Architecture` to `COURSE.md`?**
+  _High betweenness centrality (0.027) - this node is a cross-community bridge._
+- **Should `Adapter` be split into smaller, more focused modules?**
   _Cohesion score 0.08108108108108109 - nodes in this community are weakly interconnected._

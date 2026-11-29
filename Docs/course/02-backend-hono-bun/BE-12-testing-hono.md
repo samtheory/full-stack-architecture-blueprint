@@ -144,4 +144,4 @@ it("rejects empty titles", async () => {
 
 ## Related
 
-- [BE-07 DI](BE-07-composition-root-di.md) · [`../09-quality-testing/README.md`](../09-quality-testing/README.md)
+- [BE-07 DI](BE-07-composition-root-di.md) · [QA-01 Pyramid](../09-quality-testing/QA-01-testing-pyramid.md) · [QA-03 Integration](../09-quality-testing/QA-03-integration.md)

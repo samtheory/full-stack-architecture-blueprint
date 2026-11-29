@@ -14,8 +14,8 @@ Topic IDs follow [`../PLAN.md`](../PLAN.md) Phase 4 waves.
 | DB-06 | Indexes & reading EXPLAIN | complete | [DB-06-indexes-explain.md](DB-06-indexes-explain.md) |
 | DB-07 | Transactions & isolation | complete | [DB-07-transactions-isolation.md](DB-07-transactions-isolation.md) |
 | DB-08 | Port + adapters (ADR 0002) | complete | [DB-08-port-adapters.md](DB-08-port-adapters.md) |
-| DB-09 | Backups, PITR, HA | planned | Wave 4.4 |
-| DB-10 | CTO: pick engine per environment | planned | Wave 4.4 |
+| DB-09 | Backups, PITR, HA | complete | [DB-09-backups-ha.md](DB-09-backups-ha.md) |
+| DB-10 | CTO: pick engine per environment | complete | [DB-10-cto-engine-pick.md](DB-10-cto-engine-pick.md) |
 
 ## Study order
 
@@ -25,4 +25,6 @@ Topic IDs follow [`../PLAN.md`](../PLAN.md) Phase 4 waves.
 
 **Wave 4.3:** [DB-07](DB-07-transactions-isolation.md) → [DB-08](DB-08-port-adapters.md)
 
-**Phase:** 4.3 ✅ · **Next:** Phase 4.4 — DB-09 · DB-10  
+**Wave 4.4:** [DB-09](DB-09-backups-ha.md) → [DB-10](DB-10-cto-engine-pick.md)
+
+**Phase:** 4 ✅ (DB-01–DB-10) · **Next:** Phase 5.1 — PL-01 · PL-02 · PL-03  

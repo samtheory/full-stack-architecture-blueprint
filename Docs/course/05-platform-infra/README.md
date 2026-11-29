@@ -1,23 +1,31 @@
 # 05 — Platform: Docker / Compose / Kubernetes / Terraform
 
-From laptop parity to production topology. Spellings: **Kubernetes (K8s)**, Docker Compose, Terraform. (Not “kiri/kubber” — use standard names in docs.)
+From laptop parity to production topology. Spellings: **Kubernetes (K8s)**, Docker Compose, Terraform.
 
-| ID | Topic | Status | Notes |
-|----|--------|--------|-------|
-| PL-01 | Why containers | planned | |
-| PL-02 | Dockerfile best practices (multi-stage) | planned | |
-| PL-03 | Docker Compose for local monorepo | planned | API + Postgres + … |
-| PL-04 | Networks, volumes, healthchecks | planned | |
-| PL-05 | Images, registries, tagging | planned | |
-| PL-06 | Kubernetes mental model (pods → ingress) | planned | |
-| PL-07 | Deployments, Services, ConfigMaps, Secrets | planned | |
-| PL-08 | Rolling / blue-green / canary (overview) | planned | |
-| PL-09 | Terraform fundamentals & state | planned | |
-| PL-10 | Terraform modules for this stack | planned | |
-| PL-11 | Environments (dev/stage/prod) as code | planned | |
-| PL-12 | GitOps overview (Argo/Flux concepts) | planned | |
-| PL-13 | Cost & blast radius | planned | |
-| PL-14 | CTO: Compose vs K8s vs managed PaaS | planned | |
+Topic IDs follow [`../PLAN.md`](../PLAN.md) Phase 5 waves. Live local DB: [`../../../infra/`](../../../infra/README.md).
 
-**Phase:** PLAN Phase 5  
-**Next implement:** PL-01 → PL-04, then PL-06 overview
+| ID | Topic | Status | Lesson |
+|----|--------|--------|--------|
+| PL-01 | Why containers | complete | [PL-01-containers.md](PL-01-containers.md) |
+| PL-02 | Dockerfile best practices (multi-stage) | complete | [PL-02-dockerfile.md](PL-02-dockerfile.md) |
+| PL-03 | Docker Compose for local monorepo | complete | [PL-03-compose-local.md](PL-03-compose-local.md) |
+| PL-04 | Networks, volumes, healthchecks | complete | [PL-04-networks-volumes-healthchecks.md](PL-04-networks-volumes-healthchecks.md) |
+| PL-05 | Kubernetes mental model | complete | [PL-05-k8s-mental-model.md](PL-05-k8s-mental-model.md) |
+| PL-06 | Deployments, Services | complete | [PL-06-deployments-services.md](PL-06-deployments-services.md) |
+| PL-07 | Ingress / config / secrets | complete | [PL-07-ingress-config-secrets.md](PL-07-ingress-config-secrets.md) |
+| PL-08 | Terraform fundamentals & state | complete | [PL-08-terraform-basics.md](PL-08-terraform-basics.md) |
+| PL-09 | Terraform modules & state workflows | complete | [PL-09-terraform-modules.md](PL-09-terraform-modules.md) |
+| PL-10 | GitOps overview | complete | [PL-10-gitops.md](PL-10-gitops.md) |
+| PL-11 | CTO: Compose vs K8s vs managed PaaS | complete | [PL-11-cto-compose-k8s-paas.md](PL-11-cto-compose-k8s-paas.md) |
+
+## Study order
+
+**Wave 5.1:** [PL-01](PL-01-containers.md) → [PL-02](PL-02-dockerfile.md) → [PL-03](PL-03-compose-local.md)
+
+**Wave 5.2:** [PL-04](PL-04-networks-volumes-healthchecks.md) → [PL-05](PL-05-k8s-mental-model.md) → [PL-06](PL-06-deployments-services.md)
+
+**Wave 5.3:** [PL-07](PL-07-ingress-config-secrets.md) → [PL-08](PL-08-terraform-basics.md) → [PL-09](PL-09-terraform-modules.md)
+
+**Wave 5.4:** [PL-10](PL-10-gitops.md) → [PL-11](PL-11-cto-compose-k8s-paas.md)
+
+**Phase:** 5 ✅ (PL-01–PL-11) · **Next:** Phase 6.1 — CI-01 · CI-02 · CI-03  

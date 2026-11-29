@@ -27,6 +27,8 @@ Status: `doc` = documented only; `planned` = will appear in code; `code` = imple
 | Capacity Planning | doc | [../course/01-system-architecture/SA-10-capacity.md](../course/01-system-architecture/SA-10-capacity.md) |
 | Knowledge Tracks Index | doc | [../course/01-system-architecture/knowledge-tracks.md](../course/01-system-architecture/knowledge-tracks.md) |
 | Architecture Capstone C4 ADR | doc | [../course/01-system-architecture/SA-14-capstone-c4-adr.md](../course/01-system-architecture/SA-14-capstone-c4-adr.md) |
+| Integration Patterns Course | doc | [../course/01-system-architecture/SA-09-integration-patterns.md](../course/01-system-architecture/SA-09-integration-patterns.md) |
+| Evolutionary Fitness Course | doc | [../course/01-system-architecture/SA-11-evolutionary-fitness.md](../course/01-system-architecture/SA-11-evolutionary-fitness.md) |
 | Bun Runtime Course | doc | [../course/02-backend-hono-bun/BE-01-bun-runtime.md](../course/02-backend-hono-bun/BE-01-bun-runtime.md) |
 | Hono Hello Course | doc | [../course/02-backend-hono-bun/BE-02-hono-hello.md](../course/02-backend-hono-bun/BE-02-hono-hello.md) |
 | Hono Routing Middleware Course | doc | [../course/02-backend-hono-bun/BE-03-routing-middleware.md](../course/02-backend-hono-bun/BE-03-routing-middleware.md) |
@@ -52,6 +54,8 @@ Status: `doc` = documented only; `planned` = will appear in code; `code` = imple
 | A11y i18n Course | doc | [../course/03-frontend-react-next/FE-09-a11y-i18n.md](../course/03-frontend-react-next/FE-09-a11y-i18n.md) |
 | Auth UX BFF Course | doc | [../course/03-frontend-react-next/FE-10-auth-ux-bff.md](../course/03-frontend-react-next/FE-10-auth-ux-bff.md) |
 | CTO SPA Next Mobile Course | doc | [../course/03-frontend-react-next/FE-11-cto-spa-next-mobile.md](../course/03-frontend-react-next/FE-11-cto-spa-next-mobile.md) |
+| Design Systems UI Course | doc | [../course/03-frontend-react-next/FE-12-design-systems-ui.md](../course/03-frontend-react-next/FE-12-design-systems-ui.md) |
+| Capacitor Mobile Course | doc | [../course/03-frontend-react-next/FE-13-capacitor-mobile.md](../course/03-frontend-react-next/FE-13-capacitor-mobile.md) |
 | BFF Knowledge | doc | [../knowledge/architecture-styles/bff.md](../knowledge/architecture-styles/bff.md) |
 | SQL Core Course | doc | [../course/04-data-stores/DB-01-sql-core.md](../course/04-data-stores/DB-01-sql-core.md) |
 | Postgres Essentials Course | doc | [../course/04-data-stores/DB-02-postgres-essentials.md](../course/04-data-stores/DB-02-postgres-essentials.md) |
@@ -61,6 +65,101 @@ Status: `doc` = documented only; `planned` = will appear in code; `code` = imple
 | Indexes EXPLAIN Course | doc | [../course/04-data-stores/DB-06-indexes-explain.md](../course/04-data-stores/DB-06-indexes-explain.md) |
 | Transactions Isolation Course | doc | [../course/04-data-stores/DB-07-transactions-isolation.md](../course/04-data-stores/DB-07-transactions-isolation.md) |
 | Port Adapters DB Course | doc | [../course/04-data-stores/DB-08-port-adapters.md](../course/04-data-stores/DB-08-port-adapters.md) |
+| Backups HA Course | doc | [../course/04-data-stores/DB-09-backups-ha.md](../course/04-data-stores/DB-09-backups-ha.md) |
+| CTO Engine Pick Course | doc | [../course/04-data-stores/DB-10-cto-engine-pick.md](../course/04-data-stores/DB-10-cto-engine-pick.md) |
+| Containers Course | doc | [../course/05-platform-infra/PL-01-containers.md](../course/05-platform-infra/PL-01-containers.md) |
+| Dockerfile Course | doc | [../course/05-platform-infra/PL-02-dockerfile.md](../course/05-platform-infra/PL-02-dockerfile.md) |
+| Compose Local Course | doc | [../course/05-platform-infra/PL-03-compose-local.md](../course/05-platform-infra/PL-03-compose-local.md) |
+| Networks Volumes Healthchecks Course | doc | [../course/05-platform-infra/PL-04-networks-volumes-healthchecks.md](../course/05-platform-infra/PL-04-networks-volumes-healthchecks.md) |
+| K8s Mental Model Course | doc | [../course/05-platform-infra/PL-05-k8s-mental-model.md](../course/05-platform-infra/PL-05-k8s-mental-model.md) |
+| Deployments Services Course | doc | [../course/05-platform-infra/PL-06-deployments-services.md](../course/05-platform-infra/PL-06-deployments-services.md) |
+| Ingress Config Secrets Course | doc | [../course/05-platform-infra/PL-07-ingress-config-secrets.md](../course/05-platform-infra/PL-07-ingress-config-secrets.md) |
+| Terraform Basics Course | doc | [../course/05-platform-infra/PL-08-terraform-basics.md](../course/05-platform-infra/PL-08-terraform-basics.md) |
+| Terraform Modules Course | doc | [../course/05-platform-infra/PL-09-terraform-modules.md](../course/05-platform-infra/PL-09-terraform-modules.md) |
+| GitOps Course | doc | [../course/05-platform-infra/PL-10-gitops.md](../course/05-platform-infra/PL-10-gitops.md) |
+| CTO Compose K8s PaaS Course | doc | [../course/05-platform-infra/PL-11-cto-compose-k8s-paas.md](../course/05-platform-infra/PL-11-cto-compose-k8s-paas.md) |
+| Pipeline Anatomy Course | doc | [../course/06-cicd/CI-01-pipeline-anatomy.md](../course/06-cicd/CI-01-pipeline-anatomy.md) |
+| Lint Type Test Course | doc | [../course/06-cicd/CI-02-lint-type-test.md](../course/06-cicd/CI-02-lint-type-test.md) |
+| Build Artifacts Course | doc | [../course/06-cicd/CI-03-build-artifacts.md](../course/06-cicd/CI-03-build-artifacts.md) |
+| Environments Secrets Course | doc | [../course/06-cicd/CI-04-environments-secrets.md](../course/06-cicd/CI-04-environments-secrets.md) |
+| Preview Envs Course | doc | [../course/06-cicd/CI-05-preview-envs.md](../course/06-cicd/CI-05-preview-envs.md) |
+| Release Strategies Course | doc | [../course/06-cicd/CI-06-release-strategies.md](../course/06-cicd/CI-06-release-strategies.md) |
+| Monorepo Turborepo CI Course | doc | [../course/06-cicd/CI-07-monorepo-turborepo.md](../course/06-cicd/CI-07-monorepo-turborepo.md) |
+| Supply Chain Security Course | doc | [../course/06-cicd/CI-08-supply-chain.md](../course/06-cicd/CI-08-supply-chain.md) |
+| DORA Metrics Course | doc | [../course/06-cicd/CI-09-dora-metrics.md](../course/06-cicd/CI-09-dora-metrics.md) |
+| Threat Modeling Course | doc | [../course/07-security/SEC-01-threat-modeling.md](../course/07-security/SEC-01-threat-modeling.md) |
+| Authn Authz RLS Course | doc | [../course/07-security/SEC-02-authn-authz.md](../course/07-security/SEC-02-authn-authz.md) |
+| Secrets Management Course | doc | [../course/07-security/SEC-03-secrets.md](../course/07-security/SEC-03-secrets.md) |
+| OWASP Hono Next Course | doc | [../course/07-security/SEC-04-owasp-hono-next.md](../course/07-security/SEC-04-owasp-hono-next.md) |
+| SQL Injection Course | doc | [../course/07-security/SEC-05-sql-injection.md](../course/07-security/SEC-05-sql-injection.md) |
+| XSS CSRF Course | doc | [../course/07-security/SEC-06-xss-csrf.md](../course/07-security/SEC-06-xss-csrf.md) |
+| Supply Chain Deps Course | doc | [../course/07-security/SEC-07-supply-chain-deps.md](../course/07-security/SEC-07-supply-chain-deps.md) |
+| Multi Tenant Isolation Course | doc | [../course/07-security/SEC-08-multi-tenant-isolation.md](../course/07-security/SEC-08-multi-tenant-isolation.md) |
+| Privacy Basics Course | doc | [../course/07-security/SEC-09-privacy-basics.md](../course/07-security/SEC-09-privacy-basics.md) |
+| Security Reviews Course | doc | [../course/07-security/SEC-10-security-reviews.md](../course/07-security/SEC-10-security-reviews.md) |
+| Breach Checklist Course | doc | [../course/07-security/SEC-11-breach-checklist.md](../course/07-security/SEC-11-breach-checklist.md) |
+| CTO Risk Acceptance Course | doc | [../course/07-security/SEC-12-cto-risk-acceptance.md](../course/07-security/SEC-12-cto-risk-acceptance.md) |
+| Logs Metrics Traces Course | doc | [../course/08-observability/OBS-01-logs-metrics-traces.md](../course/08-observability/OBS-01-logs-metrics-traces.md) |
+| Structured Logging Course | doc | [../course/08-observability/OBS-02-structured-logging.md](../course/08-observability/OBS-02-structured-logging.md) |
+| RED USE Metrics Course | doc | [../course/08-observability/OBS-03-red-use-metrics.md](../course/08-observability/OBS-03-red-use-metrics.md) |
+| Distributed Tracing Course | doc | [../course/08-observability/OBS-04-distributed-tracing.md](../course/08-observability/OBS-04-distributed-tracing.md) |
+| SLOs Error Budgets Course | doc | [../course/08-observability/OBS-05-slos-error-budgets.md](../course/08-observability/OBS-05-slos-error-budgets.md) |
+| Alerting Course | doc | [../course/08-observability/OBS-06-alerting.md](../course/08-observability/OBS-06-alerting.md) |
+| On Call Incident Course | doc | [../course/08-observability/OBS-07-on-call-incident.md](../course/08-observability/OBS-07-on-call-incident.md) |
+| Chaos Lite Course | doc | [../course/08-observability/OBS-08-chaos-lite.md](../course/08-observability/OBS-08-chaos-lite.md) |
+| Profiling Loop Course | doc | [../course/08-observability/OBS-09-profiling-loop.md](../course/08-observability/OBS-09-profiling-loop.md) |
+| CTO Reliability Product Course | doc | [../course/08-observability/OBS-10-cto-reliability-product.md](../course/08-observability/OBS-10-cto-reliability-product.md) |
+| Testing Pyramid Course | doc | [../course/09-quality-testing/QA-01-testing-pyramid.md](../course/09-quality-testing/QA-01-testing-pyramid.md) |
+| Unit Seams Course | doc | [../course/09-quality-testing/QA-02-unit-seams.md](../course/09-quality-testing/QA-02-unit-seams.md) |
+| Integration Tests Course | doc | [../course/09-quality-testing/QA-03-integration.md](../course/09-quality-testing/QA-03-integration.md) |
+| Contract Tests Course | doc | [../course/09-quality-testing/QA-04-contract-tests.md](../course/09-quality-testing/QA-04-contract-tests.md) |
+| Load Soak Course | doc | [../course/09-quality-testing/QA-08-load-soak.md](../course/09-quality-testing/QA-08-load-soak.md) |
+| E2E Playwright Course | doc | [../course/09-quality-testing/QA-05-e2e-playwright.md](../course/09-quality-testing/QA-05-e2e-playwright.md) |
+| Test Data Fixtures Course | doc | [../course/09-quality-testing/QA-06-test-data.md](../course/09-quality-testing/QA-06-test-data.md) |
+| Flaky Policy Course | doc | [../course/09-quality-testing/QA-07-flaky-policy.md](../course/09-quality-testing/QA-07-flaky-policy.md) |
+| Mutation Property Course | doc | [../course/09-quality-testing/QA-09-mutation-property.md](../course/09-quality-testing/QA-09-mutation-property.md) |
+| CTO Quality Gates Course | doc | [../course/09-quality-testing/QA-10-cto-quality-gates.md](../course/09-quality-testing/QA-10-cto-quality-gates.md) |
+| Tech Spec Course | doc | [../course/10-product-delivery/PD-01-tech-spec.md](../course/10-product-delivery/PD-01-tech-spec.md) |
+| ADRs Course | doc | [../course/10-product-delivery/PD-02-adrs.md](../course/10-product-delivery/PD-02-adrs.md) |
+| RFCs Course | doc | [../course/10-product-delivery/PD-03-rfcs.md](../course/10-product-delivery/PD-03-rfcs.md) |
+| Estimation Course | doc | [../course/10-product-delivery/PD-05-estimation.md](../course/10-product-delivery/PD-05-estimation.md) |
+| Incident Command Course | doc | [../course/10-product-delivery/PD-07-incident-command.md](../course/10-product-delivery/PD-07-incident-command.md) |
+| Vertical Slices Course | doc | [../course/10-product-delivery/PD-04-vertical-slices.md](../course/10-product-delivery/PD-04-vertical-slices.md) |
+| Roadmaps Commitments Course | doc | [../course/10-product-delivery/PD-06-roadmaps-commitments.md](../course/10-product-delivery/PD-06-roadmaps-commitments.md) |
+| Postmortems Course | doc | [../course/10-product-delivery/PD-08-postmortems.md](../course/10-product-delivery/PD-08-postmortems.md) |
+| Stakeholder Updates Course | doc | [../course/10-product-delivery/PD-09-stakeholder-updates.md](../course/10-product-delivery/PD-09-stakeholder-updates.md) |
+| CTO Portfolio Course | doc | [../course/10-product-delivery/PD-10-cto-portfolio.md](../course/10-product-delivery/PD-10-cto-portfolio.md)
+| Written Comms Course | doc | [../course/11-soft-skills-leadership/SS-01-written-comms.md](../course/11-soft-skills-leadership/SS-01-written-comms.md) |
+| Feedback Course | doc | [../course/11-soft-skills-leadership/SS-03-feedback.md](../course/11-soft-skills-leadership/SS-03-feedback.md) |
+| Mentoring Course | doc | [../course/11-soft-skills-leadership/SS-04-mentoring.md](../course/11-soft-skills-leadership/SS-04-mentoring.md) |
+| Conflict Course | doc | [../course/11-soft-skills-leadership/SS-05-conflict.md](../course/11-soft-skills-leadership/SS-05-conflict.md) |
+| Cross Team Course | doc | [../course/11-soft-skills-leadership/SS-08-cross-team.md](../course/11-soft-skills-leadership/SS-08-cross-team.md) |
+| Interviewing Course | doc | [../course/11-soft-skills-leadership/SS-09-interviewing.md](../course/11-soft-skills-leadership/SS-09-interviewing.md) |
+| Psych Safety Course | doc | [../course/11-soft-skills-leadership/SS-10-psych-safety.md](../course/11-soft-skills-leadership/SS-10-psych-safety.md) |
+| Diagrams Persuade Course | doc | [../course/11-soft-skills-leadership/SS-02-diagrams-persuade.md](../course/11-soft-skills-leadership/SS-02-diagrams-persuade.md) |
+| Saying No Course | doc | [../course/11-soft-skills-leadership/SS-06-saying-no.md](../course/11-soft-skills-leadership/SS-06-saying-no.md) |
+| Design Reviews Facilitation Course | doc | [../course/11-soft-skills-leadership/SS-07-design-reviews.md](../course/11-soft-skills-leadership/SS-07-design-reviews.md) |
+| Time Makers Managers Course | doc | [../course/11-soft-skills-leadership/SS-11-time-makers-managers.md](../course/11-soft-skills-leadership/SS-11-time-makers-managers.md) |
+| Personal Brand Teaching Course | doc | [../course/11-soft-skills-leadership/SS-12-personal-brand-teaching.md](../course/11-soft-skills-leadership/SS-12-personal-brand-teaching.md) |
+| CTO Owns Course | doc | [../course/12-cto-executive/CTO-01-cto-owns.md](../course/12-cto-executive/CTO-01-cto-owns.md) |
+| Tech Strategy Course | doc | [../course/12-cto-executive/CTO-02-tech-strategy.md](../course/12-cto-executive/CTO-02-tech-strategy.md) |
+| Build Vs Buy Course | doc | [../course/12-cto-executive/CTO-03-build-vs-buy.md](../course/12-cto-executive/CTO-03-build-vs-buy.md) |
+| Org Design Course | doc | [../course/12-cto-executive/CTO-04-org-design.md](../course/12-cto-executive/CTO-04-org-design.md) |
+| Hiring Leveling Course | doc | [../course/12-cto-executive/CTO-05-hiring-leveling.md](../course/12-cto-executive/CTO-05-hiring-leveling.md) |
+| Vendors Cloud Course | doc | [../course/12-cto-executive/CTO-06-vendors-cloud.md](../course/12-cto-executive/CTO-06-vendors-cloud.md) |
+| FinOps Course | doc | [../course/12-cto-executive/CTO-07-finops.md](../course/12-cto-executive/CTO-07-finops.md) |
+| Risk Compliance Course | doc | [../course/12-cto-executive/CTO-08-risk-compliance.md](../course/12-cto-executive/CTO-08-risk-compliance.md) |
+| Board CEO Comms Course | doc | [../course/12-cto-executive/CTO-09-board-ceo.md](../course/12-cto-executive/CTO-09-board-ceo.md) |
+| CTO Marketplace Capstone | doc | [../course/12-cto-executive/CTO-12-capstone-marketplace.md](../course/12-cto-executive/CTO-12-capstone-marketplace.md) |
+| Innovation Exploitation Course | doc | [../course/12-cto-executive/CTO-10-innovation-exploitation.md](../course/12-cto-executive/CTO-10-innovation-exploitation.md) |
+| Multi Product Region Course | doc | [../course/12-cto-executive/CTO-11-multi-product-region.md](../course/12-cto-executive/CTO-11-multi-product-region.md) |
+| How Computers Run Code Course | doc | [../course/00-foundations/FD-01-how-computers-run-code.md](../course/00-foundations/FD-01-how-computers-run-code.md) |
+| Async Concurrency Course | doc | [../course/00-foundations/FD-04-async.md](../course/00-foundations/FD-04-async.md) |
+| Graphify Reading Course | doc | [../course/00-foundations/FD-07-reading-codebases-graphify.md](../course/00-foundations/FD-07-reading-codebases-graphify.md) |
+| Complexity Course | doc | [../course/00-foundations/FD-08-complexity.md](../course/00-foundations/FD-08-complexity.md) |
+| Docs As Product Course | doc | [../course/00-foundations/FD-09-docs-as-product.md](../course/00-foundations/FD-09-docs-as-product.md) |
+| Personal Learning Course | doc | [../course/00-foundations/FD-10-personal-learning.md](../course/00-foundations/FD-10-personal-learning.md) |
+| Course Backlog | doc | [../course/BACKLOG.md](../course/BACKLOG.md) |
 | Walkthrough | doc | [../walkthrough/README.md](../walkthrough/README.md) |
 | Monorepo Setup Step | doc | [../walkthrough/01-monorepo-setup/README.md](../walkthrough/01-monorepo-setup/README.md) |
 | Vertical Slice | doc | [../examples/vertical-slice-todo/README.md](../examples/vertical-slice-todo/README.md) |
@@ -70,7 +169,7 @@ Status: `doc` = documented only; `planned` = will appear in code; `code` = imple
 | Concept | Status | Primary doc |
 |---------|--------|-------------|
 | Next.js Web App | planned | [../tech-space/frontend-architecture.md](../tech-space/frontend-architecture.md) |
-| Capacitor Mobile App | planned | [../tech-space/mobile-architecture.md](../tech-space/mobile-architecture.md) |
+| Capacitor Mobile App | doc | [../course/03-frontend-react-next/FE-13-capacitor-mobile.md](../course/03-frontend-react-next/FE-13-capacitor-mobile.md) · [../tech-space/mobile-architecture.md](../tech-space/mobile-architecture.md) |
 | Hono Backend API | planned | [../tech-space/backend-architecture.md](../tech-space/backend-architecture.md) |
 | Shared Domain Package | planned | Monorepo structure |
 | Database Adapter Package | planned | [../tech-space/database-abstraction.md](../tech-space/database-abstraction.md) |
