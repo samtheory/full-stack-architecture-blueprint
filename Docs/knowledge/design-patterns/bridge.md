@@ -6,7 +6,7 @@ Separates an **abstraction** from its **implementation** so both can vary indepe
 
 ## توضیح فارسی
 
-**Bridge** انتزاع را از پیاده‌سازی جدا می‌کند تا هر دو مستقل عوض شوند. مثال: نوع اعلان (Mention، Receipt، Digest) یک بعد است؛ کانال ارسال (Email، Push، Slack) بعد دیگر. بدون Bridge معمولاً کلاس‌هایی مثل `EmailMention`، `PushMention`، `EmailReceipt`… زیاد می‌شوند. با Bridge، اعلان به یک `Sender` وصل می‌شود و کانال جدا عوض می‌شود.
+‌ا **Bridge** انتزاع را از پیاده‌سازی جدا می‌کند تا هر دو مستقل عوض شوند. مثال: نوع اعلان (Mention، Receipt، Digest) یک بعد است؛ کانال ارسال (Email، Push، Slack) بعد دیگر. بدون Bridge معمولاً کلاس‌هایی مثل `EmailMention`، `PushMention`، `EmailReceipt`… زیاد می‌شوند. با Bridge، اعلان به یک `Sender` وصل می‌شود و کانال جدا عوض می‌شود.
 
 ## 1. Dummy — Mermaid diagram + one sentence why
 

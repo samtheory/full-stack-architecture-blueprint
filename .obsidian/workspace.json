@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Docs/course/01-system-architecture/README.md",
+                "file": "Docs/knowledge/architecture-styles/layered.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "layered"
             }
           }
         ]
@@ -190,7 +190,19 @@
   },
   "active": "2e65ab924283310c",
   "lastOpenFiles": [
+    "Docs/knowledge/architecture-styles/README.md",
     "Docs/course/01-system-architecture/knowledge-tracks.md",
+    "Docs/start-journey/ROADMAP.md",
+    "Docs/start-journey/README.md",
+    "Docs/start-journey/MAP.md",
+    "Docs/knowledge/design-patterns/strategy.md",
+    "Docs/knowledge/design-patterns/bridge.md",
+    "Docs/knowledge/design-patterns/builder.md",
+    "Docs/knowledge/design-patterns/composite.md",
+    "Docs/knowledge/design-patterns/command.md",
+    "Docs/knowledge/design-patterns/chain-of-responsibility.md",
+    "Docs/start-journey/PROGRESS.md",
+    "Docs/course/01-system-architecture/README.md",
     "Docs/course/00-foundations/README.md",
     "Docs/course/TRACKS.md",
     "Docs/course/README.md",
@@ -213,18 +225,6 @@
     "Docs/course/11-soft-skills-leadership/SS-07-design-reviews.md",
     "Docs/course/11-soft-skills-leadership/SS-06-saying-no.md",
     "Docs/course/11-soft-skills-leadership/SS-02-diagrams-persuade.md",
-    "Docs/course/10-product-delivery/PD-10-cto-portfolio.md",
-    "Docs/course/10-product-delivery/PD-09-stakeholder-updates.md",
-    "Docs/course/10-product-delivery/PD-08-postmortems.md",
-    "Docs/course/10-product-delivery/PD-06-roadmaps-commitments.md",
-    "Docs/course/10-product-delivery/PD-04-vertical-slices.md",
-    "Docs/course/09-quality-testing/QA-10-cto-quality-gates.md",
-    "Docs/course/09-quality-testing/QA-09-mutation-property.md",
-    "Docs/course/09-quality-testing/QA-07-flaky-policy.md",
-    "Docs/course/09-quality-testing/QA-06-test-data.md",
-    "Docs/course/09-quality-testing/QA-05-e2e-playwright.md",
-    "Docs/course/08-observability/OBS-10-cto-reliability-product.md",
-    "Docs/course/08-observability/OBS-09-profiling-loop.md",
-    "Docs/course/08-observability/OBS-08-chaos-lite.md"
+    "Docs/course/10-product-delivery/PD-10-cto-portfolio.md"
   ]
 }
