@@ -2,6 +2,8 @@
 
 Step-by-step build guide. Prefer the **Marketplace path** below for the current product. Older numbered blueprint steps remain as a teaching reference.
 
+**Journey hub:** full Docs roadmap (course + knowledge + this build) lives in [`../start-journey/`](../start-journey/README.md).
+
 ## How to use
 
 1. Open the next step folder.
@@ -15,10 +17,10 @@ Step-by-step build guide. Prefer the **Marketplace path** below for the current 
 
 | Step | Folder | You do | Builds |
 |------|--------|--------|--------|
-| 01 | [01-monorepo-setup](01-monorepo-setup/README.md) | Done in repo | pnpm + Turborepo; `apps/` + `clouds/` + `packages/` |
-| 02 | [react-app-setup](react-app-setup/README.md) | Manual | Vite React app → `apps/market-place-app` |
-| 03 | [hono-server-setup](hono-server-setup/README.md) | Manual | Hono on Bun or Node → `clouds/market-place-server` |
-| 04 | [package-setup](package-setup/README.md) | Manual | First shared package `@marketplace/contracts` |
+| 01 | [01-monorepo-setup](01-monorepo-setup/README.md) | Done | pnpm + Turborepo; `apps/` + `clouds/` + `packages/` |
+| 02 | [react-app-setup](react-app-setup/README.md) | Done | Vite React app → `apps/market-place-app` |
+| 03 | [hono-server-setup](hono-server-setup/README.md) | Verify (code present) | Hono on Bun → `clouds/market-place-server` |
+| 04 | [package-setup](package-setup/README.md) | Done | First shared package `@marketplace/contracts` |
 
 ### Target layout
 

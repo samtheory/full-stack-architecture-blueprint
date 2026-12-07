@@ -2,9 +2,17 @@
 
 Styles are **organizational patterns for the whole system**, not drop-in libraries. This repo demonstrates several and explains **when each fits**. None is universally best.
 
-**Curriculum:** [`../COURSE.md`](../COURSE.md) Tracks B–E + G. **Page shape:** [`../_PAGE-TEMPLATE.md`](../_PAGE-TEMPLATE.md) (Dummy → Working → Rich → CTO).
+**Curriculum:** [`../COURSE.md`](../COURSE.md) Tracks B–E + G. **Study order:** [`../PRIORITY.md`](../PRIORITY.md) § Architecture styles. **Page shape:** [`../_PAGE-TEMPLATE.md`](../_PAGE-TEMPLATE.md) (Dummy → Working → Rich → CTO).
 
 Upgraded pages include fit tables for React / Next.js / Hono, Mermaid diagrams, folder structures, TypeScript worst/best, testing seams, mistakes, migration, and CTO cost notes.
+
+## Basic → advanced
+
+| Band | Study (in order) | Skip until later |
+|------|------------------|------------------|
+| **P0 Basic** | Layered → Vertical slice → Hexagonal → Modular monolith → Monorepo | Microservices fashion |
+| **P1 Intermediate** | Clean · FSD · BFF · DDD · Event-driven · **Outbox** · **ACL** · CQRS (logical) | Event sourcing |
+| **P2 Advanced** | Microservices · ES · Strangler · SCS/SOA/Serverless/Gateway/Plugin · Rules + combination + stack guide | — |
 
 ## Core styles (this repo’s originals)
 
@@ -24,6 +32,8 @@ Upgraded pages include fit tables for React / Next.js / Hono, Mermaid diagrams, 
 | Feature-Sliced Design | [feature-sliced-design.md](feature-sliced-design.md) | Frontend layers with strict import rules | Frontend organization |
 | Domain-Driven Design | [domain-driven-design.md](domain-driven-design.md) | Model software after complex business domains | Domain modeling |
 | Event-Driven | [event-driven.md](event-driven.md) | Async facts connect modules/services | Communication style |
+| Transactional outbox | [transactional-outbox.md](transactional-outbox.md) | Atomic business write + durable event intent | Reliability / messaging |
+| Anti-corruption layer | [anti-corruption-layer.md](anti-corruption-layer.md) | Keep foreign models out of the domain | Integration / DDD |
 | CQRS | [cqrs.md](cqrs.md) | Separate write commands from read queries | Read/write design |
 | Event Sourcing | [event-sourcing.md](event-sourcing.md) | Store events as source of truth | Read/write design |
 | Serverless / Function-Oriented | [serverless.md](serverless.md) | Deploy discrete functions that scale per use | Deployment topology |

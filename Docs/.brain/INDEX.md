@@ -6,6 +6,9 @@ WHY: Agents and humans should enter through a small index instead of loading eve
 
 | Need | Go to |
 |------|--------|
+| **Start journey / master roadmap** | [`../start-journey/README.md`](../start-journey/README.md) · [`../start-journey/ROADMAP.md`](../start-journey/ROADMAP.md) |
+| Journey progress (you are here) | [`../start-journey/PROGRESS.md`](../start-journey/PROGRESS.md) |
+| Full Docs inventory | [`../start-journey/MAP.md`](../start-journey/MAP.md) |
 | What exists and where | This file |
 | Named concepts (nodes) | [CONCEPTS.md](CONCEPTS.md) |
 | Explicit relationships (edges) | [LINKS.md](LINKS.md) |
@@ -16,6 +19,9 @@ WHY: Agents and humans should enter through a small index instead of loading eve
 | Resume on another PC | [../../resume-architect.md](../../resume-architect.md) |
 | Course implementation phases | [../course/PLAN.md](../course/PLAN.md) |
 | Architecture knowledge tracks | [../knowledge/COURSE.md](../knowledge/COURSE.md) |
+| Knowledge basic → advanced priority | [../knowledge/PRIORITY.md](../knowledge/PRIORITY.md) |
+| Guided study sessions (page-by-page) | [../knowledge/guided-study/README.md](../knowledge/guided-study/README.md) |
+| Knowledge study progress | [../knowledge/STUDY-PROGRESS.md](../knowledge/STUDY-PROGRESS.md) |
 | Step-by-step build | [../walkthrough/README.md](../walkthrough/README.md) |
 | First build step (monorepo) | [../walkthrough/01-monorepo-setup/README.md](../walkthrough/01-monorepo-setup/README.md) |
 | Graphify setup status | [GRAPHIFY-SETUP.md](GRAPHIFY-SETUP.md) |
@@ -23,11 +29,14 @@ WHY: Agents and humans should enter through a small index instead of loading eve
 ## Docs map (communities)
 
 ```text
+start-journey   → unified roadmap + progress (enter here)
 .brain          → indexing, vocabulary, query recipes
 course          → curriculum plans (stack, infra, soft skills, CTO)
 tech-space      → blueprint, monorepo, API, DB, ADRs
 walkthrough     → ordered implementation steps (commands + why)
 knowledge       → SOLID, architecture styles, patterns, React
+clouds          → marketplace server docs
+thinking        → product / architecture notes
 examples        → vertical slices and cross-layer stories
 ```
 

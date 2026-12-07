@@ -183,16 +183,23 @@ Status: `doc` = documented only; `planned` = will appear in code; `code` = imple
 | Clean Architecture | doc | [../knowledge/architecture-styles/clean.md](../knowledge/architecture-styles/clean.md) |
 | Modular Monolith | doc | [../knowledge/architecture-styles/modular-monolith.md](../knowledge/architecture-styles/modular-monolith.md) |
 | Microservices | doc | [../knowledge/architecture-styles/microservices.md](../knowledge/architecture-styles/microservices.md) |
+| Transactional Outbox | doc | [../knowledge/architecture-styles/transactional-outbox.md](../knowledge/architecture-styles/transactional-outbox.md) |
+| Anti-Corruption Layer | doc | [../knowledge/architecture-styles/anti-corruption-layer.md](../knowledge/architecture-styles/anti-corruption-layer.md) |
 
 ## SOLID
 
 | Concept | Status | Primary doc |
 |---------|--------|-------------|
+| Coupling and Cohesion | doc | [../knowledge/solid/00-coupling-cohesion.md](../knowledge/solid/00-coupling-cohesion.md) |
 | Single Responsibility | doc | [../knowledge/solid/01-S.md](../knowledge/solid/01-S.md) |
 | Open-Closed | doc | [../knowledge/solid/02-O.md](../knowledge/solid/02-O.md) |
 | Liskov Substitution | doc | [../knowledge/solid/03-L.md](../knowledge/solid/03-L.md) |
 | Interface Segregation | doc | [../knowledge/solid/04-I.md](../knowledge/solid/04-I.md) |
 | Dependency Inversion | doc | [../knowledge/solid/05-D.md](../knowledge/solid/05-D.md) |
+| When SOLID Hurts | doc | [../knowledge/solid/06-when-solid-hurts.md](../knowledge/solid/06-when-solid-hurts.md) |
+| Knowledge Priority Path | doc | [../knowledge/PRIORITY.md](../knowledge/PRIORITY.md) |
+| Guided Study Sessions | doc | [../knowledge/guided-study/README.md](../knowledge/guided-study/README.md) |
+| Knowledge Study Progress | doc | [../knowledge/STUDY-PROGRESS.md](../knowledge/STUDY-PROGRESS.md) |
 
 ## Design patterns (in scope)
 
@@ -204,12 +211,18 @@ Status: `doc` = documented only; `planned` = will appear in code; `code` = imple
 | Factory | doc | [../knowledge/design-patterns/factory.md](../knowledge/design-patterns/factory.md) |
 | Observer | doc | [../knowledge/design-patterns/observer.md](../knowledge/design-patterns/observer.md) |
 | Dependency Injection | doc | [../knowledge/design-patterns/dependency-injection.md](../knowledge/design-patterns/dependency-injection.md) |
+| Unit of Work | doc | [../knowledge/design-patterns/unit-of-work.md](../knowledge/design-patterns/unit-of-work.md) |
+| Circuit Breaker | doc | [../knowledge/design-patterns/circuit-breaker.md](../knowledge/design-patterns/circuit-breaker.md) |
 
 ## Frontend / React
 
 | Concept | Status | Primary doc |
 |---------|--------|-------------|
 | React Modern Rendering Model | doc | [../knowledge/react-rendering/modern-lifecycle.md](../knowledge/react-rendering/modern-lifecycle.md) |
+| React State and Rerenders | doc | [../knowledge/react-rendering/state-and-rerenders.md](../knowledge/react-rendering/state-and-rerenders.md) |
+| React Effects and Sync | doc | [../knowledge/react-rendering/effects-and-sync.md](../knowledge/react-rendering/effects-and-sync.md) |
+| React Data Fetching Suspense | doc | [../knowledge/react-rendering/data-fetching-suspense.md](../knowledge/react-rendering/data-fetching-suspense.md) |
+| React Concurrent Transitions | doc | [../knowledge/react-rendering/concurrent-transitions.md](../knowledge/react-rendering/concurrent-transitions.md) |
 | Legacy Class Lifecycle | doc | [../knowledge/react-rendering/legacy-class-lifecycle.md](../knowledge/react-rendering/legacy-class-lifecycle.md) |
 | Separation of UI and Domain | doc | Frontend architecture |
 

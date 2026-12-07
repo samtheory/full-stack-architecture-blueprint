@@ -332,6 +332,21 @@ Relation types: `teaches`, `uses`, `implements`, `contrasts`, `contains`, `depen
 | MariaDB Adapter | contrasts | PostgreSQL Adapter | Do not hide meaningful differences |
 | Multi-DB Notes Example | demonstrates | Database Adapter Package | Same feature, swap driver |
 
+## Knowledge depth (PRIORITY)
+
+| From | Relation | To | Note |
+|------|----------|----|------|
+| Knowledge Priority Path | sequences | Coupling and Cohesion | P0 before SOLID letters |
+| Coupling and Cohesion | precedes | Single Responsibility | Vocabulary before acronyms |
+| Dependency Inversion | uses | Dependency Injection | Composition root wiring |
+| Transactional Outbox | depends-on | Unit of Work | Same DB transaction |
+| Anti-Corruption Layer | complements | Adapter | Foreign model → domain |
+| Circuit Breaker | protects | Hono Backend API | Driven adapter edge |
+| React Modern Rendering Model | precedes | React State and Rerenders | P0 React path |
+| React State and Rerenders | precedes | React Effects and Sync | P1 |
+| React Effects and Sync | precedes | React Data Fetching Suspense | P1 |
+| React Data Fetching Suspense | precedes | React Concurrent Transitions | P2 |
+
 ## Examples → teaching goals
 
 | From | Relation | To | Note |

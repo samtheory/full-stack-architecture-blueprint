@@ -1,14 +1,14 @@
 {
   "Docs/.brain/CONCEPTS.md": {
-    "mtime": 1795943734.1317477,
-    "seen": 1795943738.9133492,
-    "ast_hash": "d3405acb4b77dc2b2d99ba0510dc59d4",
+    "mtime": 1796661421.802172,
+    "seen": 1796661439.1280427,
+    "ast_hash": "dec6618a89e268e0b7be725a8301f901",
     "semantic_hash": ""
   },
   "Docs/.brain/GLOSSARY.md": {
-    "mtime": 1795943384.4459174,
-    "seen": 1795943388.659463,
-    "ast_hash": "7057fcf09cabfddef38eb626d9911a3a",
+    "mtime": 1796661131.8009684,
+    "seen": 1796661144.3450427,
+    "ast_hash": "2f8d863f84f3fa67b33f894d6e9e6356",
     "semantic_hash": ""
   },
   "Docs/.brain/GRAPHIFY-SETUP.md": {
@@ -18,15 +18,15 @@
     "semantic_hash": ""
   },
   "Docs/.brain/INDEX.md": {
-    "mtime": 1795619080.7008092,
-    "seen": 1795875660.9979365,
-    "ast_hash": "716c88a30ecaf96c86c611f2ffa89c12",
+    "mtime": 1796662549.741568,
+    "seen": 1796662630.3300898,
+    "ast_hash": "88a0e3afcf4b5af9573addc6baa7b790",
     "semantic_hash": ""
   },
   "Docs/.brain/LINKS.md": {
-    "mtime": 1795943227.6219156,
-    "seen": 1795943299.4001467,
-    "ast_hash": "8c979d16d6064e56be56fb6ec5f33500",
+    "mtime": 1796661138.9407933,
+    "seen": 1796661144.3450456,
+    "ast_hash": "52ff9f0a8d1b8e2308ae8dd3113ab8ab",
     "semantic_hash": ""
   },
   "Docs/.brain/QUERY-GUIDE.md": {
@@ -36,9 +36,9 @@
     "semantic_hash": ""
   },
   "Docs/README.md": {
-    "mtime": 1795618296.8246467,
-    "seen": 1795618313.4460893,
-    "ast_hash": "b26cd6891e356f895151302fe77d83ea",
+    "mtime": 1796662547.7168517,
+    "seen": 1796662630.3300924,
+    "ast_hash": "b962164bc8fd81a477c85044daf5eb7d",
     "semantic_hash": ""
   },
   "Docs/examples/README.md": {
@@ -72,15 +72,15 @@
     "semantic_hash": ""
   },
   "Docs/knowledge/README.md": {
-    "mtime": 1795617073.9045646,
-    "seen": 1795617452.888046,
-    "ast_hash": "d178ecfda8086db13cf932cdaacb9ca9",
+    "mtime": 1796661419.610839,
+    "seen": 1796661439.1282094,
+    "ast_hash": "233da4e5cf243b2670020a4261ad6a9c",
     "semantic_hash": ""
   },
   "Docs/knowledge/architecture-styles/README.md": {
-    "mtime": 1795617557.233104,
-    "seen": 1795617763.1170788,
-    "ast_hash": "3bf7638c8e03ee062397c2107d2d5065",
+    "mtime": 1796661079.9567628,
+    "seen": 1796661144.345207,
+    "ast_hash": "60c4a4a088ce780e5070f4b569dcfa05",
     "semantic_hash": ""
   },
   "Docs/knowledge/architecture-styles/clean.md": {
@@ -114,99 +114,99 @@
     "semantic_hash": ""
   },
   "Docs/knowledge/design-patterns/README.md": {
-    "mtime": 1795867406.7162006,
-    "seen": 1795875660.9980009,
-    "ast_hash": "e3b95c056e091d075401dc5f5ba3682c",
+    "mtime": 1796661086.4217794,
+    "seen": 1796661144.345231,
+    "ast_hash": "7f62ae47ca8fd62b568cdc88d6558aea",
     "semantic_hash": ""
   },
   "Docs/knowledge/design-patterns/adapter.md": {
-    "mtime": 1795867406.7162006,
-    "seen": 1795875660.9980028,
+    "mtime": 1796651236.6345885,
+    "seen": 1796661144.3452327,
     "ast_hash": "8b5c46ed8043d7cf6e7727079d0f02c4",
     "semantic_hash": ""
   },
   "Docs/knowledge/design-patterns/dependency-injection.md": {
-    "mtime": 1795867406.7162006,
-    "seen": 1795875660.9980083,
+    "mtime": 1796651236.6345885,
+    "seen": 1796661144.3452394,
     "ast_hash": "867d3c5a55acfa1bfb7d83cd31d6eabd",
     "semantic_hash": ""
   },
   "Docs/knowledge/design-patterns/factory.md": {
-    "mtime": 1795867406.7162006,
-    "seen": 1795875660.9980109,
+    "mtime": 1796651236.6345885,
+    "seen": 1796661144.3452418,
     "ast_hash": "a201cb0778527d19a3b4063c591721b1",
     "semantic_hash": ""
   },
   "Docs/knowledge/design-patterns/observer.md": {
-    "mtime": 1795867406.7162006,
-    "seen": 1795875660.9980147,
+    "mtime": 1796651236.6345885,
+    "seen": 1796661144.3452456,
     "ast_hash": "08688cddafc36ccfda6c08d2857d00e1",
     "semantic_hash": ""
   },
   "Docs/knowledge/design-patterns/repository.md": {
-    "mtime": 1795867406.7162006,
-    "seen": 1795875660.9980173,
+    "mtime": 1796651236.6355896,
+    "seen": 1796661144.345248,
     "ast_hash": "e127d9a58b0b771393e2139cae9e02f9",
     "semantic_hash": ""
   },
   "Docs/knowledge/design-patterns/strategy.md": {
-    "mtime": 1795867406.7162006,
-    "seen": 1795875660.9980197,
+    "mtime": 1796651236.6355896,
+    "seen": 1796661144.3452504,
     "ast_hash": "d80e11e497194087fc438161b7619b70",
     "semantic_hash": ""
   },
   "Docs/knowledge/react-rendering/README.md": {
-    "mtime": 1795867406.7162006,
-    "seen": 1795875660.998022,
-    "ast_hash": "0321e3cd863277a3e3c94151b80a78c3",
+    "mtime": 1796661089.8287487,
+    "seen": 1796661144.3452535,
+    "ast_hash": "1d30781a49cfce533ec0cea502877561",
     "semantic_hash": ""
   },
   "Docs/knowledge/react-rendering/legacy-class-lifecycle.md": {
-    "mtime": 1795867406.7162006,
-    "seen": 1795875660.9980228,
+    "mtime": 1796651236.6355896,
+    "seen": 1796661144.3452568,
     "ast_hash": "680ad0c935bb9a8918e0aaf62d753d02",
     "semantic_hash": ""
   },
   "Docs/knowledge/react-rendering/modern-lifecycle.md": {
-    "mtime": 1795867406.7171998,
-    "seen": 1795875660.998024,
+    "mtime": 1796651236.6365871,
+    "seen": 1796661144.3452575,
     "ast_hash": "1561f35efcc5ff3d85f0fa05dd7c2f63",
     "semantic_hash": ""
   },
   "Docs/knowledge/solid/01-S.md": {
-    "mtime": 1795867406.7162006,
-    "seen": 1795875660.9980247,
+    "mtime": 1796651236.6355896,
+    "seen": 1796661144.3452597,
     "ast_hash": "8585b2e154c201fd37e439e0236e3dbe",
     "semantic_hash": ""
   },
   "Docs/knowledge/solid/02-O.md": {
-    "mtime": 1795867406.7162006,
-    "seen": 1795875660.9980257,
+    "mtime": 1796651236.6355896,
+    "seen": 1796661144.3452609,
     "ast_hash": "8b12719b404d980cf1df804c7862fb9e",
     "semantic_hash": ""
   },
   "Docs/knowledge/solid/03-L.md": {
-    "mtime": 1795867406.7162006,
-    "seen": 1795875660.9980266,
+    "mtime": 1796651236.6355896,
+    "seen": 1796661144.3452616,
     "ast_hash": "491b12a74e26389417560e7f4516bebb",
     "semantic_hash": ""
   },
   "Docs/knowledge/solid/04-I.md": {
-    "mtime": 1795867406.7162006,
-    "seen": 1795875660.9980273,
+    "mtime": 1796651236.6345885,
+    "seen": 1796661144.3452623,
     "ast_hash": "6ccf616ed928dfab49932a06f2625bd4",
     "semantic_hash": ""
   },
   "Docs/knowledge/solid/05-D.md": {
-    "mtime": 1795867406.7171998,
-    "seen": 1795875660.998028,
+    "mtime": 1796651236.6365871,
+    "seen": 1796661144.3452632,
     "ast_hash": "d66e6fed75a3422f9171184e493431a1",
     "semantic_hash": ""
   },
   "Docs/knowledge/solid/README.md": {
-    "mtime": 1795617554.3933425,
-    "seen": 1795617763.1171293,
-    "ast_hash": "7c33bdaa0663a3a2012a57fb3cadfae7",
+    "mtime": 1796661073.7017355,
+    "seen": 1796661144.345265,
+    "ast_hash": "625e3f09c6ad45dd9fdf43919d33840d",
     "semantic_hash": ""
   },
   "Docs/tech-space/README.md": {
@@ -384,9 +384,9 @@
     "semantic_hash": ""
   },
   "Docs/walkthrough/README.md": {
-    "mtime": 1795440983.7118518,
-    "seen": 1795441014.0952947,
-    "ast_hash": "1b6bc907b23ca72b7f3e504076e5cb17",
+    "mtime": 1796662924.1618512,
+    "seen": 1796662932.6289847,
+    "ast_hash": "038c09ba68e929ee8712c6fa3e8e6cb2",
     "semantic_hash": ""
   },
   "README.md": {
@@ -438,8 +438,8 @@
     "semantic_hash": ""
   },
   "Docs/knowledge/architecture-styles/event-sourcing.md": {
-    "mtime": 1795867406.7171998,
-    "seen": 1795875660.9979868,
+    "mtime": 1796651236.6365871,
+    "seen": 1796661144.3452165,
     "ast_hash": "5700ea0479f81cba639ec2d90ffeebff",
     "semantic_hash": ""
   },
@@ -504,116 +504,116 @@
     "semantic_hash": ""
   },
   "Docs/knowledge/design-patterns/abstract-factory.md": {
-    "mtime": 1795867406.7171998,
-    "seen": 1795875660.9980018,
+    "mtime": 1796651236.6365871,
+    "seen": 1796661144.3452318,
     "ast_hash": "942c8f5e3d4c85c90e309bf2ed59aec3",
     "semantic_hash": ""
   },
   "Docs/knowledge/design-patterns/bridge.md": {
-    "mtime": 1795867406.7162006,
-    "seen": 1795875660.9980035,
+    "mtime": 1796651236.6355896,
+    "seen": 1796661144.3452334,
     "ast_hash": "7e9cdd20bb94d23215ff41d1aaec68eb",
     "semantic_hash": ""
   },
   "Docs/knowledge/design-patterns/builder.md": {
-    "mtime": 1795867406.7171998,
-    "seen": 1795875660.9980042,
+    "mtime": 1796651236.6365871,
+    "seen": 1796661144.3452342,
     "ast_hash": "be2a5f0b882113eb9cb3482318724aaf",
     "semantic_hash": ""
   },
   "Docs/knowledge/design-patterns/chain-of-responsibility.md": {
-    "mtime": 1795867406.7162006,
-    "seen": 1795875660.998005,
+    "mtime": 1796651236.6355896,
+    "seen": 1796661144.345235,
     "ast_hash": "088f27e220de8aa70fba8952f98293a1",
     "semantic_hash": ""
   },
   "Docs/knowledge/design-patterns/command.md": {
-    "mtime": 1795867406.7162006,
-    "seen": 1795875660.998006,
+    "mtime": 1796651236.6355896,
+    "seen": 1796661144.3452368,
     "ast_hash": "fea28a68c1e7fb70dbf3f57a85940851",
     "semantic_hash": ""
   },
   "Docs/knowledge/design-patterns/composite.md": {
-    "mtime": 1795867406.7162006,
-    "seen": 1795875660.9980068,
+    "mtime": 1796651236.6355896,
+    "seen": 1796661144.3452377,
     "ast_hash": "64d14ec592ff5728396d2b3f00ea996b",
     "semantic_hash": ""
   },
   "Docs/knowledge/design-patterns/decorator.md": {
-    "mtime": 1795867406.7162006,
-    "seen": 1795875660.9980075,
+    "mtime": 1796651236.6355896,
+    "seen": 1796661144.3452384,
     "ast_hash": "3036a86cd4f2fa8d2b72f743ca2b9d84",
     "semantic_hash": ""
   },
   "Docs/knowledge/design-patterns/facade.md": {
-    "mtime": 1795867406.7171998,
-    "seen": 1795875660.9980092,
+    "mtime": 1796651236.6365871,
+    "seen": 1796661144.34524,
     "ast_hash": "42714c5965a4beee23422ca7e82bc6d6",
     "semantic_hash": ""
   },
   "Docs/knowledge/design-patterns/factory-method.md": {
-    "mtime": 1795867406.7171998,
-    "seen": 1795875660.9980102,
+    "mtime": 1796651236.6365871,
+    "seen": 1796661144.345241,
     "ast_hash": "224ed4c19bf161ad79fd8c18236e4eb1",
     "semantic_hash": ""
   },
   "Docs/knowledge/design-patterns/flyweight.md": {
-    "mtime": 1795867406.7162006,
-    "seen": 1795875660.9980116,
+    "mtime": 1796651236.6355896,
+    "seen": 1796661144.3452427,
     "ast_hash": "c792a79c819f7d282eb016c340c6155c",
     "semantic_hash": ""
   },
   "Docs/knowledge/design-patterns/iterator.md": {
-    "mtime": 1795867406.7162006,
-    "seen": 1795875660.9980123,
+    "mtime": 1796651236.6355896,
+    "seen": 1796661144.3452435,
     "ast_hash": "d5a8c23e4448820afaef5406acdbfdcd",
     "semantic_hash": ""
   },
   "Docs/knowledge/design-patterns/mediator.md": {
-    "mtime": 1795867406.7171998,
-    "seen": 1795875660.9980133,
+    "mtime": 1796651236.6365871,
+    "seen": 1796661144.3452442,
     "ast_hash": "cdbf1ba0dac0c9949ca7cb5983805aae",
     "semantic_hash": ""
   },
   "Docs/knowledge/design-patterns/memento.md": {
-    "mtime": 1795867406.7162006,
-    "seen": 1795875660.998014,
+    "mtime": 1796651236.6355896,
+    "seen": 1796661144.3452446,
     "ast_hash": "4038f6232f939693b36a8eeaf2a7f119",
     "semantic_hash": ""
   },
   "Docs/knowledge/design-patterns/prototype.md": {
-    "mtime": 1795867406.7162006,
-    "seen": 1795875660.9980154,
+    "mtime": 1796651236.6355896,
+    "seen": 1796661144.3452466,
     "ast_hash": "5a610079a1f33f0c23ef4fd123c55ef7",
     "semantic_hash": ""
   },
   "Docs/knowledge/design-patterns/proxy.md": {
-    "mtime": 1795867406.7162006,
-    "seen": 1795875660.9980166,
+    "mtime": 1796651236.6355896,
+    "seen": 1796661144.3452473,
     "ast_hash": "70c6342863a7787ea5339ca1ed2a2a81",
     "semantic_hash": ""
   },
   "Docs/knowledge/design-patterns/singleton.md": {
-    "mtime": 1795867406.7171998,
-    "seen": 1795875660.998018,
+    "mtime": 1796651236.6365871,
+    "seen": 1796661144.3452487,
     "ast_hash": "5cf880eba1ac1a6af6d41ece654930c5",
     "semantic_hash": ""
   },
   "Docs/knowledge/design-patterns/state.md": {
-    "mtime": 1795867406.7171998,
-    "seen": 1795875660.9980187,
+    "mtime": 1796651236.6355896,
+    "seen": 1796661144.3452497,
     "ast_hash": "6ed2d82fd615934ffe311da2b90a64ca",
     "semantic_hash": ""
   },
   "Docs/knowledge/design-patterns/template-method.md": {
-    "mtime": 1795867406.7162006,
-    "seen": 1795875660.9980204,
+    "mtime": 1796651236.6355896,
+    "seen": 1796661144.345251,
     "ast_hash": "b013ccab00bb4db5a17a7654bb84aa28",
     "semantic_hash": ""
   },
   "Docs/knowledge/design-patterns/visitor.md": {
-    "mtime": 1795867406.7171998,
-    "seen": 1795875660.9980214,
+    "mtime": 1796651236.6365871,
+    "seen": 1796661144.3452525,
     "ast_hash": "556085d9c5dfdfd97621309a9e4c9b5e",
     "semantic_hash": ""
   },
@@ -654,21 +654,21 @@
     "semantic_hash": ""
   },
   "Docs/walkthrough/package-setup/README.md": {
-    "mtime": 1795423790.0998118,
-    "seen": 1795441014.0952969,
-    "ast_hash": "6cc6c3b30ce225e70e3a98bc92a8196a",
+    "mtime": 1796662923.9281783,
+    "seen": 1796662932.6289864,
+    "ast_hash": "b3d1573b5faf78f5f9ea7a3ba0e5e288",
     "semantic_hash": ""
   },
   "Docs/walkthrough/react-app-setup/README.md": {
-    "mtime": 1795423790.0998118,
-    "seen": 1795441014.0952976,
-    "ast_hash": "8cd225f7ca4a85fb35bd836cc5850ca7",
+    "mtime": 1796662614.1820526,
+    "seen": 1796662630.330392,
+    "ast_hash": "153939e1067dc57d01a4182310ca9438",
     "semantic_hash": ""
   },
   "clouds/market-place-server/package.json": {
-    "mtime": 1795424594.4051309,
-    "seen": 1795441014.0951803,
-    "ast_hash": "0dcd626cb04742688f56a392873974df",
+    "mtime": 1796662910.8449662,
+    "seen": 1796662932.628647,
+    "ast_hash": "3fc9ab9c079c191e468bf25869a82aba",
     "semantic_hash": ""
   },
   "clouds/market-place-server/src/index.ts": {
@@ -732,9 +732,9 @@
     "semantic_hash": ""
   },
   "clouds/market-place-server/src/create-app.ts": {
-    "mtime": 1795446651.1602755,
-    "seen": 1795617452.888008,
-    "ast_hash": "528d999060017f18d2b154da3bd462e6",
+    "mtime": 1796662884.9055874,
+    "seen": 1796662932.6286488,
+    "ast_hash": "c48f629e2353bc640f4c8a48f926e1c4",
     "semantic_hash": ""
   },
   "clouds/market-place-server/src/middleware/cors.ts": {
@@ -804,9 +804,9 @@
     "semantic_hash": ""
   },
   "Docs/knowledge/COURSE.md": {
-    "mtime": 1795618303.9811976,
-    "seen": 1795618313.4461157,
-    "ast_hash": "fdb189991e75be68c3f1b9479c243342",
+    "mtime": 1796661108.1456046,
+    "seen": 1796661144.345203,
+    "ast_hash": "a438f3731d96545439f24b9789041c26",
     "semantic_hash": ""
   },
   "Docs/knowledge/_PAGE-TEMPLATE.md": {
@@ -816,9 +816,9 @@
     "semantic_hash": ""
   },
   "Docs/course/00-foundations/README.md": {
-    "mtime": 1795943083.5800326,
-    "seen": 1795943097.386841,
-    "ast_hash": "7afebe5b388bcaa224d2a3c05eba29fa",
+    "mtime": 1796641237.4407873,
+    "seen": 1796661144.3450644,
+    "ast_hash": "5071c5f590fb9ceaa3429e2007496082",
     "semantic_hash": ""
   },
   "Docs/course/01-system-architecture/README.md": {
@@ -894,9 +894,9 @@
     "semantic_hash": ""
   },
   "Docs/course/LADDER.md": {
-    "mtime": 1795618173.6882527,
-    "seen": 1795618313.4461062,
-    "ast_hash": "bb9d990280aaaa736434ed29fcc2bf0a",
+    "mtime": 1796641223.9455435,
+    "seen": 1796661144.3451936,
+    "ast_hash": "b826b80de774572e6a5c6308f5a2f7bf",
     "semantic_hash": ""
   },
   "Docs/course/PLAN.md": {
@@ -906,15 +906,15 @@
     "semantic_hash": ""
   },
   "Docs/course/README.md": {
-    "mtime": 1795619077.900763,
-    "seen": 1795875660.997969,
-    "ast_hash": "4004548c015040677d821c8cc00e81b6",
+    "mtime": 1796641224.3922596,
+    "seen": 1796661144.3451955,
+    "ast_hash": "ca26256712aab78842194f09db8b1dee",
     "semantic_hash": ""
   },
   "Docs/course/TRACKS.md": {
-    "mtime": 1795943205.1972177,
-    "seen": 1795943299.4002707,
-    "ast_hash": "b29578a44767f78d5564fc57ba9a138c",
+    "mtime": 1796662623.317375,
+    "seen": 1796662630.3302493,
+    "ast_hash": "c1f6c9b6226fa510ca393a4560ccadc5",
     "semantic_hash": ""
   },
   "Docs/course/_TOPIC-TEMPLATE.md": {
@@ -972,9 +972,9 @@
     "semantic_hash": ""
   },
   "Docs/course/01-system-architecture/knowledge-tracks.md": {
-    "mtime": 1795943202.2469754,
-    "seen": 1795943299.4001722,
-    "ast_hash": "dbb4893f474caf116bc5531b362793f1",
+    "mtime": 1796661421.340561,
+    "seen": 1796661439.1280758,
+    "ast_hash": "85f973fde940c735e1184bbe2f412ee0",
     "semantic_hash": ""
   },
   "Docs/course/01-system-architecture/SA-14-capstone-c4-adr.md": {
@@ -984,9 +984,9 @@
     "semantic_hash": ""
   },
   "resume-architect.md": {
-    "mtime": 1795943730.6899621,
-    "seen": 1795943738.913597,
-    "ast_hash": "b2dce7f101168ce47bdb06a443832279",
+    "mtime": 1796662926.8770716,
+    "seen": 1796662932.6289918,
+    "ast_hash": "48e2d2afd2812cc275b3f529d7be3b25",
     "semantic_hash": ""
   },
   "Docs/course/02-backend-hono-bun/BE-01-bun-runtime.md": {
@@ -1781,10 +1781,424 @@
     "ast_hash": "ddce66406185b4a8fa2d77b0b77c9047",
     "semantic_hash": ""
   },
+  "Docs/knowledge/PRIORITY.md": {
+    "mtime": 1796661419.3078058,
+    "seen": 1796661439.1282086,
+    "ast_hash": "eefb2130ce6851c71113abba77844c91",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/architecture-styles/anti-corruption-layer.md": {
+    "mtime": 1796660898.460304,
+    "seen": 1796661144.3452077,
+    "ast_hash": "fddd570ddf924d50286f21137aabcf73",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/architecture-styles/transactional-outbox.md": {
+    "mtime": 1796660876.1192224,
+    "seen": 1796661144.3452294,
+    "ast_hash": "9ee7c6f63bbe2168997016d8971fff3f",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/design-patterns/circuit-breaker.md": {
+    "mtime": 1796660941.8468032,
+    "seen": 1796661144.345236,
+    "ast_hash": "c7835ac03a2058bae31a0d6d9305d1d5",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/design-patterns/unit-of-work.md": {
+    "mtime": 1796660918.7350814,
+    "seen": 1796661144.3452518,
+    "ast_hash": "c090f33f0f0e1b34ae07122a7524d027",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/react-rendering/concurrent-transitions.md": {
+    "mtime": 1796661039.5321329,
+    "seen": 1796661144.3452542,
+    "ast_hash": "1402e613f868b119e913a02efefe1b0d",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/react-rendering/data-fetching-suspense.md": {
+    "mtime": 1796661026.424096,
+    "seen": 1796661144.345255,
+    "ast_hash": "2660a2546f69f9bd78136ef667116854",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/react-rendering/effects-and-sync.md": {
+    "mtime": 1796661000.2875116,
+    "seen": 1796661144.3452556,
+    "ast_hash": "3c6dec53d16670bd059873b1bf5edf13",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/react-rendering/state-and-rerenders.md": {
+    "mtime": 1796660976.5369003,
+    "seen": 1796661144.3452582,
+    "ast_hash": "5b2cd37d94d3c49d6e2fae194932ec94",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/solid/00-coupling-cohesion.md": {
+    "mtime": 1796660847.8461967,
+    "seen": 1796661144.345259,
+    "ast_hash": "9297c82517dd476f362c26c8283e6c41",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/solid/06-when-solid-hurts.md": {
+    "mtime": 1796660859.0602992,
+    "seen": 1796661144.3452642,
+    "ast_hash": "c53620df75eb6b90d716f4725b85854b",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/STUDY-PROGRESS.md": {
+    "mtime": 1796662551.4690428,
+    "seen": 1796662630.3302586,
+    "ast_hash": "656113b95ec3cafeb900e774cba1bbc2",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/README.md": {
+    "mtime": 1796662323.7561421,
+    "seen": 1796662630.3303115,
+    "ast_hash": "99dd8ee64146965ed9d0b93505a28eba",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/_SESSION-TEMPLATE.md": {
+    "mtime": 1796661379.424635,
+    "seen": 1796661439.1282618,
+    "ast_hash": "96525c8abd1841de534fc2b8ddbd256a",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-01/README.md": {
+    "mtime": 1796661786.9268343,
+    "seen": 1796661804.5059838,
+    "ast_hash": "4780e80435e025b48378a32100eaf7ca",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-01/S01-coupling-cohesion.md": {
+    "mtime": 1796661385.6180763,
+    "seen": 1796661439.1282635,
+    "ast_hash": "d145bdc2393d58b6267100cc20b217c6",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-01/S02-srp.md": {
+    "mtime": 1796661388.6126606,
+    "seen": 1796661439.1282642,
+    "ast_hash": "455aef81155a33f69a75d7d1e3015c0f",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-01/S03-ocp.md": {
+    "mtime": 1796661393.2096338,
+    "seen": 1796661439.128265,
+    "ast_hash": "d7bb95d857f84779fbdd82477e3b8f5c",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-01/S04-lsp.md": {
+    "mtime": 1796661397.800419,
+    "seen": 1796661439.1282656,
+    "ast_hash": "61d6b13f9d5cf5e0fd6eab9a06cbb60f",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-01/S05-isp.md": {
+    "mtime": 1796661401.5379944,
+    "seen": 1796661439.1282663,
+    "ast_hash": "fac41235d2c3943046fc62d155da1a04",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-01/S06-dip.md": {
+    "mtime": 1796661404.8739376,
+    "seen": 1796661439.128267,
+    "ast_hash": "bd212eb4b413723609629527296657c6",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-01/S07-di.md": {
+    "mtime": 1796661408.182667,
+    "seen": 1796661439.1282678,
+    "ast_hash": "abf7a8add8bc6a84cd0d6a9bd169273b",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-01/S08-repository.md": {
+    "mtime": 1796661411.013627,
+    "seen": 1796661439.1282685,
+    "ast_hash": "84435fa6f37c1843c60e5c39152e33b5",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-01/S09-adapter.md": {
+    "mtime": 1796661414.3284268,
+    "seen": 1796661439.1282692,
+    "ast_hash": "81449567b5a6496b56e7cfec21b2a6b9",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-02/README.md": {
+    "mtime": 1796661921.1157339,
+    "seen": 1796661926.4752562,
+    "ast_hash": "4923546c718cb0cc43db67942a1d5a17",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-02/S01-layered.md": {
+    "mtime": 1796661770.273006,
+    "seen": 1796661804.5059943,
+    "ast_hash": "65abf2d349e4181305dba1997e1c4f15",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-02/S02-vertical-slice.md": {
+    "mtime": 1796661773.2374122,
+    "seen": 1796661804.505995,
+    "ast_hash": "b4cb82e8177bf3a258309453765d1fe5",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-02/S03-hexagonal.md": {
+    "mtime": 1796661776.376724,
+    "seen": 1796661804.5059958,
+    "ast_hash": "d39daf98d83326538d175d3a300b5e68",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-02/S04-modular-monolith.md": {
+    "mtime": 1796661779.305181,
+    "seen": 1796661804.5059965,
+    "ast_hash": "d94c84f20785eac3194fd8f0bbeaa83f",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-02/S05-monorepo.md": {
+    "mtime": 1796661782.23196,
+    "seen": 1796661804.5059974,
+    "ast_hash": "f9754afcd4b1496188b4ea79290bcaa9",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-03/README.md": {
+    "mtime": 1796662109.0390244,
+    "seen": 1796662126.9484956,
+    "ast_hash": "d855d312d327592f4efe890dfd0377d8",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-03/S01-fsd.md": {
+    "mtime": 1796661899.6048436,
+    "seen": 1796661926.4752629,
+    "ast_hash": "8c93a8de00dd9e2d95dfd689b661ad0c",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-03/S02-react-modern.md": {
+    "mtime": 1796661903.2543046,
+    "seen": 1796661926.4752638,
+    "ast_hash": "afe90613ca8ae619672f0009392106ad",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-03/S03-state-rerenders.md": {
+    "mtime": 1796661906.6667895,
+    "seen": 1796661926.4752645,
+    "ast_hash": "f615e1127cccfd62de9c9f5a701854ca",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-03/S04-effects-sync.md": {
+    "mtime": 1796661910.0531778,
+    "seen": 1796661926.4752653,
+    "ast_hash": "4673fcb24425de165057dd3b643efd06",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-03/S05-data-fetching.md": {
+    "mtime": 1796661913.1060095,
+    "seen": 1796661926.475266,
+    "ast_hash": "f375c70d73f9dd3c8a18347e6a79d4fb",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-03/S06-concurrent.md": {
+    "mtime": 1796661916.199978,
+    "seen": 1796661926.475267,
+    "ast_hash": "13c388b1993a7531bf22dfcc648a4d40",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-04/README.md": {
+    "mtime": 1796662322.8126838,
+    "seen": 1796662630.3303344,
+    "ast_hash": "4e610dff149158e087995b712bd98f3a",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-04/S01-ddd.md": {
+    "mtime": 1796662087.336195,
+    "seen": 1796662126.9485035,
+    "ast_hash": "915f611cd6f933c16317cd96ecb95249",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-04/S02-event-driven.md": {
+    "mtime": 1796662090.2807598,
+    "seen": 1796662126.9485042,
+    "ast_hash": "b63324bb2a8c308cd250d9cd7f8b12df",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-04/S03-outbox.md": {
+    "mtime": 1796662092.4928863,
+    "seen": 1796662126.9485052,
+    "ast_hash": "65ee2d319654172fb6ef05a15b4471d0",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-04/S04-cqrs.md": {
+    "mtime": 1796662094.9094079,
+    "seen": 1796662126.9485059,
+    "ast_hash": "cad03c3ce90fd5bef770b2e3c7025380",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-04/S05-acl.md": {
+    "mtime": 1796662097.69909,
+    "seen": 1796662126.9485066,
+    "ast_hash": "0fdea170f460fa498c7eaff9eb934bc2",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-04/S06-circuit-breaker.md": {
+    "mtime": 1796662099.5498743,
+    "seen": 1796662126.9485073,
+    "ast_hash": "742ad672e6ebb86301594b3c1a9dd56c",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-04/S07-architecture-rules.md": {
+    "mtime": 1796662101.7753317,
+    "seen": 1796662126.9485078,
+    "ast_hash": "a66de9b4ec76fb2fbbd1fb8df253b81a",
+    "semantic_hash": ""
+  },
+  "Docs/knowledge/guided-study/week-04/S08-combination.md": {
+    "mtime": 1796662104.9386215,
+    "seen": 1796662126.9485147,
+    "ast_hash": "84bec7176fc3c99a72328b3d3a498609",
+    "semantic_hash": ""
+  },
+  "apps/market-place-app/.oxlintrc.json": {
+    "mtime": 1783845494.9234254,
+    "seen": 1796662630.33005,
+    "ast_hash": "029f4905006c1fffd96bc863e2d98d3e",
+    "semantic_hash": ""
+  },
+  "apps/market-place-app/package.json": {
+    "mtime": 1796662908.7294343,
+    "seen": 1796662932.6286356,
+    "ast_hash": "eed0d6b8c42c6fc4fd9e1d963150331c",
+    "semantic_hash": ""
+  },
+  "apps/market-place-app/src/App.tsx": {
+    "mtime": 1796662886.6462271,
+    "seen": 1796662932.6286383,
+    "ast_hash": "177764f37f6fd4a65a27e3cf13f8cb00",
+    "semantic_hash": ""
+  },
+  "apps/market-place-app/src/main.tsx": {
+    "mtime": 1777905742.051077,
+    "seen": 1796662630.3300576,
+    "ast_hash": "787e5a07efeb2bf6209d5937195f2f68",
+    "semantic_hash": ""
+  },
+  "apps/market-place-app/tsconfig.app.json": {
+    "mtime": 1783845494.9624755,
+    "seen": 1796662630.330059,
+    "ast_hash": "5f2dafd737dea8a4ddcbb10f5113ac5a",
+    "semantic_hash": ""
+  },
+  "apps/market-place-app/tsconfig.json": {
+    "mtime": 1777905741.9978461,
+    "seen": 1796662630.3300598,
+    "ast_hash": "a3d39fa780ebff65444de257f291ce6c",
+    "semantic_hash": ""
+  },
+  "apps/market-place-app/tsconfig.node.json": {
+    "mtime": 1783845494.9688294,
+    "seen": 1796662630.3300605,
+    "ast_hash": "f9cb81ddcea69ffdab672fc8c48dca66",
+    "semantic_hash": ""
+  },
+  "apps/market-place-app/vite.config.ts": {
+    "mtime": 1796662564.3974383,
+    "seen": 1796662630.3300612,
+    "ast_hash": "5d54447744c19ccd28638a5c668d15ea",
+    "semantic_hash": ""
+  },
+  "Docs/start-journey/MAP.md": {
+    "mtime": 1796662538.305008,
+    "seen": 1796662630.330357,
+    "ast_hash": "62b31d27c10c199f87974a2c48988b4a",
+    "semantic_hash": ""
+  },
+  "Docs/start-journey/PROGRESS.md": {
+    "mtime": 1796662925.344893,
+    "seen": 1796662932.628953,
+    "ast_hash": "246e346054a0d280db032a5363bf1cbd",
+    "semantic_hash": ""
+  },
+  "Docs/start-journey/README.md": {
+    "mtime": 1796662926.1864793,
+    "seen": 1796662932.6289542,
+    "ast_hash": "85c7a29037134af3bcc502ac130ea61d",
+    "semantic_hash": ""
+  },
+  "Docs/start-journey/ROADMAP.md": {
+    "mtime": 1796662925.6784232,
+    "seen": 1796662932.628955,
+    "ast_hash": "cd0f0aaaadcaca2fb62436801d0fa407",
+    "semantic_hash": ""
+  },
+  "apps/market-place-app/README.md": {
+    "mtime": 1796662564.5177393,
+    "seen": 1796662630.3303936,
+    "ast_hash": "c0634625300325f8c7519a47b24f01c7",
+    "semantic_hash": ""
+  },
+  "apps/market-place-app/index.html": {
+    "mtime": 1796662564.8495398,
+    "seen": 1796662630.3303943,
+    "ast_hash": "cd6b5492c937e761d1cfe0815afdf186",
+    "semantic_hash": ""
+  },
+  "apps/market-place-app/public/favicon.svg": {
+    "mtime": 1777905742.024536,
+    "seen": 1796662630.3303967,
+    "ast_hash": "7e840862161341271697daa99a40d76b",
+    "semantic_hash": ""
+  },
+  "apps/market-place-app/public/icons.svg": {
+    "mtime": 1777905742.0275466,
+    "seen": 1796662630.3303971,
+    "ast_hash": "3b4fcfcf393eca4d264dca4a4663bc37",
+    "semantic_hash": ""
+  },
+  "apps/market-place-app/src/assets/hero.png": {
+    "mtime": 1777905742.0202363,
+    "seen": 1796662630.3303983,
+    "ast_hash": "aead493361b27e7510691c5d7072dfc1",
+    "semantic_hash": ""
+  },
+  "apps/market-place-app/src/assets/react.svg": {
+    "mtime": 1777905742.0330575,
+    "seen": 1796662630.330399,
+    "ast_hash": "f0402b67b6ce880f65666bb49e841696",
+    "semantic_hash": ""
+  },
+  "apps/market-place-app/src/assets/vite.svg": {
+    "mtime": 1777905742.0380633,
+    "seen": 1796662630.3303995,
+    "ast_hash": "9960a24288958394ac50e57ff638b036",
+    "semantic_hash": ""
+  },
+  "packages/contracts/package.json": {
+    "mtime": 1796662869.5599637,
+    "seen": 1796662932.6286707,
+    "ast_hash": "f79b845af69ac2b06b8d8fc64e0bfcee",
+    "semantic_hash": ""
+  },
+  "packages/contracts/src/health.ts": {
+    "mtime": 1796662869.973858,
+    "seen": 1796662932.6286714,
+    "ast_hash": "edbae7cf1ce90e5db957c5782942a43d",
+    "semantic_hash": ""
+  },
+  "packages/contracts/src/index.ts": {
+    "mtime": 1796662870.10255,
+    "seen": 1796662932.6286728,
+    "ast_hash": "fad0d539b310bec40a3201e74f040e1b",
+    "semantic_hash": ""
+  },
+  "packages/contracts/tsconfig.json": {
+    "mtime": 1796662869.8028226,
+    "seen": 1796662932.6286738,
+    "ast_hash": "e75a5fbe9914d5d2c4fbd204500648e0",
+    "semantic_hash": ""
+  },
   "pnpm-lock.yaml": {
-    "mtime": 1795424594.4028628,
-    "seen": 1795441014.0953002,
-    "ast_hash": "448fa7775d1dbae8ffbc2251d9c7ad68",
+    "mtime": 1796662910.7620087,
+    "seen": 1796662932.6289973,
+    "ast_hash": "3415615704207cc51bee46c088b0f1e4",
     "semantic_hash": ""
   }
 }

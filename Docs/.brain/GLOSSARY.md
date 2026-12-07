@@ -32,6 +32,12 @@ Shared vocabulary. Prefer these terms in docs and future code.
 | **PII** | Personally identifiable information — minimize, purpose-limit, redact from logs |
 | **Risk acceptance** | Named residual risk with owner, controls, and review date |
 | **Tenant isolation** | Guarantees one tenant cannot read/write another’s private data |
+| **Coupling** | How much a module depends on others (prefer low) |
+| **Cohesion** | How strongly a module’s parts belong together (prefer high) |
+| **Transactional outbox** | Same-TX business write + durable message row; relay publishes later |
+| **Anti-corruption layer** | Maps a foreign model into our ubiquitous language |
+| **Unit of Work** | Commit/rollback boundary across multiple repository ops |
+| **Circuit breaker** | Fail-fast shield when a dependency is unhealthy |
 | **Capability flag** | Documented per-driver persistence feature (`returning`, `json`, `upsert`, `boolean`) |
 | **Dialect** | Vendor-specific SQL — lives in adapters, not use cases |
 | **Parameterized query** | Bound placeholders (`$1` / `?`) — never string-built user input |

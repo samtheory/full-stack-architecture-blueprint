@@ -2,7 +2,9 @@
 
 Patterns used **because an example needs them**, not to fill a catalog.
 
-Each page follows the **dummy → CTO ladder** (see [`../_PAGE-TEMPLATE.md`](../_PAGE-TEMPLATE.md) and the architecture course [`../COURSE.md`](../COURSE.md)):
+**Study order (not alphabetical):** [`../PRIORITY.md`](../PRIORITY.md) § Design patterns · [`../COURSE.md`](../COURSE.md) Tracks A + F.
+
+Each page follows the **dummy → CTO ladder** (see [`../_PAGE-TEMPLATE.md`](../_PAGE-TEMPLATE.md)):
 
 1. **Dummy** — Mermaid diagram + one sentence why  
 2. **When / when not · Good · Bad**  
@@ -12,7 +14,15 @@ Each page follows the **dummy → CTO ladder** (see [`../_PAGE-TEMPLATE.md`](../
 
 Every page also keeps a **Persian description** (توضیح فارسی) and **enterprise stories**: Notion-style editor, marketplace checkout, chat. Snippets teach the pattern — they are not a runnable app.
 
-GoF groups patterns by intent: **Creational** (how objects are created), **Structural** (how objects are composed), **Behavioral** (how objects communicate and share responsibility). This repo also keeps a short **Data & composition** group for Repository and Dependency Injection, which show up constantly in enterprise apps but are not classic GoF names.
+## Basic → advanced (learn by pressure)
+
+| Band | Patterns | Pressure |
+|------|----------|----------|
+| **P0** | Repository · Adapter · DI · Strategy · Factory | Persist, vendors, wiring, swap algorithms |
+| **P1** | **Unit of Work** · Facade · Decorator/Proxy · Command · Observer · State · **Circuit breaker** · Chain of Responsibility | Transactions, edges, workflows, resilience |
+| **P2** | Rest of GoF catalog below | When the problem appears — don’t memorize first |
+
+GoF groups patterns by intent: **Creational**, **Structural**, **Behavioral**. This repo also keeps **Data & composition** (Repository, DI, Unit of Work) and **Resilience** (Circuit breaker).
 
 ---
 
@@ -66,12 +76,21 @@ GoF groups patterns by intent: **Creational** (how objects are created), **Struc
 |---------|------|---------------|--------------------|
 | Repository | [repository.md](repository.md) | رابط شبیه مجموعه برای aggregateها، جدا از SQL | Notion page revisions |
 | Dependency Injection | [dependency-injection.md](dependency-injection.md) | تزریق وابستگی از بیرون به‌جای ساخت داخلی | Chat `createApp(deps)` |
+| Unit of Work | [unit-of-work.md](unit-of-work.md) | مرز تراکنش برای چند ذخیره اتمی | Order + lines + outbox |
+
+---
+
+## Resilience — protecting the edge / تاب‌آوری
+
+| Pattern | Page | فارسی (کوتاه) | Enterprise example |
+|---------|------|---------------|--------------------|
+| Circuit Breaker | [circuit-breaker.md](circuit-breaker.md) | قطع تماس با وابستگی خراب برای جلوگیری از آبشاری شدن خطا | PSP / email timeouts |
 
 ---
 
 ## How to read
 
-1. Pick the category that matches your problem (create / compose / communicate).
+1. Follow **P0 → P1** in [`../PRIORITY.md`](../PRIORITY.md) before browsing the full catalog.
 2. On each page: **Dummy** diagram first, then **Working** snippets, then **CTO** placement.
-3. Follow [`../COURSE.md`](../COURSE.md) track A (foundations) and B when patterns tie to architecture styles.
+3. Tie patterns to styles: Repository/DI → hexagonal; UoW → outbox; Circuit breaker → integrations.
 4. Prefer patterns that already appear in [`../../examples/README.md`](../../examples/README.md) when the monorepo code lands.

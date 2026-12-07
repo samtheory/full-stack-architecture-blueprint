@@ -1,6 +1,6 @@
 # Package setup — shared `packages/*`
 
-Status: not started (you do this manually)
+Status: done
 
 ## Goal
 
@@ -129,11 +129,11 @@ pnpm install
 ### 5. Depend from app and server
 
 ```bash
-pnpm --filter @marketplace/market-place-app add @marketplace/contracts
-pnpm --filter @marketplace/market-place-server add @marketplace/contracts
+pnpm --filter @marketplace/market-place-app add @marketplace/contracts --workspace
+pnpm --filter @marketplace/market-place-server add @marketplace/contracts --workspace
 ```
 
-In a pnpm workspace this links the local package (no publish needed).
+`--workspace` forces the local package (avoids a 404 against the npm registry). In a pnpm workspace this links without publishing.
 
 ### 6. Use it
 
@@ -200,10 +200,10 @@ Do this when you are tired of copying `compilerOptions`.
 
 ## Acceptance criteria
 
-- [ ] `packages/contracts` exists with name `@marketplace/contracts`
-- [ ] `pnpm install` links it into the workspace
-- [ ] At least one of app or server imports and uses a schema
-- [ ] No package imports from `apps/*` or `clouds/*`
+- [x] `packages/contracts` exists with name `@marketplace/contracts`
+- [x] `pnpm install` links it into the workspace
+- [x] App + server import and use `healthResponseSchema`
+- [x] No package imports from `apps/*` or `clouds/*`
 
 ## Agent prompt
 

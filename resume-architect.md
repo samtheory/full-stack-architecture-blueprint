@@ -3,9 +3,9 @@
 **Purpose:** continue this work on **another PC** without losing context.  
 **Repo:** `https://github.com/samtheory/full-stack-architecture-blueprint.git`  
 **Branch:** `main`  
-**Last synced:** 2026-11-29 — Backlog B1–B8 **complete** (40/40 leftovers)
+**Last synced:** 2026-12-07 — `@marketplace/contracts` wired into app + server health
 
-**Next action:** study tracks / knowledge pages — status: [`Docs/course/BACKLOG.md`](Docs/course/BACKLOG.md) (0 planned)
+**Next action:** Verify Hono / deepen server — [`Docs/clouds/market-place-server/README.md`](Docs/clouds/market-place-server/README.md) · hub [`Docs/start-journey/`](Docs/start-journey/README.md)
 
 Update the **Progress** section whenever you finish a wave (before you push).
 

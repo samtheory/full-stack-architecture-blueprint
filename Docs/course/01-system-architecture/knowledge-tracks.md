@@ -21,21 +21,23 @@ Wave **1.2** wiring page: study **judgment** lessons in this folder, then dive i
 | SA-08 Events / CQRS / ES | [event-driven](../../knowledge/architecture-styles/event-driven.md) · [cqrs](../../knowledge/architecture-styles/cqrs.md) · [event-sourcing](../../knowledge/architecture-styles/event-sourcing.md) | link |
 | SA-12 Rules enforcement | [architecture-rules](../../knowledge/architecture-styles/architecture-rules.md) | link |
 | SA-13 Combinations + stack | [combination guide](../../knowledge/architecture-styles/architecture-combination-guide.md) · [react-next-hono recommendations](../../knowledge/architecture-styles/react-next-hono-recommendations.md) | link |
-| Patterns / SOLID | COURSE Tracks A + F · [`../../knowledge/solid`](../../knowledge/solid/README.md) · [`../../knowledge/design-patterns`](../../knowledge/design-patterns/README.md) | link |
+| Patterns / SOLID / React depth | [`PRIORITY.md`](../../knowledge/PRIORITY.md) · COURSE A/D/F · solid · design-patterns · react-rendering | link |
 
 ---
 
 ## Recommended study sprint (1–2 weeks)
 
+Prefer [`../../knowledge/PRIORITY.md`](../../knowledge/PRIORITY.md) or **page-by-page guided sessions** [`../../knowledge/guided-study/`](../../knowledge/guided-study/README.md) (say `next` in chat). Short sprint:
+
 | Day focus | Do |
 |-----------|----|
 | 1 | SA-01, SA-02 |
 | 2 | SA-03 + draw L1/L2 for this repo |
-| 3 | Knowledge Track A (SOLID + DI + Repository) |
-| 4 | Track B: layered → vertical slice → hexagonal → modular monolith |
+| 3 | Knowledge P0: coupling → SOLID S–D → DI → Repository ([PRIORITY](../../knowledge/PRIORITY.md)) |
+| 4 | Track B P0: layered → vertical slice → hexagonal → modular monolith |
 | 5 | SA-10 + skim microservices (contrast only) |
 | 6 | Track G: rules + recommendations |
-| 7 | Skim Track C/D as interest; note questions for ADRs |
+| 7 | React P0–P1 (modern → state → effects → fetching) or Track C outbox/ACL |
 
 ```mermaid
 flowchart LR

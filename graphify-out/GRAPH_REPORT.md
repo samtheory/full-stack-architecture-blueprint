@@ -1,17 +1,17 @@
-# Graph Report - full-stack-architecture-blueprint  (2026-11-29)
+# Graph Report - full-stack-architecture-blueprint  (2026-12-07)
 
 ## Corpus Check
-- 297 files · ~196,620 words
+- 360 files · ~212,501 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 10 file(s) not represented in the graph (top: (none) 6, .mdc 2, .example 2)
+- Unclassified: 11 file(s) not represented in the graph (top: (none) 5, .mdc 2, .css 2)
 
 ## Summary
-- 3826 nodes · 5104 edges · 242 communities (216 shown, 26 thin omitted)
-- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 53 edges (avg confidence: 0.9)
+- 4379 nodes · 6101 edges · 299 communities (271 shown, 28 thin omitted)
+- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 59 edges (avg confidence: 0.91)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `d6e6a1f2`
+- Built from commit: `4fb9e0e8`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -65,7 +65,7 @@
 - Chain of Responsibility pattern
 - Command pattern
 - Composite pattern
-- Decorator pattern
+- week-03/README.md
 - Facade pattern
 - QA-09 — Mutation / property testing overview
 - FE-02 — Hooks & state
@@ -99,7 +99,7 @@
 - Software Architect — example prompts
 - SA-02 — Quality attributes / NFRs
 - Course implementation plan
-- .brain — documentation index
+- SOLID principles
 - FD-02 — Networks & HTTP
 - SA-03 — C4 model (context → code)
 - createApp
@@ -139,7 +139,7 @@
 - FE-10 — Auth UX & BFF role of Next
 - DB-05 — Migrations (expand / contract)
 - DB-06 — Indexes & reading EXPLAIN
-- 3. Working
+- W1 · S03 — Open-Closed (OCP)
 - BE-05 — Error model & HTTP mapping
 - FE-11 — CTO: SPA vs Next vs mobile shell
 - PL-06 — Deployments & Services
@@ -198,7 +198,7 @@
 - CTO-02 — Tech strategy, principles & portfolio
 - CTO-06 — Vendor & cloud management
 - SEC-09 — Privacy basics (PII, retention, access)
-- Infra
+- market-place-app/package.json
 - CTO-05 — Hiring plan & leveling
 - CTO-04 — Org design (teams, platforms, embedding)
 - SA-09 — Integration patterns (sync, async, ACL)
@@ -222,15 +222,15 @@
 - SEC-12 — CTO: risk acceptance & compliance narrative
 - SEC-11 — Incident: suspected breach checklist
 - Course — Senior Engineer → Architect → CTO
-- Optional backlog (after Phases 0–9)
+- Decorator pattern
 - OBS-06 — Alerting that humans can survive
 - OBS-07 — On-call & incident command intro
 - OBS-10 — CTO: reliability as a product feature
 - OBS-08 — Chaos / failure injection lite
 - OBS-09 — Performance profiling loop
-- 3. Working
+- Circuit breaker
 - Factory Method pattern
-- architecture-rules.md
+- MAP.md
 - 04 — Listing vertical slice
 - QA-06 — Test data & fixtures
 - PD-04 — Breaking work into slices
@@ -249,37 +249,94 @@
 - SS-11 — Time management for makers / managers
 - SS-12 — Personal brand & teaching (this course!)
 - Architecture course — dummy → CTO
-- knowledge-tracks.md
-- market-place-server — build guide
+- Unit of Work
+- week-04/README.md
 - Knowledge tracks index (architecture depth)
-- 3. Working
-- 3. Working — decision record sketch
+- week-02/README.md
+- data-fetching-suspense.md
 - Page template (dummy → CTO)
 - Modular Monolith
+- Anti-corruption layer (ACL)
+- Transactional outbox
+- Coupling & cohesion (before SOLID)
+- When SOLID hurts (advanced)
+- Concurrent UI: transitions & deferred values
+- Effects, sync & `useEffectEvent`
+- State location & re-renders
+- week-01/README.md
+- Knowledge priority — basic → advanced
+- W# · S## — {Title}
+- createListing
+- W1 · S02 — Single Responsibility (SRP)
+- W1 · S04 — Liskov Substitution (LSP)
+- W1 · S05 — Interface Segregation (ISP)
+- W1 · S06 — Dependency Inversion (DIP)
+- W1 · S07 — Dependency Injection
+- W1 · S08 — Repository
+- W1 · S09 — Adapter
+- W2 · S02 — Vertical slice
+- App.tsx
+- W4 · S01 — Domain-Driven Design (skim)
+- W2 · S04 — Modular monolith
+- W2 · S05 — Monorepo
+- W3 · S01 — Feature-Sliced Design (FSD)
+- W2 · S01 — Layered architecture
+- compilerOptions
+- compilerOptions
+- W3 · S03 — State location & re-renders
+- Master roadmap
+- W3 · S05 — Data fetching & Suspense
+- W3 · S06 — Concurrent transitions
+- W4 · S02 — Event-driven
+- W4 · S03 — Transactional outbox
+- W4 · S04 — CQRS (logical first)
+- Infra
+- .oxlintrc.json
+- contracts/package.json
+- W4 · S07 — Architecture rules
+- W4 · S08 — Combination guide (sprint close)
+- Optimistic UI sync example
+- Graphify setup status
+- market-place-server — build guide
+- Auth Session Example
+- 3. Working
+- compilerOptions
+- React + TypeScript + Vite
+- Guided study — page-by-page
+- Journey progress
+- Start journey
+- market-place-app/tsconfig.json
+- create-app.ts
+- Optional backlog (after Phases 0–9)
+- W3 · S02 — React modern lifecycle
+- W3 · S04 — Effects & sync
+- W4 · S05 — Anti-corruption layer
+- scripts
+- 3. Working
 
 ## God Nodes (most connected - your core abstractions)
-1. `Project blueprint` - 35 edges
-2. `Design patterns` - 25 edges
-3. `Vertical Slice Architecture` - 23 edges
-4. `Architecture styles` - 22 edges
-5. `Combination Deep Dives` - 21 edges
-6. `createApp()` - 16 edges
-7. `Walkthrough construction manual` - 16 edges
-8. `Package setup — shared `packages/*`` - 15 edges
-9. `Course implementation plan` - 14 edges
-10. `Architecture Rules` - 14 edges
+1. `Concept registry` - 166 edges
+2. `Project blueprint` - 36 edges
+3. `Design patterns` - 29 edges
+4. `Architecture styles` - 28 edges
+5. `Vertical Slice Architecture` - 23 edges
+6. `Combination Deep Dives` - 21 edges
+7. `.brain — documentation index` - 21 edges
+8. `Walkthrough construction manual` - 20 edges
+9. `createApp()` - 19 edges
+10. `compilerOptions` - 18 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Test seams` --references--> `listListings()`  [INFERRED]
-  Docs/course/03-frontend-react-next/FE-03-data-fetching.md → clouds/market-place-server/src/modules/listing/list-listings/list-listings.ts
+- `6. Wire db into `createApp` (composition root)` --references--> `createApp()`  [INFERRED]
+  Docs/clouds/market-place-server/03-drizzle-setup.md → clouds/market-place-server/src/create-app.ts
+- `Acceptance` --references--> `createApp()`  [INFERRED]
+  Docs/clouds/market-place-server/03-drizzle-setup.md → clouds/market-place-server/src/create-app.ts
 - `Exercises` --references--> `createApp()`  [INFERRED]
   Docs/course/02-backend-hono-bun/BE-02-hono-hello.md → clouds/market-place-server/src/create-app.ts
 - `DIP vs DI reminder` --references--> `createApp()`  [INFERRED]
   Docs/course/02-backend-hono-bun/BE-07-composition-root-di.md → clouds/market-place-server/src/create-app.ts
 - `Exercises` --references--> `createApp()`  [INFERRED]
   Docs/course/02-backend-hono-bun/BE-12-testing-hono.md → clouds/market-place-server/src/create-app.ts
-- `Current facts (this repo)` --references--> `createApp()`  [INFERRED]
-  Docs/course/02-backend-hono-bun/BE-14-bun-cto.md → clouds/market-place-server/src/create-app.ts
 
 ## Import Cycles
 - None detected.
@@ -295,7 +352,7 @@
 - **SOLID five principles** — docs_knowledge_solid_01_s_single_responsibility_principle, docs_knowledge_solid_02_o_open_closed_principle, docs_knowledge_solid_03_l_liskov_substitution_principle, docs_knowledge_solid_04_i_interface_segregation_principle, docs_knowledge_solid_05_d_dependency_inversion_principle [EXTRACTED 1.00]
 - **Core hexagonal packages** — docs_tech_space_project_blueprint_packages_domain, docs_tech_space_project_blueprint_packages_application, docs_walkthrough_05_config_and_contracts_readme_zod_contracts, docs_tech_space_project_blueprint_packages_db, docs_walkthrough_06_hono_api_readme_create_app [INFERRED 0.85]
 
-## Communities (242 total, 26 thin omitted)
+## Communities (299 total, 28 thin omitted)
 
 ### Community 0 - "SA-10 — Capacity, back-of-envelope, bottlenecks"
 Cohesion: 0.11
@@ -417,9 +474,9 @@ Nodes (20): 1. Dummy — Mermaid diagram + one sentence why, 2. When / when not 
 Cohesion: 0.10
 Nodes (20): 1. Dummy — Mermaid diagram + one sentence why, 2. When / when not · Good · Bad, 3. Working — Hono worst/best + React worst/best TypeScript examples, 4. Rich — edge cases · testing seams, 5. CTO — overuse signals · monorepo placement, Alternatives, Backend (Hono) — best practice, Backend (Hono) — worst practice (+12 more)
 
-### Community 50 - "Decorator pattern"
-Cohesion: 0.10
-Nodes (20): 1. Dummy — Mermaid diagram + one sentence why, 2. When / when not · Good · Bad, 3. Working — Hono worst/best + React worst/best TypeScript examples, 4. Rich — edge cases · testing seams, 5. CTO — overuse signals · monorepo placement, Alternatives, Backend (Hono) — best practice, Backend (Hono) — worst practice (+12 more)
+### Community 50 - "week-03/README.md"
+Cohesion: 0.17
+Nodes (11): Observer pattern, Optimistic UI Sync Example, Week 3 — Frontend + React (guided), Legacy class lifecycle, Client Components, React modern rendering model, Separation of UI and Domain, Server Components (+3 more)
 
 ### Community 51 - "Facade pattern"
 Cohesion: 0.10
@@ -470,8 +527,8 @@ Cohesion: 0.10
 Nodes (20): 1. Dummy — Mermaid diagram + one sentence why, 2. When / when not · Good · Bad, 3. Working — Hono worst/best + React worst/best TypeScript examples, 4. Rich — edge cases · testing seams, 5. CTO — overuse signals · monorepo placement, Alternatives, Backend (Hono), Bad / worst practice (+12 more)
 
 ### Community 63 - "COURSE.md"
-Cohesion: 0.06
-Nodes (37): 00 — Foundations, Study order, 02 — Backend: Hono / Bun, Study order, 03 — Frontend: React / Next.js, Study order, 04 — Data: Postgres / MariaDB / SQLite, Study order (+29 more)
+Cohesion: 0.07
+Nodes (40): Concept registry, God node, 00 — Foundations, Study order, 01 — System architecture, Study order, 02 — Backend: Hono / Bun, Study order (+32 more)
 
 ### Community 64 - "Marketplace (FA + EN) — React + Hono Monorepo Suggestion"
 Cohesion: 0.09
@@ -506,8 +563,8 @@ Cohesion: 0.12
 Nodes (16): POSTGRES_DB, POSTGRES_PASSWORD, POSTGRES_USER, interval, retries, test, timeout, container_name (+8 more)
 
 ### Community 73 - "market-place-server/package.json"
-Cohesion: 0.16
-Nodes (13): dependencies, hono@^4.13.20, devDependencies, @types/bun@^1.4.5, typescript@^7.0.2, name, private, scripts (+5 more)
+Cohesion: 0.15
+Nodes (15): dependencies, hono@^4.13.20, @marketplace/contracts@workspace:*, devDependencies, @types/bun@^1.4.5, typescript@^7.0.2, @marketplace/contracts, typescript (+7 more)
 
 ### Community 74 - "03 — Drizzle + Postgres"
 Cohesion: 0.13
@@ -549,9 +606,9 @@ Nodes (17): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Profess
 Cohesion: 0.14
 Nodes (14): Course implementation plan, Optional backlog (category-map leftovers), Phase 0 — Scaffold (done when this folder exists), Phase 1 — Foundations + System architecture wiring, Phase 2 — Backend (Hono / Bun), Phase 3 — Frontend (React / Next.js), Phase 4 — Data stores, Phase 5 — Platform (Docker → K8s → Terraform) (+6 more)
 
-### Community 85 - ".brain — documentation index"
-Cohesion: 0.06
-Nodes (53): Auth Session Example, Concept registry, Legacy Class Lifecycle, Observer, Open-Closed, Optimistic UI Sync Example, React Modern Rendering Model, Security & observability (+45 more)
+### Community 85 - "SOLID principles"
+Cohesion: 0.19
+Nodes (18): Adapter pattern, Repository pattern, Strategy pattern, Single Responsibility Principle (SRP), TodoRepository (SRP teaching port), Open-Closed Principle (OCP), TodoRepository port (OCP), Liskov Substitution Principle (LSP) (+10 more)
 
 ### Community 86 - "FD-02 — Networks & HTTP"
 Cohesion: 0.11
@@ -562,12 +619,12 @@ Cohesion: 0.12
 Nodes (17): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Exercises, Failure modes, L1 — Context (this blueprint) (+9 more)
 
 ### Community 88 - "createApp"
-Cohesion: 0.11
-Nodes (21): createApp(), app, port, 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO (+13 more)
+Cohesion: 0.13
+Nodes (19): createApp(), 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, BE-01 — Bun runtime, Entrypoint pattern (runtime-specific) (+11 more)
 
 ### Community 89 - "BE-02 — Hono hello & project layout"
-Cohesion: 0.15
-Nodes (13): 1. Dummy, 2. When to use / when not, 4. Rich, 5. Professional / CTO, BE-02 — Hono hello & project layout, Exercises, Failure modes, Folder rule of thumb (+5 more)
+Cohesion: 0.11
+Nodes (18): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, BE-02 — Hono hello & project layout, Exercises, Failure modes (+10 more)
 
 ### Community 90 - "SA-14 — Capstone: C4 + ADR set for this blueprint"
 Cohesion: 0.10
@@ -618,8 +675,8 @@ Cohesion: 0.11
 Nodes (19): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Checklist (ship bar for FE forms), Color & motion, Exercises (+11 more)
 
 ### Community 102 - "BE-14 — CTO: Bun adoption risks & lock-in"
-Cohesion: 0.18
-Nodes (11): 1. Dummy, 2. When to use / when not, 4. Rich, 5. Professional / CTO, BE-14 — CTO: Bun adoption risks & lock-in, Exercises, Failure modes, Fitness checks (+3 more)
+Cohesion: 0.12
+Nodes (16): 1. Dummy, 2. When to use / when not, 3. Working — decision record sketch, 4. Rich, 5. Professional / CTO, BE-14 — CTO: Bun adoption risks & lock-in, Current facts (this repo), Exercises (+8 more)
 
 ### Community 103 - "Flyweight pattern"
 Cohesion: 0.10
@@ -646,8 +703,8 @@ Cohesion: 0.11
 Nodes (18): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, BE-08 — Background work: queues / cron, Cron, Exercises (+10 more)
 
 ### Community 109 - "BE-07 — Composition root & DI"
-Cohesion: 0.18
-Nodes (12): CreateAppDeps, 1. Dummy, 2. When to use / when not, 4. Rich, 5. Professional / CTO, BE-07 — Composition root & DI, DIP vs DI reminder, Exercises (+4 more)
+Cohesion: 0.12
+Nodes (17): CreateAppDeps, 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, BE-07 — Composition root & DI, DIP vs DI reminder (+9 more)
 
 ### Community 110 - "FE-01 — React mental model (modern)"
 Cohesion: 0.13
@@ -705,9 +762,9 @@ Nodes (19): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Profess
 Cohesion: 0.11
 Nodes (18): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Composite order, DB-06 — Indexes & reading EXPLAIN, Exercises (+10 more)
 
-### Community 125 - "3. Working"
-Cohesion: 0.18
-Nodes (10): createListing(), CreateListingInput, Exercises, 3. Working, CRUD (parameterized), Joins (read model), Keys, Where SQL lives in this monorepo (+2 more)
+### Community 125 - "W1 · S03 — Open-Closed (OCP)"
+Cohesion: 0.25
+Nodes (8): 1. Read, 2. Recap, 3. Exercise, 4. CTO question, 5. Done when, Goal, Next, W1 · S03 — Open-Closed (OCP)
 
 ### Community 126 - "BE-05 — Error model & HTTP mapping"
 Cohesion: 0.12
@@ -722,8 +779,8 @@ Cohesion: 0.11
 Nodes (18): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, Deployment (Hono API sketch), Exercises, External Postgres (+10 more)
 
 ### Community 129 - "3. Working"
-Cohesion: 0.10
-Nodes (20): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Professional / CTO, ADR 0002 decision (recap), Capability flags, Composition root (+12 more)
+Cohesion: 0.18
+Nodes (11): 1. Dummy, 2. When to use / when not, 4. Rich, 5. Professional / CTO, ADR 0002 decision (recap), DB-08 — Port + adapters (ADR 0002), Failure modes, Hexagonal edges (+3 more)
 
 ### Community 130 - "DB-07 — Transactions & isolation"
 Cohesion: 0.11
@@ -937,9 +994,9 @@ Nodes (19): 1. Dummy, 2. When to use / when not, 3. Working, 4. Rich, 5. Profess
 Cohesion: 0.18
 Nodes (11): 1. Dummy, 2. When to use / when not, 3. Working — marketplace sketch, 4. Rich, 5. Professional / CTO, Exercises, Learning outcomes, Logging rule (+3 more)
 
-### Community 184 - "Infra"
-Cohesion: 0.67
-Nodes (3): Infra, Postgres quick start, Why here
+### Community 184 - "market-place-app/package.json"
+Cohesion: 0.13
+Nodes (19): devDependencies, oxlint@^1.94.0, @types/node@^26.6.6, @types/react@^19.3.0, @types/react-dom@^19.3.0, typescript@~7.0.2, vite@^8.4.0, @vitejs/plugin-react@^6.3.0 (+11 more)
 
 ### Community 185 - "CTO-05 — Hiring plan & leveling"
 Cohesion: 0.11
@@ -1033,9 +1090,9 @@ Nodes (10): 1. Dummy, 2. When to use / when not, 3. Working — first hour, 4. R
 Cohesion: 0.50
 Nodes (4): Categories, Course — Senior Engineer → Architect → CTO, How we implement (steps), Status legend
 
-### Community 208 - "Optional backlog (after Phases 0–9)"
-Cohesion: 0.67
-Nodes (3): Master status, Optional backlog (after Phases 0–9), Waves
+### Community 208 - "Decorator pattern"
+Cohesion: 0.10
+Nodes (20): 1. Dummy — Mermaid diagram + one sentence why, 2. When / when not · Good · Bad, 3. Working — Hono worst/best + React worst/best TypeScript examples, 4. Rich — edge cases · testing seams, 5. CTO — overuse signals · monorepo placement, Alternatives, Backend (Hono) — best practice, Backend (Hono) — worst practice (+12 more)
 
 ### Community 209 - "OBS-06 — Alerting that humans can survive"
 Cohesion: 0.18
@@ -1057,17 +1114,17 @@ Nodes (10): 1. Dummy, 2. When to use / when not, 3. Working — year-1 menu, 4. 
 Cohesion: 0.20
 Nodes (10): 1. Dummy, 2. When to use / when not, 3. Working — layer map, 4. Rich, 5. Professional / CTO, Exercises, Learning outcomes, OBS-09 — Performance profiling loop (+2 more)
 
-### Community 214 - "3. Working"
-Cohesion: 0.40
-Nodes (5): 3. Working, Hello: health + createApp, Layout (this repo today), Try it, Worst vs best
+### Community 214 - "Circuit breaker"
+Cohesion: 0.14
+Nodes (14): 1. Dummy — one diagram + one sentence, 2. When / when not · Good · Bad, 3. Working — Hono shape, 4. Rich — edge cases · testing, 5. CTO — overuse · placement, Bad, Circuit breaker, Good (+6 more)
 
 ### Community 215 - "Factory Method pattern"
 Cohesion: 0.10
 Nodes (20): 1. Dummy — Mermaid diagram + one sentence why, 2. When / when not · Good · Bad, 3. Working — Hono worst/best + React worst/best TypeScript examples, 4. Rich — edge cases · testing seams, 5. CTO — overuse signals · monorepo placement, Alternatives, Backend (Hono) — best practice, Backend (Hono) — worst practice (+12 more)
 
-### Community 216 - "architecture-rules.md"
-Cohesion: 0.25
-Nodes (3): Clouds docs, Thinking, Walkthrough construction manual
+### Community 216 - "MAP.md"
+Cohesion: 0.21
+Nodes (13): Glossary, .brain — documentation index, Explicit concept links, Graphify query guide, Clouds docs, Examples, Knowledge, Docs (+5 more)
 
 ### Community 217 - "04 — Listing vertical slice"
 Cohesion: 0.18
@@ -1141,45 +1198,265 @@ Nodes (10): 1. Dummy, 2. When to use / when not, 3. Working — this repo as bra
 Cohesion: 0.20
 Nodes (10): Architecture course — dummy → CTO, Capstone exercises, How to study each page, Track A — Foundations (start here), Track B — Core architecture styles, Track C — Domain & communication, Track D — Frontend organization, Track E — Edges, scale, migration (+2 more)
 
-### Community 236 - "market-place-server — build guide"
-Cohesion: 0.33
-Nodes (6): How to use, Map to code, market-place-server — build guide, Path, Status legend, Why Postgres lives in `infra/`, not under `clouds/`
+### Community 235 - "Unit of Work"
+Cohesion: 0.14
+Nodes (14): 1. Dummy — one diagram + one sentence, 2. When / when not · Good · Bad, 3. Working — Hono / React, 4. Rich — edge cases · testing, 5. CTO — overuse · placement, Bad, Good, Related (+6 more)
+
+### Community 236 - "week-04/README.md"
+Cohesion: 0.35
+Nodes (3): Week 4 — Domain + edges (guided), Knowledge study progress, Post-sprint paths (pick one)
 
 ### Community 237 - "Knowledge tracks index (architecture depth)"
 Cohesion: 0.33
 Nodes (6): Gaps filled by this category (not only knowledge), How to use, Knowledge tracks index (architecture depth), Map: course SA-* ↔ knowledge COURSE, Recommended study sprint (1–2 weeks), Related
 
-### Community 238 - "3. Working"
-Cohesion: 0.40
-Nodes (5): 3. Working, Grown shape (target), Test without Bun listen, Today in this repo, Worst vs best
-
-### Community 239 - "3. Working — decision record sketch"
-Cohesion: 0.40
-Nodes (5): 3. Working — decision record sketch, Current facts (this repo), Recommendation template, Risk register, Worst vs best
+### Community 239 - "data-fetching-suspense.md"
+Cohesion: 0.20
+Nodes (10): 1. Dummy — 30-second picture, 2. When to use / when not, 3. Working — blueprint habits, 4. Rich — waterfalls & failures, 5. Professional / CTO, Data fetching, Suspense & RSC, Problem it solves, Related (+2 more)
 
 ### Community 240 - "Page template (dummy → CTO)"
 Cohesion: 0.40
 Nodes (4): Architecture style pages, Depth ladder, Design pattern / SOLID pages, Page template (dummy → CTO)
 
+### Community 242 - "Anti-corruption layer (ACL)"
+Cohesion: 0.17
+Nodes (12): 1. Dummy — 30-second picture, 2. When to use / when not, 3. Working — monorepo placement, 4. Rich — ACL vs Adapter vs Facade, 5. Professional / CTO, Anti-corruption layer (ACL), Frontend, backend, or both?, One-line definition (+4 more)
+
+### Community 243 - "Transactional outbox"
+Cohesion: 0.17
+Nodes (12): 1. Dummy — 30-second picture, 2. When to use / when not, 3. Working — folders, 4. Rich — seams & failures, 5. Professional / CTO, Frontend, backend, or both?, One-line definition, Problem it solves (+4 more)
+
+### Community 244 - "Coupling & cohesion (before SOLID)"
+Cohesion: 0.18
+Nodes (11): 1. Dummy — 30-second picture, 2. When to use / when not, 3. Working — this monorepo, 4. Rich — kinds of coupling, 5. Professional / CTO, Coupling & cohesion (before SOLID), One-line definition, Problem it solves (+3 more)
+
+### Community 245 - "When SOLID hurts (advanced)"
+Cohesion: 0.18
+Nodes (11): 1. Dummy — 30-second picture, 2. When to use / when not, 3. Working — smells of over-SOLID, 4. Rich — trade-off table, 5. Professional / CTO, One-line definition, Problem it solves, Related (+3 more)
+
+### Community 246 - "Concurrent UI: transitions & deferred values"
+Cohesion: 0.20
+Nodes (10): 1. Dummy — 30-second picture, 2. When to use / when not, 3. Working, 4. Rich — pitfalls, 5. Professional / CTO, Concurrent UI: transitions & deferred values, Problem it solves, Related (+2 more)
+
+### Community 247 - "Effects, sync & `useEffectEvent`"
+Cohesion: 0.20
+Nodes (10): 1. Dummy — 30-second picture, 2. When to use / when not, 3. Working, 4. Rich — races & Effect Events, 5. Professional / CTO, Effects, sync & `useEffectEvent`, Problem it solves, Related (+2 more)
+
+### Community 248 - "State location & re-renders"
+Cohesion: 0.20
+Nodes (10): 1. Dummy — 30-second picture, 2. When to use / when not, 3. Working — monorepo habits, 4. Rich — re-render control, 5. Professional / CTO, Problem it solves, Related, State location & re-renders (+2 more)
+
+### Community 250 - "Knowledge priority — basic → advanced"
+Cohesion: 0.25
+Nodes (8): 1. SOLID — priority, 2. Architecture styles — priority, 3. Design patterns — priority, 4. React rendering — priority, Cross-cutting recommended sprint (3–4 weeks), Done when, How to use, Knowledge priority — basic → advanced
+
+### Community 251 - "W# · S## — {Title}"
+Cohesion: 0.22
+Nodes (8): 1. Read, 2. Recap (closed book), 3. Exercise, 4. CTO question, 5. Done when, Goal, Next, W# · S## — {Title}
+
+### Community 252 - "createListing"
+Cohesion: 0.14
+Nodes (13): createListing(), CreateListingInput, Exercises, Exercises, 1. Read, 2. Recap (closed book), 3. Exercise, 4. CTO question (+5 more)
+
+### Community 253 - "W1 · S02 — Single Responsibility (SRP)"
+Cohesion: 0.25
+Nodes (8): 1. Read, 2. Recap, 3. Exercise, 4. CTO question, 5. Done when, Goal, Next, W1 · S02 — Single Responsibility (SRP)
+
+### Community 254 - "W1 · S04 — Liskov Substitution (LSP)"
+Cohesion: 0.25
+Nodes (8): 1. Read, 2. Recap, 3. Exercise, 4. CTO question, 5. Done when, Goal, Next, W1 · S04 — Liskov Substitution (LSP)
+
+### Community 255 - "W1 · S05 — Interface Segregation (ISP)"
+Cohesion: 0.25
+Nodes (8): 1. Read, 2. Recap, 3. Exercise, 4. CTO question, 5. Done when, Goal, Next, W1 · S05 — Interface Segregation (ISP)
+
+### Community 256 - "W1 · S06 — Dependency Inversion (DIP)"
+Cohesion: 0.25
+Nodes (8): 1. Read, 2. Recap, 3. Exercise, 4. CTO question, 5. Done when, Goal, Next, W1 · S06 — Dependency Inversion (DIP)
+
+### Community 257 - "W1 · S07 — Dependency Injection"
+Cohesion: 0.25
+Nodes (8): 1. Read, 2. Recap, 3. Exercise, 4. CTO question, 5. Done when, Goal, Next, W1 · S07 — Dependency Injection
+
+### Community 258 - "W1 · S08 — Repository"
+Cohesion: 0.25
+Nodes (8): 1. Read, 2. Recap, 3. Exercise, 4. CTO question, 5. Done when, Goal, Next, W1 · S08 — Repository
+
+### Community 259 - "W1 · S09 — Adapter"
+Cohesion: 0.25
+Nodes (8): 1. Read, 2. Recap, 3. Exercise, 4. CTO question, 5. Done when, Goal, Next, W1 · S09 — Adapter
+
+### Community 260 - "W2 · S02 — Vertical slice"
+Cohesion: 0.12
+Nodes (16): 1. Read, 2. Recap, 3. Exercise, 4. CTO question, 5. Done when, Goal, Next, W2 · S02 — Vertical slice (+8 more)
+
+### Community 261 - "App.tsx"
+Cohesion: 0.16
+Nodes (8): dependencies, @marketplace/contracts@workspace:*, react@^19.3.1, react-dom@^19.3.1, @marketplace/contracts, App(), react, react-dom
+
+### Community 262 - "W4 · S01 — Domain-Driven Design (skim)"
+Cohesion: 0.25
+Nodes (8): 1. Read, 2. Recap, 3. Exercise, 4. CTO question, 5. Done when, Goal, Next, W4 · S01 — Domain-Driven Design (skim)
+
+### Community 263 - "W2 · S04 — Modular monolith"
+Cohesion: 0.25
+Nodes (8): 1. Read, 2. Recap, 3. Exercise, 4. CTO question, 5. Done when, Goal, Next, W2 · S04 — Modular monolith
+
+### Community 264 - "W2 · S05 — Monorepo"
+Cohesion: 0.25
+Nodes (8): 1. Read, 2. Recap, 3. Exercise, 4. CTO question, 5. Done when, Goal, Next, W2 · S05 — Monorepo
+
+### Community 265 - "W3 · S01 — Feature-Sliced Design (FSD)"
+Cohesion: 0.25
+Nodes (8): 1. Read, 2. Recap, 3. Exercise, 4. CTO question, 5. Done when, Goal, Next, W3 · S01 — Feature-Sliced Design (FSD)
+
+### Community 266 - "W2 · S01 — Layered architecture"
+Cohesion: 0.29
+Nodes (7): 1. Read, 2. Recap, 4. CTO question, 5. Done when, Goal, Next, W2 · S01 — Layered architecture
+
+### Community 267 - "compilerOptions"
+Cohesion: 0.10
+Nodes (19): compilerOptions, allowArbitraryExtensions, allowImportingTsExtensions, erasableSyntaxOnly, jsx, lib, module, moduleDetection (+11 more)
+
+### Community 268 - "compilerOptions"
+Cohesion: 0.12
+Nodes (16): compilerOptions, allowImportingTsExtensions, erasableSyntaxOnly, lib, module, moduleDetection, noEmit, noFallthroughCasesInSwitch (+8 more)
+
+### Community 269 - "W3 · S03 — State location & re-renders"
+Cohesion: 0.25
+Nodes (8): 1. Read, 2. Recap, 3. Exercise, 4. CTO question, 5. Done when, Goal, Next, W3 · S03 — State location & re-renders
+
+### Community 270 - "Master roadmap"
+Cohesion: 0.22
+Nodes (9): B1 · Career course (`Docs/course`), B2 · Base knowledge (`Docs/knowledge`), Lane A — Build (Marketplace path), Lane B — Study, Lane C — Product & decisions, Master roadmap, Mermaid — big picture, Spine (recommended order for *this* repo) (+1 more)
+
+### Community 271 - "W3 · S05 — Data fetching & Suspense"
+Cohesion: 0.25
+Nodes (8): 1. Read, 2. Recap, 3. Exercise, 4. CTO question, 5. Done when, Goal, Next, W3 · S05 — Data fetching & Suspense
+
+### Community 272 - "W3 · S06 — Concurrent transitions"
+Cohesion: 0.25
+Nodes (8): 1. Read, 2. Recap, 3. Exercise, 4. CTO question, 5. Done when, Goal, Next, W3 · S06 — Concurrent transitions
+
+### Community 273 - "W4 · S02 — Event-driven"
+Cohesion: 0.12
+Nodes (16): 1. Read, 2. Recap, 3. Exercise, 4. CTO question, 5. Done when, Goal, Next, W4 · S02 — Event-driven (+8 more)
+
+### Community 274 - "W4 · S03 — Transactional outbox"
+Cohesion: 0.25
+Nodes (8): 1. Read, 2. Recap, 3. Exercise, 4. CTO question, 5. Done when, Goal, Next, W4 · S03 — Transactional outbox
+
+### Community 275 - "W4 · S04 — CQRS (logical first)"
+Cohesion: 0.25
+Nodes (8): 1. Read, 2. Recap, 3. Exercise, 4. CTO question, 5. Done when, Goal, Next, W4 · S04 — CQRS (logical first)
+
+### Community 276 - "Infra"
+Cohesion: 0.67
+Nodes (3): Infra, Postgres quick start, Why here
+
+### Community 277 - ".oxlintrc.json"
+Cohesion: 0.33
+Nodes (5): plugins, rules, react/only-export-components, react/rules-of-hooks, $schema
+
+### Community 278 - "contracts/package.json"
+Cohesion: 0.16
+Nodes (13): dependencies, zod@^3.24.0, devDependencies, typescript@^5.7.0, exports, typescript, name, private (+5 more)
+
+### Community 279 - "W4 · S07 — Architecture rules"
+Cohesion: 0.25
+Nodes (8): 1. Read, 2. Recap, 3. Exercise, 4. CTO question, 5. Done when, Goal, Next, W4 · S07 — Architecture rules
+
+### Community 280 - "W4 · S08 — Combination guide (sprint close)"
+Cohesion: 0.25
+Nodes (8): 1. Read, 2. Recap, 3. Exercise, 4. CTO question, 5. Done when, Goal, Next, W4 · S08 — Combination guide (sprint close)
+
+### Community 281 - "Optimistic UI sync example"
+Cohesion: 0.47
+Nodes (5): Legacy Class Lifecycle, Observer, Optimistic UI Sync Example, React Modern Rendering Model, Separation of UI and Domain
+
+### Community 282 - "Graphify setup status"
+Cohesion: 0.33
+Nodes (6): Commands (from repo root), Graphify setup status, Optional: git hooks, Optional: hosted Graphify MCP, Outputs, What is configured
+
+### Community 283 - "market-place-server — build guide"
+Cohesion: 0.33
+Nodes (6): How to use, Map to code, market-place-server — build guide, Path, Status legend, Why Postgres lives in `infra/`, not under `clouds/`
+
+### Community 284 - "Auth Session Example"
+Cohesion: 0.50
+Nodes (4): Auth Session Example, Open-Closed, Security & observability, Strategy
+
+### Community 285 - "3. Working"
+Cohesion: 0.22
+Nodes (9): 3. Working, Capability flags, Composition root, Contract tests, Factory, Package boundaries, Port, Transactions + ports (+1 more)
+
+### Community 286 - "compilerOptions"
+Cohesion: 0.22
+Nodes (8): compilerOptions, module, moduleResolution, noEmit, skipLibCheck, strict, target, include
+
+### Community 287 - "React + TypeScript + Vite"
+Cohesion: 0.50
+Nodes (3): Expanding the Oxlint configuration, React Compiler, React + TypeScript + Vite
+
+### Community 288 - "Guided study — page-by-page"
+Cohesion: 0.50
+Nodes (4): Guided study — page-by-page, Ritual (every session ~15–25 min), Session file shape, Weeks
+
+### Community 289 - "Journey progress"
+Cohesion: 0.50
+Nodes (4): Active focus, Journey progress, Marketplace walkthrough, Spine
+
+### Community 290 - "Start journey"
+Cohesion: 0.50
+Nodes (4): Four lanes (do not mix casually), How to use this folder, Recommended path (after knowledge sprint), Start journey
+
+### Community 292 - "create-app.ts"
+Cohesion: 0.29
+Nodes (4): app, port, HealthResponse, healthResponseSchema
+
+### Community 293 - "Optional backlog (after Phases 0–9)"
+Cohesion: 0.67
+Nodes (3): Master status, Optional backlog (after Phases 0–9), Waves
+
+### Community 294 - "W3 · S02 — React modern lifecycle"
+Cohesion: 0.25
+Nodes (8): 1. Read, 2. Recap, 3. Exercise, 4. CTO question, 5. Done when, Goal, Next, W3 · S02 — React modern lifecycle
+
+### Community 295 - "W3 · S04 — Effects & sync"
+Cohesion: 0.25
+Nodes (8): 1. Read, 2. Recap, 3. Exercise, 4. CTO question, 5. Done when, Goal, Next, W3 · S04 — Effects & sync
+
+### Community 296 - "W4 · S05 — Anti-corruption layer"
+Cohesion: 0.25
+Nodes (8): 1. Read, 2. Recap, 3. Exercise, 4. CTO question, 5. Done when, Goal, Next, W4 · S05 — Anti-corruption layer
+
+### Community 297 - "scripts"
+Cohesion: 0.33
+Nodes (6): scripts, build, dev, lint, preview, typecheck
+
+### Community 298 - "3. Working"
+Cohesion: 0.33
+Nodes (6): 3. Working, CRUD (parameterized), Joins (read model), Keys, Where SQL lives in this monorepo, Worst vs best
+
 ## Knowledge Gaps
 - **63 isolated node(s):** `apps/api Hono`, `Manual DI createApp(deps)`, `packages/application`, `packages/db`, `packages/domain` (+58 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 2843 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **26 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 3237 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **28 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Design patterns` connect `Design patterns` to `COURSE.md`, `knowledge-tracks.md`, `.brain — documentation index`, `Singleton pattern`, `COURSE.md`?**
-  _High betweenness centrality (0.163) - this node is a cross-community bridge._
+- **Why does `Concept registry` connect `COURSE.md` to `COURSE.md`, `week-04/README.md`, `week-03/README.md`, `Design patterns`, `MAP.md`?**
+  _High betweenness centrality (0.439) - this node is a cross-community bridge._
 - **What connects `apps/api Hono`, `Manual DI createApp(deps)`, `packages/application` to the rest of the system?**
   _63 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `SA-10 — Capacity, back-of-envelope, bottlenecks` be split into smaller, more focused modules?**
   _Cohesion score 0.10526315789473684 - nodes in this community are weakly interconnected._
-- **Why does `Project blueprint` connect `COURSE.md` to `COURSE.md`, `knowledge-tracks.md`, `Design patterns`, `.brain — documentation index`, `architecture-rules.md`?**
-  _High betweenness centrality (0.089) - this node is a cross-community bridge._
+- **Why does `Design patterns` connect `Design patterns` to `COURSE.md`, `Flyweight pattern`, `Page template (dummy → CTO)`, `Mediator pattern`, `MAP.md`, `Singleton pattern`, `COURSE.md`?**
+  _High betweenness centrality (0.076) - this node is a cross-community bridge._
 - **Should `Blueprint backend and DB` be split into smaller, more focused modules?**
   _Cohesion score 0.07671957671957672 - nodes in this community are weakly interconnected._
-- **Why does `API Gateway Architecture` connect `API Gateway Architecture` to `COURSE.md`?**
-  _High betweenness centrality (0.027) - this node is a cross-community bridge._
+- **Why does `01 — Folder structure + composition root` connect `01 — Folder structure + composition root` to `MAP.md`?**
+  _High betweenness centrality (0.033) - this node is a cross-community bridge._
 - **Should `Adapter` be split into smaller, more focused modules?**
   _Cohesion score 0.08108108108108109 - nodes in this community are weakly interconnected._

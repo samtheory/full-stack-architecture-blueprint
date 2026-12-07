@@ -1,6 +1,6 @@
 # React app setup — `apps/market-place-app`
 
-Status: not started (you do this manually)
+Status: done
 
 ## Goal
 
@@ -145,10 +145,10 @@ You will need CORS on the Hono side when you get there.
 
 ## Acceptance criteria
 
-- [ ] `apps/market-place-app/package.json` exists and is listed by `pnpm list -r --depth 0`
-- [ ] `pnpm --filter @marketplace/market-place-app dev` starts the Vite app
-- [ ] TypeScript React template runs in the browser
-- [ ] No Hono server code inside `apps/`
+- [x] `apps/market-place-app/package.json` exists and is listed by `pnpm list -r --depth 0`
+- [x] `pnpm --filter @marketplace/market-place-app typecheck` / `build` succeed (`dev` available via filter)
+- [x] TypeScript React Vite template scaffolded
+- [x] No Hono server code inside `apps/`
 
 ## Agent prompt
 

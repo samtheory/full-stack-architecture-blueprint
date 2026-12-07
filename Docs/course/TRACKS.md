@@ -2,6 +2,8 @@
 
 Pick a path. Categories can be studied in parallel after Foundations, but **architecture judgment** (01) should stay ahead of infra fashion (05).
 
+**Full Docs roadmap** (course + knowledge + build): [`../start-journey/`](../start-journey/README.md)
+
 ## Track S — Senior full-stack engineer (6–10 weeks of focused study)
 
 1. [00-foundations](00-foundations/README.md) — start with wave 1.1: [HTTP](00-foundations/FD-02-http.md) · [TypeScript](00-foundations/FD-03-typescript.md) · [Git](00-foundations/FD-05-git.md) · [Debugging](00-foundations/FD-06-debugging.md)  
